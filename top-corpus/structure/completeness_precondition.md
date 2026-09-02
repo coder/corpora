@@ -1,6 +1,6 @@
 # Completeness is a precondition, not a lesser virtue
 
-**Work in progress.** The theorem is stated and the argument is sketched rather
+**Derived. Work in progress.** The theorem is stated and the argument is sketched rather
 than made.
 
 **Theorem.** The two conditions on a sound interpretation fail differently. **An
@@ -20,4 +20,4 @@ different responses**: an incomplete map wants a missing image supplied, where a
 structure-violating map wants the misalignment located among the map, the source
 and the target.
 
-Definitions at `../correctness.md`.
+Definitions at `correctness.md`.

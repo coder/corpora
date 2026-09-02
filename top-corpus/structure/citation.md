@@ -1,0 +1,237 @@
+# Formal citation
+
+**Definition, Open. Work in progress.**
+
+> **Copied, not yet written.** This is a copy of material developed in a
+> different repository, brought here because **citation is necessary for
+> interpretation and interpretation is never optional for a corpus.** Its home is
+> here. **The work in progress is to replace this copy with a
+> definition-by-reference**, once it is settled which body owns the general
+> account and which owns the corpus-specific part. Copied 2026-09-02 from work
+> held outside this repository.
+
+## The term, and its short form
+
+**The full term is "formal citation".** Formal in the sense of a formal grammar:
+the thing conforms to a defined syntax. **"Citation" unadorned is a licensed short
+form** where the context is clear, and **the bare word keeps its ordinary sense**,
+any reference to a source. A formal citation is a species of that genus.
+
+**Defined against the reading it invites.** *Formal* also means *merely formal*,
+form without substance. **That is close to the opposite of the meaning here**,
+since the whole point is that a formal citation resolves and checks where a prose
+reference cannot.
+
+## The syntax is enforcement, not notation
+
+**Every syntactic requirement is a policy goal made unavoidable.**
+
+- Requiring a permanent identifier for the cited body enforces **name the
+  materials permanently**, a path being a location and locations moving.
+- Requiring an explicit whole-work locator enforces **an omission must be
+  detectable**, since otherwise a whole-work citation and a damaged pinpoint are
+  one string.
+- Requiring a mechanism letter on a locator enforces **do not confuse mechanism
+  for abstraction**, a bare number being a line, a byte, or a section.
+- Delimiting carried text enforces **checkability**, a checker anchoring on the
+  citation and taking the span beside it.
+
+**This is the same principle as a mark needing a syntactic form rather than a
+word in prose: prose is not a boundary anything can enforce.**
+
+## Well-formed and valid, which are two different failures
+
+**Not a well-formed citation.** The token fails the grammar. **Determinable from
+the token alone**, with no materials present.
+
+**Not a valid citation.** The token is well-formed and fails against the
+materials: the cited body does not exist, the locator names a place past its end,
+or carried text is not found where it says.
+
+**Keeping them apart matters** because one word for a broken citation would merge
+two failures with different causes, different fixes, and different people
+responsible. See `correctness.md`, where the same pair is defined for claims and
+for corpora.
+
+## The syntax
+
+**A formal citation is a bracketed token: an identifier, a space, and a
+locator.**
+
+    [<identifier> <locator>]
+
+**Two kinds of identifier.**
+
+- **A path**, for a body held in a repository: `../references.md`. **Relative to
+  the citing file**, so a path in a citation is resolvable by the same rule as any
+  other path in that file.
+- **A key**, for a work held elsewhere: `hilbert-ackermann-1928`. **Keys are the
+  permanent name of an external work** and must be governed, since a work keyed
+  two ways in two documents is the drift the syntax exists to prevent.
+
+**Three kinds of locator.**
+
+- **`*`** names the whole work and no place in it. **Required rather than
+  omitted**, so that a whole-work citation and a damaged pinpoint are not the
+  same string.
+- **A heading**, in double quotes: `"The syntax"`. **This is what prose should
+  use**, headings surviving edits that move every line.
+- **A line locator**, `L12` or `L12-L40`. **For material that does not move**: a
+  file taken as fixed, or a work whose text is settled.
+
+## Line numbering
+
+**Applies to any individual text file**, not only to material taken into custody.
+
+- **The first line is `L1`.**
+- **A range is inclusive at both ends**, so `L12-L12` and `L12` name the same
+  line.
+- **A trailing newline at the end of a file does not create a final empty
+  line.**
+- **The count depends on the line ending convention**, so a body cited by line
+  must declare one. Where it does not, line locators are not usable against it
+  and a heading locator should be used instead.
+
+## Citing an external work
+
+**The format is biblatex**, named rather than left as "BibTeX", since BibTeX and
+biblatex differ in fields and semantics and **a standard borrowed by an ambiguous
+name is two standards.**
+
+**The entry is the bibliographic record; the citation is a key plus a locator.**
+biblatex carries no locator, page and section citation happening at the use site,
+which is why the two are separate here.
+
+### Keys
+
+**A key names an external work, and its only hard requirement is that it be
+unique within its corpus.** Entries live in one `references.md` at the corpus
+root, so **that is the scope of uniqueness.**
+
+**Collisions are ordinary, not exotic.** Two works collide when they share
+authors, year, and opening title words, and **serial publications do that by
+construction**: *Part I* and *Part II* differ only after the point where the key
+format stops looking. **The format discards exactly the information that
+separates them**, so this is designed in rather than unlucky.
+
+**So disambiguation is routine and not a fallback.** The suffix will be used, and
+the rule for it has to be one someone will actually follow.
+
+**The shape is `ref-` followed by year, author, and the opening words of the
+title**, in that order, so that a key is readable and roughly guessable:
+`ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik`.
+
+**`ref-` is required, and it is not about uniqueness.** It is what tells a reader
+and a tool that the token is a key rather than a path, the two sharing one slot
+in a citation. **It names the role rather than the tool**, so it survives a change
+of format or of reference manager.
+
+**Beyond that the shape is approximate.** A key written by hand is acceptable if
+it follows the shape and does not collide. **Check the file's references section
+for a duplicate and append `-2`, `-3` where there is one**, which for a
+multi-part work means the part number is carried by the suffix rather than by the
+title fragment.
+
+#### Prefer the generator anyway
+
+**Recommended and not required.** Better BibTeX in Zotero, with the active
+citation key formula set to:
+
+    'ref-' + year + "-" + authEtal2 + "-" + shorttitle(3,3) + postfix("-%(n)s")
+
+**The reason is anticipated rather than present.** The scope of uniqueness may
+widen: to a directory, to a directory tree, to the whole corpus. **Each widening
+is a strictly stronger requirement**, and **generated keys satisfy all of them
+already**, the generator being deterministic on the work and therefore
+indifferent to where the key is used.
+
+**A hand-written key is deterministic on its author's judgement**, so two files
+may name one work two ways. **Widening the scope then costs a reconciliation**:
+finding every citation of a work across the corpus and unifying them, which is
+the expensive kind of fix.
+
+**So a loose rule followed consistently costs nothing to tighten. Followed
+inconsistently it costs that.**
+
+**What the formula produces.** `authEtal2` gives one surname, or two joined by a
+dot, or the first plus `.etal` for three or more. `shorttitle(3,3)` gives the
+first three words of the title with each capitalised, function words such as
+*the*, *of* and *der* dropped. Non-ASCII is folded away.
+
+**Two things about it are unverified**: where numeric disambiguation starts, and
+which title field `shorttitle` reads. Both want one test against a real library
+before being relied on.
+
+### Where entries live
+
+**In one `references.md` at the corpus root**, never inline and never per file.
+**The argument carries the citation; the entry carries the record**, and the two
+do not travel together.
+
+**The reason is context.** A biblatex entry is a record and never an argument, so
+**an agent reading a file that cites a work should not have to load the entry for
+it.** One file holds them all and almost nobody opens it; a lookup greps for the
+key.
+
+**Per corpus, not per repository**, because a corpus should be movable and a
+repository-level file makes it depend on its neighbours. Two corpora citing one
+work carry two entries, which is a small and visible cost.
+
+**Optional.** A corpus citing no external work has no `references.md`, so it is
+not part of well-formedness.
+
+**It carries no marks**, its entries being records rather than claims.
+
+**This is also what makes keys corpus-unique rather than file-unique**, since one
+namespace holds them all. **The generator recommendation stops being anticipatory
+and becomes the plain way to meet a present requirement.**
+
+### An identifier is a path or a key, and the prefix says which
+
+**`[<identifier> <locator>]` admits both, which was an untagged sum until `ref-`
+tagged it.** A path carries no prefix; a key carries `ref-`. Nothing else is
+consulted.
+
+**This is a requirement we have that a reference manager does not.** Zotero needs
+only to tell one key from another. **We need a reader and a tool to tell a key
+from surrounding text**, which is why the prefix exists at all and why it is
+required whatever generates the key.
+
+**No terminator is needed.** A key appears inside `[...]` or before the comma in
+`@book{key,`, and both are already delimited.
+
+## Three kinds
+
+**A whole-work citation** names a body and no place within it.
+
+**A pinpoint citation** names a body and a place within it.
+
+**A quotation** carries the cited text inline, so that a checker can compare what
+is quoted against what is there.
+
+## The opposite of a citation
+
+**A citation runs from the citing document to the cited one. Its opposite runs
+back**, borrowed from the category-theoretic sense of reversing an arrow.
+
+**A link is a citation perfected at both ends**: recorded where it points and
+where it is pointed from, so that neither end can move without the other
+knowing.
+
+> **Purely local.** *Opposite* here means the reversed end of a citation. It is
+> unrelated to the use in `corpus-relationships.md`, "The combined arrow", which
+> declares its own.
+
+## Accession, which is not copied and probably belongs elsewhere
+
+**Open.** The source material also defines **accession**: taking a body into
+custody, documenting receipt, and assigning it a permanent identifier.
+
+**Not copied, and probably a candidate for `../../standard-concept/`.** It is
+generally useful and is **not about corpora**, so by the necessity criterion it
+is contingent and does not belong in the top corpus.
+
+**A citation to an external work is a special case of it.** An accession record
+names a body we hold; a reference names one we do not. **The permanent identifier
+is the same idea in both**, which is why keys above must be governed the way
+accession identifiers are.

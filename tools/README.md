@@ -31,15 +31,15 @@ and belongs in `../prompts/`.
 ## Planned: a well-formedness check for corpus directories
 
 **A simple script suffices.** It checks the criteria in
-`../drafts/what-makes-a-corpus.md`, "What a corpus must have", which are
+`../top-corpus/structure/structure-of-a-corpus.md`, "What a corpus must have", which are
 deliberately cheap: each is decidable from the directory alone, without opening
 another body.
 
 Given a directory, report whether it has:
 
 - `CORPUS.md` at its root, whose presence is what makes the directory a corpus;
-- `claims/`, which is **permitted to be empty**;
-- `interpretations/`, which is **permitted to be empty**.
+- `structure/`, `content/` and `interpretations/`, each **permitted to be
+  empty**.
 
 Given a workspace, report which directories are corpora, so that a scan can find
 them without reading them.

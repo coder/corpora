@@ -1,6 +1,6 @@
 # An enumeration makes a membership rule redundant
 
-**Work in progress.** The claim is stated; the argument is sketched.
+**Derived. Work in progress.** The claim is stated; the argument is sketched.
 
 **Claim.** Where a set is enumerated at the point of use, a rule for recognising
 its members is redundant there.

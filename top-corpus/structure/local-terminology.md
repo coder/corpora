@@ -25,8 +25,9 @@ terminology and belongs in the terminology section.
 ordinary meaning is preserved everywhere else.** The declaration exists to
 protect the outside from the inside.
 
-**Example.** `opposite` already names the cited end of a citation, borrowed from
-the category-theoretic sense of reversing an arrow. It is also the natural word
+**Example.** `opposite` already names the reversed end of a citation, defined in
+`citation.md`, "The opposite of a citation", and borrowed there from the
+category-theoretic sense of reversing an arrow. It is also the natural word
 for the reversed member of a pair of relationships between corpora. Those are
 unrelated uses, neither is wrong, and **neither should be renamed to avoid the
 other.** The definition needing the second declares it local, and the collision
@@ -52,6 +53,25 @@ a prerequisite on everyone downstream.
 **The membership of that set is not restated here.** It is kept in one place,
 `corpus-relationships.md`, "Where the name is borrowed from", because three copies of a list drift and a tool is specified
 over exactly this set.
+
+### Two strengths, and both are wanted
+
+**Contained.** The term may appear in **any section that declares itself
+specialized and cites the authoritative list.** The purpose is served, because a
+reader who skips declared sections meets the vocabulary nowhere. **The scope is a
+kind of site, not a particular one.**
+
+**Purely local.** The term may appear **only in the section that declares it**,
+and no specialized declaration elsewhere admits it.
+
+**Purely local is for a term coined for one definition.** A coinage that stays in
+one place costs nothing; **a coinage that spreads incurs a definition debt** and
+becomes vocabulary whether or not anyone decided it should. Confining it is how
+that is prevented rather than noticed later.
+
+**The check differs with the strength.** A contained term escapes when it appears
+outside every declared section; **a purely local term escapes the moment it
+appears anywhere but its own**, which is a narrower question and a cheaper one.
 
 **So a contained term is not redefined outside its scope, it is absent from
 outside its scope.** Where the idea is still needed there, a plain word carries
@@ -115,7 +135,8 @@ and are permitted anywhere:
   assumes. **A warning that cannot name what it warns of is useless.**
 
 **Both marks are syntactic**, so for a term of distinctive form the check stays
-mechanical: a contained term outside its scope, not backticked and not inside a
+mechanical: **a contained term appearing outside every declared section, or a
+purely local term appearing outside its own**, not backticked and not inside a
 declared notice, is an escape.
 
 ### A contained term must not appear in a heading
@@ -140,7 +161,10 @@ search decides it, so the check is cheap and can run on every change.
 `bottom`. Only a reader working in context decides it, so the check is expensive
 and runs occasionally, or on suspicion.
 
-**Both are checks and both belong in `../tools/`.** They differ in what performs
+**`preorder` belongs to the first class** and was omitted when these were
+written: distinctive in form, so a search decides it.
+
+**Both are checks and both belong in `../../tools/`.** They differ in what performs
 them and how often they run, not in what they are for. **Where an instrument
 lives follows from what it does rather than from what runs it**, and dividing
 them by mechanism would be confusing mechanism for purpose.

@@ -1,0 +1,195 @@
+# Relationships between corpora
+
+**Three relations, and they are different from one another.** One is structural,
+one is a matter of how definitions accumulate, and one holds between predicate
+claims. Treating them as one produced a false result once and is the error this
+file is arranged to prevent.
+
+> **Specialized sections are marked where they occur.** Nothing outside a marked
+> section requires order theory, and the terms needed in ordinary use are
+> defined here without it.
+
+## Reading on, which is structural
+
+**Established.** **The top corpus reads on the structure of another corpus to
+determine that it is a well-formed corpus.** The reading is an interpretation,
+sound when it is complete and preserves structure. See `correctness.md`.
+
+**It says nothing about content.** The content relations are below and are not
+this one.
+
+### Only a corpus that defines corpus-hood can be a source
+
+**Established.** Reading on requires the source to possess definitions of
+corpus-hood. **An ordinary corpus has claims about its own subject and none about
+what a corpus is, so it cannot read on anything, itself included.**
+
+**So reading on is not reflexive.** The top corpus reads on itself because it
+defines corpus-hood and is a corpus, which is a property of *that corpus* rather
+than of the relation. Any corpus defining corpus-hood would have it, and a
+subcorpus definition would create another.
+
+### The two ends
+
+**`source` and `target` name the ends of the arrow. The source is read from; the
+target is read upon.** In plain language the source is **above** and constrains,
+the target **below** and is constrained.
+
+**Two prepositions carry the direction, and only two. `from` names the source;
+`onto` names the target.**
+
+**Never *of*.** In English "an interpretation of" reads as authorship, as in *an
+interpretation of mine*, or as subject matter, as in *an interpretation of
+events*. Neither is meant.
+
+**Never *by*.** The actor it reaches for is the analyst who posits the
+interpretation, and **interpretations are not canonical**, so *by* implies either
+a uniqueness that does not hold or a choice that is not the analyst's to make.
+
+### Two forms, and when each is wanted
+
+**The verb form suppresses the interpretation; the noun form exposes it.**
+
+**"A reads onto B"** asserts that *there exists* an interpretation from A onto B.
+The existential quantifier hides the details and leaves only the direction, which
+is why this is the ordinary form.
+
+**"an interpretation from A onto B"** names the interpretation itself, and is
+wanted only where the interpretation is the subject, unavoidably when defining
+one.
+
+## Refinement, which is also structural
+
+**Established.** One corpus applies more narrowly than another by **adding
+constraints**. Everything satisfying the refinement satisfies what it refines.
+
+**Derived.** Reading on and refinement both generate dependency arrows, both
+support intersecting ranges, and the two commingle, so the structure is not a
+tree.
+
+## The content relations, which are neither of the above
+
+**Established.**
+
+**Definitions accumulate downward.** Going toward the concrete, subject matter
+narrows and definitions add. Going upward they drop away.
+
+**On predicate claims, a pair.** **Upward, what a corpus's claims entail is kept
+and the specifics are lost. Downward, specifics are added and a choice is made
+among the ways of adding them.**
+
+### The pair, named formally
+
+> **Specialized.** This section assumes fibrations. The plain statement above is
+> sufficient for ordinary use.
+
+Upward is **projection**; downward is **section**. For `p: E → B` with `E` the
+specific and `B` the general, `p` forgets which specific realisation was chosen
+and `s` picks one in each fibre.
+
+**`p ∘ s = id` is the condition that the expansion smuggled nothing in**: the
+realisation commits to exactly what the general claim demanded and no more. A
+realisation satisfying *more* than was asked projects to something stronger, the
+composite is not the identity, and that is a nameable defect.
+
+## The top corpus
+
+**Established.** **The top corpus is the one nothing other than itself reads
+on.** It reads on every corpus, including itself.
+
+***Top* is a borrowed name.** Where it is borrowed from is below.
+
+**`working corpus` is not a structural term and should not be used as one.** It
+names **the site where the focus of the work currently is**, a fact about
+attention rather than about structure. **A working corpus cannot be a final
+one**, since the phrase says work is under way there, and **with no single focus
+the term becomes ambiguous**, because nothing determines which corpus it picks
+out. It is therefore the wrong word for installation, which is structural.
+
+## Where the name is borrowed from
+
+> **Contained vocabulary. This is the authoritative list; other files cite it
+> rather than repeating it.**
+>
+> `lattice`, `bottom`, `meet`, `join`, `extension` and `preorder` are used below
+> in their mathematical senses. **They are contained**: they may appear in any
+> section that declares itself specialized and cites this list, and nowhere else.
+> A reader who skips declared sections meets none of them.
+>
+> **`order` was on this list and has been removed.** It is ordinary English, so
+> containing it is unenforceable and produces false positives, and it is needed
+> in the name of a file about ordering. **`meet` and `join` are the same class**
+> and are retained, `ordering-on-corpora.md` needing both. That file declares
+> itself specialized and cites this list, which is what admits them.
+>
+> `constraint` is contained **only in its ordering sense**, *ordered by
+> constraint*. The ordinary verb *constrains* is the working vocabulary of this
+> corpus and is free.
+>
+> **`top` is the one term that leaves**, and only as `top corpus`: an arbitrarily
+> designated name, declared as borrowed from the technical sense defined here.
+> **`bottom` has no such counterpart and does not leave at all.**
+>
+> A reader who has never met a lattice should not meet one. See
+> `local-terminology.md`, "The second use: containment, so the
+> vocabulary does not escape".
+
+**Established.** **`top corpus` is a borrowed name.** Formally it names the top
+of the sublattice of consistent corpora, ordered by extension: every corpus
+satisfies it, so its extension is the largest among corpora that are corpora at
+all. **The empty corpus is the bottom**, placing no restrictions and so satisfied
+by everything.
+
+**The ordering has two sides and they reverse each other.** Order by
+**extension**, how much satisfies a corpus, and the top corpus is greatest. Order
+by **constraint**, how much a corpus demands, and it is least. **These are the
+two halves of an antitone Galois connection**, so the reversal is the structure
+rather than a defect in it.
+
+**Within this section, name the side.** *Top by extension* and *top by
+constraint* are different elements. **That obligation does not leave the
+section**, which is what keeps `top corpus` usable as a plain name everywhere
+else.
+
+### An ordering to be defined rather than borrowed
+
+**Open, 2026-09-02.** Neither borrowed ordering is the one wanted; the one wanted
+conjoins the two halves of the structure-content division.
+
+**Proposal.** `A ≤ B` when **the structure of A is a supertype of the structure
+of B**, the same type being the trivial case, **and the content of A is a
+consequence of the content of B**. Both conjuncts say that A is the weaker.
+
+**Consequences, if it holds.** It is reflexive and transitive, so a preorder, and
+a partial order on equivalence classes. A refinement sits above what it refines.
+Unrelated corpora are incomparable. **And the top corpus is the least element**,
+having the most general structure and no content, which the drawing convention in
+`../content/drawing.md` accommodates by orienting on abstraction rather than on strength.
+
+**Open**, and flagged rather than resolved:
+
+- **Whether the region of inconsistent corpora has a top at all.**
+- **What the meet and join are**, and so whether this is a lattice or only a
+  partial order.
+- **Whether reading on and refinement induce the same order.**
+- **Whether the top corpus is unique.**
+
+## The combined arrow
+
+**Open, and a reading rather than a settled position.** It covers the two
+structural relations only, the content relations having been separated out after
+it was written.
+
+> **Purely local.** *Combined arrow* names the single arrow of which the two
+> structural relations are the two directions. **It appears only here**, and no
+> specialized declaration elsewhere admits it: a term coined for one definition,
+> confined so that it does not become vocabulary by accident.
+
+Taking that arrow as **constrains**, running from source to target, **reading on
+is the arrow directly**. **Refinement appears reversed**, being conventionally
+stated from the other end: *B refines A* names the same edge as *A constrains B*,
+said by the lower party.
+
+*Within this section*, and **purely locally**, **opposite** means the reversed
+member of that pair. **It is unrelated to the opposite of a citation.** See
+`local-terminology.md`, "Two strengths, and both are wanted".

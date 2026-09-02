@@ -6,7 +6,7 @@ A corpus about corpora, its tooling, and its reading onto itself. It records
 positions, not the behaviour of any running system.
 
 **It must satisfy its own definitions.** This corpus is a corpus, so every rule
-stated here binds `corpus/`. A rule tightened past the point where the documents
+stated here binds `top-corpus/`. A rule tightened past the point where the documents
 stating it still qualify is a defect, not a stricter standard.
 
 **This file is structure rather than content**, so the rules about standing do
@@ -15,8 +15,12 @@ stay readable by someone who has read no corpus at all.
 
 ## Layout
 
-- `corpus/` is the corpus. `corpus/CORPUS.md` declares it and is its finding
-  aid; `corpus/claims/` holds its positions; `corpus/interpretations/` holds
+- `standard-concept/` is a second corpus, of commonly reused concepts that are
+  not about corpora as such. The top corpus reads on it, as it does on any
+  corpus.
+- `top-corpus/` is the corpus. `top-corpus/CORPUS.md` declares it and is its finding
+  aid; `top-corpus/structure/` and `top-corpus/content/` hold its two theories;
+  `top-corpus/interpretations/` holds
   this corpus read onto itself and onto `tools/`. Those directory names are
   fixed for every corpus.
 - `tools/` holds checks on well-formedness, soundness and validity, whether
@@ -29,14 +33,14 @@ These directories are listed because the declaration is part of the design.
 **What each is for does not depend on how much is in it**, and a statement about
 how full a directory is would be wrong the moment anything landed in it.
 
-## Standing
+## Marks
 
-Sections of a corpus are marked by standing, so that undecided material is not
-mistaken for decided. **The marks are not interpretable without their
-definitions.**
+Sections of a corpus carry marks: how much to believe a section, and what a
+reader needs in order to read it. **The marks are not interpretable without
+their definitions.**
 
-**Read `corpus/standing.md`.** It is short, and it holds the four levels and how
-to treat each.
+**Read `top-corpus/structure/marks.md`.** It is short, and it holds what a section is and
+every mark that qualifies one.
 
 **The same instruction serves any corpus**, since the definitions live in one
 file that other corpora cite rather than copy. A corpus in another repository
@@ -48,7 +52,7 @@ These documents are addressed by heading rather than read end to end. To see
 what one holds without opening it, take its heading map first:
 
 ```sh
-grep -nE '^#{1,6} ' corpus/claims/some_document.md
+grep -nE '^#{1,6} ' top-corpus/structure/some_document.md
 ```
 
 When the question is broad, read the whole corpus instead. Do not sample: a
@@ -60,12 +64,19 @@ something or you have simply not read the part that answers it.
 These are in use and not settled. Renaming them is expected, and listing them
 here keeps the set finite and findable.
 
-| Term             | Provisional because                                        |
-|------------------|------------------------------------------------------------|
-| `defining corpus`| All corpora contain definitions, so it does not separate.   |
-| `working corpus` | Names where attention is, not a structural position.        |
-| `alignment`      | Used in `corpus/interpretations/` and defined nowhere here. |
-| `misalignment`   | Same, and it names a category as well as an instance.       |
+| Term           | Provisional because                                          |
+|----------------|--------------------------------------------------------------|
+| `alignment`    | Used and defined nowhere here.                               |
+| `misalignment` | Same, and it names a category as well as an instance.        |
+
+Both appear in `top-corpus/interpretations/README.md` and in
+`top-corpus/structure/completeness_precondition.md`.
+
+**Retired, and not to be reintroduced.** `defining corpus`, because all corpora
+contain definitions and it does not separate them; `working corpus`, because it
+names where attention is rather than a structural position. **Neither is
+provisional**: both have been replaced, and they appear only in the passage of
+`top-corpus/structure/corpus-relationships.md` that retires them.
 
 **`top corpus` is the settled term** for the corpus nothing is above. It is an
 arbitrarily designated name, borrowed from a technical sense defined elsewhere,
@@ -73,8 +84,8 @@ and a reader needs nothing of that sense to use it.
 
 **Terminology needed only by one definition is declared local to that site**
 rather than renamed to avoid a collision elsewhere. See
-`drafts/local-terminology.md`. **The authoritative list of confined terms is
-kept there and not repeated here**, in `drafts/corpus-relationships.md`, "Where
+`top-corpus/structure/local-terminology.md`. **The authoritative list of confined terms is
+kept there and not repeated here**, in `top-corpus/structure/corpus-relationships.md`, "Where
 the name is borrowed from".
 
 ## Status

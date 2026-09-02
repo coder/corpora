@@ -45,7 +45,7 @@ not interchangeable, and every instruction below depends on which is meant.
 
 **Predicate.** The path written into the target repository must be the working
 directory of a checkout of `coder/corpora`. **It is satisfied when
-`<path>/corpus/CORPUS.md` exists and declares the top corpus.** A path that
+`<path>/top-corpus/CORPUS.md` exists and declares the top corpus.** A path that
 names some other directory, or a directory that is not a checkout, fails it.
 
 `../corpora` is a convention for a sibling checkout and is used as the example
@@ -67,9 +67,6 @@ read the top corpus as well.
 - **The corpora in this repository**:
   - `example_corpus/`: one line saying what subject it covers.
 
-A directory is a corpus when it has a `CORPUS.md` at its root. That file says
-what the corpus covers, so you can decide whether to read further.
-
 If the checkout is absent, say so and continue. Checks depending on it skip
 rather than fail.
 ```
@@ -80,7 +77,7 @@ says what the corpus covers. **Both are general facts held in the top corpus**,
 so a copy here would be a second thing to maintain in every repository that
 installs. **The block does not need them, because it enumerates the corpora.** A
 reader told which directories are corpora has no use for a rule that recognises
-one. See `../corpus/claims/enumeration-and-predicate.md`.
+one. See `../standard-concept/content/enumeration-and-predicate.md`.
 
 **Requirements the added text must satisfy.**
 
