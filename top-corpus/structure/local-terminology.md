@@ -5,7 +5,7 @@ things a scope is used for. They were previously written as one and are not.
 
 ## Scopes
 
-**Open**, as a list that is probably incomplete.
+**Open.** A list that is probably incomplete.
 
 A declaration applies within a scope, and the scopes available are roughly:
 

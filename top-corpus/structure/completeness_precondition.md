@@ -1,6 +1,6 @@
 # Completeness is a precondition, not a lesser virtue
 
-**Derived. Work in progress.** The theorem is stated and the argument is sketched rather
+**Derived, Work in progress.** The theorem is stated and the argument is sketched rather
 than made.
 
 **Theorem.** The two conditions on a sound interpretation fail differently. **An

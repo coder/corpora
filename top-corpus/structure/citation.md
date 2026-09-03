@@ -1,6 +1,6 @@
 # Formal citation
 
-**Definition, Open. Work in progress.**
+**Definition, Open, Work in progress.**
 
 > **Copied, not yet written.** This is a copy of material developed in a
 > different repository, brought here because **citation is necessary for

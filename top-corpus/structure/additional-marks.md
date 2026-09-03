@@ -13,7 +13,7 @@ and a finished file may hold an Open one. Neither mark constrains the other.
 the words. A reader meeting one and guessing will guess right, which is not true
 of every mark. See `marks.md`, "Marks not defined here".
 
-## Draft
+## Mark: Draft
 
 **The document is being written and its shape is not settled.** Sections may be
 missing, wording may change, and material may move to another file entirely.
@@ -21,7 +21,7 @@ missing, wording may change, and material may move to another file entirely.
 **It says nothing about whether the claims are right.** Read the standing marks
 for that.
 
-## Work in progress
+## Mark: Work in progress
 
 **The document's shape is settled and its content is not finished.** A claim is
 stated and its argument is sketched, or a section is named and not written.
@@ -29,7 +29,7 @@ stated and its argument is sketched, or a section is named and not written.
 **Narrower than Draft**, which admits that the document itself may not survive.
 Work in progress says the document will survive and is incomplete.
 
-## Not yet started
+## Mark: Not yet started
 
 **The document or section names something that will exist, and no work has been
 done on it.** A heading with a plan under it and nothing else.

@@ -1,6 +1,6 @@
 # An unenumerated bootstrap cannot be checked
 
-**Derived. Work in progress.** The claim is stated; the argument is sketched.
+**Derived, Work in progress.** The claim is stated; the argument is sketched.
 
 **Claim.** A bootstrap whose members are not enumerated cannot be checked for
 completeness.

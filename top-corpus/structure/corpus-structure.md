@@ -78,7 +78,8 @@ produce different content, so the split earns itself.
 ## Standing does not apply to structural documents
 
 **Established, 2026-09-01.** **Some filenames are exempt from marks. The list is
-in `marks.md`, "Epistemic standing", and is neither repeated nor counted here**,
+in `marks.md`, "Files that carry no marks", and is neither repeated nor counted
+here**,
 a count being a copy that goes stale the moment the list changes, as this one
 did. **They act within the
 structure of a corpus; they are not part of its content.**
