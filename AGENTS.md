@@ -16,11 +16,11 @@ stay readable by someone who has read no corpus at all.
 ## Layout
 
 - `standard-concept/` is a second corpus, of commonly reused concepts that are
-  not about corpora as such. The top corpus reads on it, as it does on any
+  not about corpora as such. The top corpus reads onto it, as it does onto any
   corpus.
 - `top-corpus/` is the corpus. `top-corpus/CORPUS.md` declares it and is its finding
   aid; `top-corpus/structure/` and `top-corpus/content/` hold its two theories;
-  `top-corpus/interpretations/` holds
+  `top-corpus/interpretation/` holds
   this corpus read onto itself and onto `tools/`. Those directory names are
   fixed for every corpus.
 - `tools/` holds checks on well-formedness, soundness and validity, whether
@@ -30,8 +30,15 @@ stay readable by someone who has read no corpus at all.
   produces a finding about material is a check and lives in `tools/`.
 
 These directories are listed because the declaration is part of the design.
-**What each is for does not depend on how much is in it**, and a statement about
-how full a directory is would be wrong the moment anything landed in it.
+**What each is for does not depend on how much is in it**, and **a count of what
+a directory holds does not belong anywhere**: it is wrong the moment anything
+lands, and listing the directory answers it.
+
+**An expectation is different and does belong.** Whether a directory will ever
+fill is not recoverable from the filesystem, and *none yet* and *none ever* call
+for opposite responses. **Such a declaration is authoritative in a corpus's
+`CORPUS.md`**; a directory's own README may be consistent with it and is not the
+authority.
 
 ## Marks
 
@@ -39,8 +46,8 @@ Sections of a corpus carry marks: how much to believe a section, and what a
 reader needs in order to read it. **The marks are not interpretable without
 their definitions.**
 
-**Read `top-corpus/structure/marks.md`.** It is short, and it holds what a section is and
-every mark that qualifies one.
+**Read `top-corpus/structure/marks.md`.** It is short, it says what a section is,
+and it points at anything it does not define itself.
 
 **The same instruction serves any corpus**, since the definitions live in one
 file that other corpora cite rather than copy. A corpus in another repository
@@ -69,7 +76,8 @@ here keeps the set finite and findable.
 | `alignment`    | Used and defined nowhere here.                               |
 | `misalignment` | Same, and it names a category as well as an instance.        |
 
-Both appear in `top-corpus/interpretations/README.md` and in
+`alignment` appears in `top-corpus/interpretation/README.md` only.
+`misalignment` appears there and in
 `top-corpus/structure/completeness_precondition.md`.
 
 **Retired, and not to be reintroduced.** `defining corpus`, because all corpora

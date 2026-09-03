@@ -8,13 +8,13 @@ marked by standing, and how one corpus reads on another.
 - **`top-corpus/`** is the corpus nothing is above. It defines what a corpus is,
   and every corpus is necessarily subject to it.
 - **`standard-concept/`** is a corpus of concepts that are common and widely
-  reused without being about corpora as such. The top corpus reads on it, as it
-  does on any corpus.
+  reused without being about corpora as such. The top corpus reads onto it, as
+  it does onto any corpus.
 - **`tools/`** holds checks on corpora: well-formedness, soundness and validity.
   Those concepts span all corpora, which is why the checks live here rather than
   beside any one body. Some are performed by a program and some by a reader;
   both are checks.
-- **`top-corpus/interpretations/`** holds readings of this corpus onto other bodies
+- **`top-corpus/interpretation/`** holds readings of this corpus onto other bodies
   and onto itself. It sits inside `top-corpus/` because that is where a corpus's
   interpretations always live, under a fixed name.
 

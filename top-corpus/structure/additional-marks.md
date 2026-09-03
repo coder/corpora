@@ -29,12 +29,28 @@ stated and its argument is sketched, or a section is named and not written.
 **Narrower than Draft**, which admits that the document itself may not survive.
 Work in progress says the document will survive and is incomplete.
 
-## Both are transitory
+## Not yet started
+
+**The document or section names something that will exist, and no work has been
+done on it.** A heading with a plan under it and nothing else.
+
+**It is the trivial case of Work in progress**, the one where the progress is
+none. Kept separate because the two say different things to a reader deciding
+whether to wait: **work in progress may be usable in part, and this is not usable
+at all.**
+
+**It says nothing about whether the thing is wanted.** A section marked this way
+has been decided on and not begun; a section that should not exist carries no
+mark, because it is absent.
+
+## All three are transitory
 
 **They are removed by finishing, not by deciding.** A Draft stops being a draft
-when it settles; a work in progress stops when it is done. **Neither expires**,
-and neither becomes weaker with age.
+when it settles; a work in progress stops when it is done; a thing not yet
+started stops the moment anyone begins. **None expires**, and none becomes weaker
+with age.
 
 **But an old one is evidence.** A Draft untouched for a long time says something
-about whether it is going to settle, and that is worth noticing even though the
-mark itself does not weaken.
+about whether it is going to settle, and **an old Not yet started says it more
+loudly**, since nothing at all has happened. That is worth noticing even though
+the marks themselves do not weaken.

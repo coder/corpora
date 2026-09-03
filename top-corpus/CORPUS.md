@@ -51,7 +51,7 @@ corpus. **That appearance comes from taking a consequence for a definition.**
 The definitions run in a line:
 
 1. **A well-formed corpus** is a directory with `CORPUS.md`, `structure/`,
-   `content/` and `interpretations/`. **This needs no other corpus, no
+   `content/` and `interpretation/`. **This needs no other corpus, no
    interpretation, and no relation.** It is decidable by looking.
 2. **Reading on** is defined using the predicate above. The predicate does not
    use it.
@@ -60,11 +60,22 @@ The definitions run in a line:
 **"A corpus is what the top corpus reads on" is a consequence and not a
 definition.** Written as one it closes the loop; nothing here writes it that way.
 
-**One forward reference remains and is not a cycle.** `structure/correctness.md` defines a
-valid corpus using *from* and *onto*, which `structure/corpus-relationships.md` names. It
-is flagged where it occurs.
+**Forward references remain, and a forward reference is not a cycle.** The two
+are easy to confuse and the difference is what this section turns on.
 
-**The top corpus reading on itself is self-application, not circularity.** It is
+**A forward reference is apparent**: a file uses a term the reader meets later,
+so the text feels circular while being read. **A cycle is actual**: a definition
+consumes itself, and no reading order dissolves it.
+
+**Every apparent case here is a forward reference**, and each is flagged where it
+occurs. `structure/correctness.md` defining a valid corpus with *from* and
+*onto*, named later in `structure/corpus-relationships.md`, is one such;
+`structure/marks.md` deferring contained vocabulary to
+`structure/local-terminology.md` is another. **Neither is counted, because the
+count is not the point: what matters is that the definitions themselves form a
+line.**
+
+**The top corpus reading onto itself is self-application, not circularity.** It is
 a fixed-point condition on an already-defined relation, which is what
 bootstrapping means here.
 
@@ -79,11 +90,13 @@ it is to list the directory**, which costs nothing and stays true.
 
 - `structure/` holds this corpus's structural theory: the language for
   describing corpus structure, and the claims that hold of it.
-- `content/` holds its content theory, which is small. Only
+- `content/` holds its content theory. **This corpus asserts almost nothing
+  about arbitrary subject matter, which is the point of it**, so this directory
+  is not expected to accumulate. Only
   `content/drawing.md`, the direction conventions for diagrams, **attached to
   the corpus definition because a drawing is a standard way of communicating
   about corpora and the orientation is arguably part of what *top* means.**
-- `interpretations/` holds readings of this corpus onto other bodies, and onto
+- `interpretation/` holds readings of this corpus onto other bodies, and onto
   itself.
 - `references.md` holds every external work this corpus cites, in one file so
   that a reader of any other file need not load them.

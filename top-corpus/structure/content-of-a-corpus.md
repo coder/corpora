@@ -5,7 +5,7 @@ distinguishes the two is in `structure-of-a-corpus.md`, "Structure and content".
 
 ## What a claim is
 
-**Established.** **A claim is a sentence about the corpus's subject matter,
+**Definition, Established.** **A claim is a sentence about the corpus's subject matter,
 marked by standing.**
 
 **A sentence**, so it is the kind of thing that can be true or false, and the
@@ -26,7 +26,7 @@ file is.
 
 ## Content is a theory
 
-**Established.** A corpus's content is **a language and a set of sentences in
+**Definition, Established.** A corpus's content is **a language and a set of sentences in
 it**. Definitions extend the language; claims are sentences.
 
 **So definitions and claims sit in the same directory**, being one theory rather

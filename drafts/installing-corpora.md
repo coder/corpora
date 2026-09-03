@@ -128,9 +128,8 @@ whether an installation is well-formed rather than about any subject matter.
 
 ## Open questions
 
-- **Whether `prompts/startup.md` is one file or one per level.** Levels nest,
-  level 2 including all of level 1, which argues for one progressive document
-  entered at a level rather than several duplicating a common half.
+- **Whether `prompts/startup.md` is one file or one per level.** The argument is
+  in `../prompts/README.md`, "Planned: `startup.md`", and is not restated here.
 - **Whether the path should be a variable rather than a convention.** A variable
   survives a move to a managed checkout without editing consumers; a convention
   is one less thing to explain. It matters once the checkout stops being a

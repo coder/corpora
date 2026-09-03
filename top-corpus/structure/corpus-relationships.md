@@ -11,7 +11,7 @@ file is arranged to prevent.
 
 ## Reading on, which is structural
 
-**Established.** **The top corpus reads on the structure of another corpus to
+**Established.** **The top corpus reads onto the structure of another corpus to
 determine that it is a well-formed corpus.** The reading is an interpretation,
 sound when it is complete and preserves structure. See `correctness.md`.
 
@@ -24,14 +24,14 @@ this one.
 corpus-hood. **An ordinary corpus has claims about its own subject and none about
 what a corpus is, so it cannot read on anything, itself included.**
 
-**So reading on is not reflexive.** The top corpus reads on itself because it
+**So reading on is not reflexive.** The top corpus reads onto itself because it
 defines corpus-hood and is a corpus, which is a property of *that corpus* rather
 than of the relation. Any corpus defining corpus-hood would have it, and a
 subcorpus definition would create another.
 
 ### The two ends
 
-**`source` and `target` name the ends of the arrow. The source is read from; the
+**Definition, Established.** **`source` and `target` name the ends of the arrow. The source is read from; the
 target is read upon.** In plain language the source is **above** and constrains,
 the target **below** and is constrained.
 
@@ -48,6 +48,12 @@ a uniqueness that does not hold or a choice that is not the analyst's to make.
 
 ### Two forms, and when each is wanted
 
+**"Reads onto" and "reads on" are the same relation.** *Onto* is the formal
+form and *on* the colloquial one. **Use *onto* where precision matters**, which
+is normally the first time the phrase appears with a particular source and target
+named, before pronouns take over; **use *on* thereafter and in general
+statements about the relation.**
+
 **The verb form suppresses the interpretation; the noun form exposes it.**
 
 **"A reads onto B"** asserts that *there exists* an interpretation from A onto B.
@@ -62,6 +68,8 @@ one.
 
 **Established.** One corpus applies more narrowly than another by **adding
 constraints**. Everything satisfying the refinement satisfies what it refines.
+
+## The two structural relations together
 
 **Derived.** Reading on and refinement both generate dependency arrows, both
 support intersecting ranges, and the two commingle, so the structure is not a
@@ -95,9 +103,13 @@ composite is not the identity, and that is a nameable defect.
 ## The top corpus
 
 **Established.** **The top corpus is the one nothing other than itself reads
-on.** It reads on every corpus, including itself.
+onto.** It reads on every corpus, including itself.
 
 ***Top* is a borrowed name.** Where it is borrowed from is below.
+
+**`defining corpus` is retired.** All corpora contain definitions, so the term
+does not separate the one that defines corpus-hood from the rest. **`top corpus`
+replaces it.**
 
 **`working corpus` is not a structural term and should not be used as one.** It
 names **the site where the focus of the work currently is**, a fact about
@@ -107,6 +119,13 @@ the term becomes ambiguous**, because nothing determines which corpus it picks
 out. It is therefore the wrong word for installation, which is structural.
 
 ## Where the name is borrowed from
+
+**Established.**
+
+> **Specialized.** This section assumes order theory, and **declares itself a
+> site for the vocabulary it lists**, which is what licenses its own use of it.
+> **A reader who has never met that vocabulary can skip the section**; nothing
+> outside it depends on what is here.
 
 > **Contained vocabulary. This is the authoritative list; other files cite it
 > rather than repeating it.**
@@ -134,7 +153,7 @@ out. It is therefore the wrong word for installation, which is structural.
 > `local-terminology.md`, "The second use: containment, so the
 > vocabulary does not escape".
 
-**Established.** **`top corpus` is a borrowed name.** Formally it names the top
+**`top corpus` is a borrowed name.** Formally it names the top
 of the sublattice of consistent corpora, ordered by extension: every corpus
 satisfies it, so its extension is the largest among corpora that are corpora at
 all. **The empty corpus is the bottom**, placing no restrictions and so satisfied
@@ -161,12 +180,14 @@ of B**, the same type being the trivial case, **and the content of A is a
 consequence of the content of B**. Both conjuncts say that A is the weaker.
 
 **Consequences, if it holds.** It is reflexive and transitive, so a preorder, and
-a partial order on equivalence classes. A refinement sits above what it refines.
-Unrelated corpora are incomparable. **And the top corpus is the least element**,
+a partial order on equivalence classes. **A refinement is the greater of the two
+under this order, and is drawn below what it refines**, being the more specific;
+saying only "above" or "below" of it is ambiguous between the order and the
+drawing. Unrelated corpora are incomparable. **And the top corpus is the least element**,
 having the most general structure and no content, which the drawing convention in
 `../content/drawing.md` accommodates by orienting on abstraction rather than on strength.
 
-**Open**, and flagged rather than resolved:
+**These are flagged rather than resolved:**
 
 - **Whether the region of inconsistent corpora has a top at all.**
 - **What the meet and join are**, and so whether this is a lattice or only a
@@ -176,7 +197,7 @@ having the most general structure and no content, which the drawing convention i
 
 ## The combined arrow
 
-**Open, and a reading rather than a settled position.** It covers the two
+**Open.** A reading rather than a settled position. It covers the two
 structural relations only, the content relations having been separated out after
 it was written.
 
@@ -186,9 +207,19 @@ it was written.
 > confined so that it does not become vocabulary by accident.
 
 Taking that arrow as **constrains**, running from source to target, **reading on
-is the arrow directly**. **Refinement appears reversed**, being conventionally
-stated from the other end: *B refines A* names the same edge as *A constrains B*,
-said by the lower party.
+is the arrow directly**.
+
+**Refinement appears reversed because it is named from the other end.** *B
+refines A* and *A constrains B* name one edge; the first names it from the more
+specific corpus, the second from the more general one. **There is no party doing
+the saying**; the two forms are two ways of writing the same relation, and the
+difference is which end the sentence takes as its subject.
+
+**The structure and content distinction sharpens this.** A refinement adds to
+one theory or both: **more structure makes it a subtype, more content makes it
+stronger**, and the combined arrow runs from the corpus demanding less to the
+corpus demanding more. Reading on is the case where the source's demand is the
+structural one.
 
 *Within this section*, and **purely locally**, **opposite** means the reversed
 member of that pair. **It is unrelated to the opposite of a citation.** See

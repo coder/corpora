@@ -3,11 +3,14 @@
 **This corpus's content theory**: what it asserts about its subject matter, as
 opposed to what it says about the structure of corpora.
 
-**It is small.** The top corpus asserts almost nothing about arbitrary subject
-matter, which is the point of it. What is here concerns **drawings of corpora**,
+**Not expected to accumulate**, the top corpus asserting almost nothing about
+arbitrary subject matter. **The declaration is in `../CORPUS.md`, "What else is
+here", which is where it is authoritative; this file is consistent with it and is
+not.** What is here concerns **drawings of corpora**,
 attached to the corpus definition because a drawing is a standard way of
 communicating about corpora and because the orientation is arguably part of what
 *top* means.
 
-**Nothing here implies anything in `../structure/`, and nothing there implies
-anything here.**
+**The boundary between this theory and `../structure/` is stated in
+`../structure/structure-of-a-corpus.md`, "Structure and content", and not
+restated here.**

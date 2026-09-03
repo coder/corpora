@@ -65,7 +65,8 @@ locator.**
 - **A path**, for a body held in a repository: `../references.md`. **Relative to
   the citing file**, so a path in a citation is resolvable by the same rule as any
   other path in that file.
-- **A key**, for a work held elsewhere: `hilbert-ackermann-1928`. **Keys are the
+- **A key**, for a work held elsewhere:
+  `ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik`. **Keys are the
   permanent name of an external work** and must be governed, since a work keyed
   two ways in two documents is the drift the syntax exists to prevent.
 

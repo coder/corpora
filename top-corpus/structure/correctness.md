@@ -55,8 +55,19 @@ where soundness is the property that what a system proves is true.
 > above requires either, and the informal statements are sufficient for ordinary
 > use.
 
-**A sound interpretation.** A map from the abstract terms of a source onto
-concrete aspects of a target, satisfying two conditions. **Completeness**: every
+**An interpretation.** A map from a **theory** onto a **target**: from the
+definitions and claims of one body onto aspects of another.
+
+**Which theory is the source is what separates the two kinds**, and the tag is
+already in the corpus's own layout. **A source in `structure/` maps onto another
+corpus**, which is reading on. **A source in `content/` maps onto whatever that
+content is about**, code most often.
+
+**So the source restriction on reading on is a consequence, not a stipulation.**
+Only a corpus with a non-empty structural theory can read on anything, and almost
+none has one.
+
+**A sound interpretation.** An interpretation satisfying two conditions. **Completeness**: every
 requisite of a source definition has an image. **Structure preservation**: the
 relationships among the abstract terms hold among their images. Together these
 give the model-theoretic condition, that whatever the source proves is true in
@@ -70,7 +81,7 @@ claim and the mark definitions alone.
 cited locations resolve. Requires the things it names to be present.
 
 **A well-formed corpus.** A directory with a `CORPUS.md` at its root, and
-`structure/`, `content/` and `interpretations/` directories. **Decidable from the
+`structure/`, `content/` and `interpretation/` directories. **Decidable from the
 directory alone**, with no other corpus present and nothing opened.
 
 **A valid corpus.** A well-formed corpus carrying a sound interpretation from the

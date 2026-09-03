@@ -77,8 +77,15 @@ empty.**
 **A `content/` directory.** The corpus's content theory. **Permitted to be
 empty.**
 
-**An `interpretations/` directory.** Readings of this corpus onto other bodies.
-**Permitted to be empty**, and a corpus that has just been declared has none.
+**An `interpretation/` directory.** Every reading in which this corpus is one
+end: readings from its theories onto other bodies, and the reading from the top
+corpus onto it that makes it valid. **Permitted to be empty**, and a corpus that
+has just been declared has none.
+
+**An entry holds alignments as well as misalignments**, so that agreement need
+not be rederived on every encounter. **A reading that records only where two
+bodies disagree makes the reader establish agreement afresh every time**, which
+is the cost the directory exists to avoid.
 
 **The names are fixed**, so that a scan can find them and a `CORPUS.md` need not
 say where they are. **The directories are required even while empty**, because an
@@ -110,7 +117,7 @@ identity and finding aid.
 
 ## `CORPUS.md` declares, and declares nothing about quality
 
-**Established, and the point most likely to be misread.** `CORPUS.md` is a
+**Established.** The point most likely to be misread. `CORPUS.md` is a
 **self-declaration of being a corpus**. It is not a declaration of being a good
 one, and no part of it is checked by anything at the time it is written.
 
@@ -138,7 +145,7 @@ Then:
 - **The files required for its own bootstrap.** Each corpus enumerates its own;
   the top corpus's listing is not a template.
 
-Nothing needs to say where `structure/`, `content/` and `interpretations/` are,
+Nothing needs to say where `structure/`, `content/` and `interpretation/` are,
 the names being fixed.
 
 ## Open questions

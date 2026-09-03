@@ -41,7 +41,7 @@ meaning is exactly the reader who will not notice.
 
 ## The second use: containment, so the vocabulary does not escape
 
-**Established, and a different purpose from the first.** Here the concern is not
+**Established.** A different purpose from the first. Here the concern is not
 that a word means something else outside. It is that **the vocabulary should not
 appear outside at all.**
 
@@ -55,6 +55,8 @@ a prerequisite on everyone downstream.
 over exactly this set.
 
 ### Two strengths, and both are wanted
+
+**Definition, Established.**
 
 **Contained.** The term may appear in **any section that declares itself
 specialized and cites the authoritative list.** The purpose is served, because a
@@ -101,27 +103,7 @@ say what it does not reach:
 is not a boundary anything can enforce, and a local declaration is exactly the
 kind of thing a tool could check for and a reader could miss.
 
-**Containment is the more checkable of the two.** A tool can ask whether a
-contained term appears outside its scope. Whether a local sense was respected is
-a question about meaning and is not decidable that way.
-
-**Derived, and it qualifies the claim just made.** A first attempt at that
-check, 2026-08-31, returned mostly false positives. **`meet`, `join`, `order`,
-`top` and `bottom` are ordinary English words**, so a search for them finds
-prose with nothing to do with the contained sense, and a search cannot tell a
-**use** from a **mention** in the rule that does the containing.
-
-**What is needed is to decide which sense a word carries**, ordinary or
-mathematical, **and that depends on the context it sits in rather than on its
-form.** A search has no access to context, so a search cannot make the
-determination.
-
-**But such terms are not thereby unenforceable. They are more expensive to
-check.** Eric, 2026-08-31. **Expense sets frequency, not possibility**: a cheap
-check runs every time, an expensive one runs occasionally, or when something is
-noticed.
-
-### What counts as an escape, and what does not
+## What counts as an escape, and what does not
 
 **Derived.** A contained term is forbidden **outside its scope in use**, where
 the word contributes its meaning to the sentence. Two appearances are not uses
@@ -139,7 +121,7 @@ mechanical: **a contained term appearing outside every declared section, or a
 purely local term appearing outside its own**, not backticked and not inside a
 declared notice, is an escape.
 
-### A contained term must not appear in a heading
+## A contained term must not appear in a heading
 
 **Established, 2026-08-31, and it removes most of the problem rather than
 excusing it.** Headings are a citation surface, so **a contained term in a
@@ -151,6 +133,31 @@ because the term sat in the cited heading. Renaming removed all six, where a
 citation exception would have preserved them and called them permitted.
 
 **Prefer removing the cause to widening the exception.**
+
+## Checking containment
+
+**Derived.** Whether a declaration was respected is a different question from
+what a declaration looks like, which is why this is not part of "Form".
+
+**Containment is the more checkable of the two.** A tool can ask whether a
+contained term appears outside its scope. Whether a local sense was respected is
+a question about meaning and is not decidable that way.
+
+**This qualifies the claim just made.** A first attempt at that
+check, 2026-08-31, returned mostly false positives. **`meet`, `join`, `order`,
+`top` and `bottom` are ordinary English words**, so a search for them finds
+prose with nothing to do with the contained sense, and a search cannot tell a
+**use** from a **mention** in the rule that does the containing.
+
+**What is needed is to decide which sense a word carries**, ordinary or
+mathematical, **and that depends on the context it sits in rather than on its
+form.** A search has no access to context, so a search cannot make the
+determination.
+
+**But such terms are not thereby unenforceable. They are more expensive to
+check.** Eric, 2026-08-31. **Expense sets frequency, not possibility**: a cheap
+check runs every time, an expensive one runs occasionally, or when something is
+noticed.
 
 ### Two classes of check, differing in cost
 

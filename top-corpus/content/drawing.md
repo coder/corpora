@@ -14,18 +14,27 @@ accumulate.** Going upward, it becomes more general and definitions drop away.
 a picture is oriented and nothing else. It is held in the top corpus for want of
 a better home, and if a corpus about presentation ever exists it belongs there.
 
-**It is not derived from either ordering.** Two orders on corpora run antitone to
-each other, so a drawing must pick one, and picking by abstraction rather than by
+**It is not derived from any ordering on corpora**, of which there is more than
+one. A drawing must pick a direction, and picking by abstraction rather than by
 formal strength is a choice about legibility.
 
-**A note for readers who know Hasse diagrams**, which **cites** the ordering
-rather than deriving anything from it.
+## For readers who know Hasse diagrams
+
+> **Specialized.** This section assumes order theory. **Nothing above requires
+> it**, and a reader who has not met it can stop at the convention itself.
+
+**This cites the orderings rather than deriving anything from them.**
 
 A Hasse diagram conventionally puts the greater element above.
-`../structure/corpus-relationships.md` places the greater element at the more
-specific end, which this convention draws below. **The two conventions therefore
-disagree about direction.**
+`../structure/corpus-relationships.md`, "Where the name is borrowed from",
+carries two orderings that run antitone to each other, **so which convention this
+one agrees with depends on which of them is meant.**
+
+**Ordered by extension**, the greatest element is the top corpus, which this
+convention draws above: **the two agree.** **Ordered by constraint**, or under
+the proposal in the same section, the greatest element is the most specific,
+which this convention draws below: **the two disagree.**
 
 **A reader expecting the Hasse convention is meeting a different one, not reading
-a mistake.** Nothing here follows from the ordering; the ordering is named so
-that the disagreement can be seen rather than tripped over.
+a mistake.** Nothing here follows from either ordering; they are named so that
+the agreement and the disagreement can be seen rather than tripped over.

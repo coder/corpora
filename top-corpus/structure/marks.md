@@ -16,6 +16,53 @@ may carry its own mark, which **overrides for its own extent** and does not
 change what surrounds it. **The default site of any mark is the section it
 appears in**, and a mark on the file's top heading reaches the whole file.
 
+## How a mark is written
+
+**Definition, Established.**
+
+**A mark is a bold span containing marks and nothing else**, comma-separated,
+with an optional date, ending in a period.
+
+    **Established.**
+    **Definition, Established.**
+    **Established, 2026-09-01.**
+    **Derived. Work in progress.**
+
+**Nothing else goes inside the span.** Commentary on why the mark was chosen
+follows it, outside the bold, as ordinary prose.
+
+**A mark is the first content of the section it qualifies.** A section may carry
+several, and they sit together at its head; nothing but a mark precedes them.
+
+### Why the form is narrow
+
+**So that a mark can be recognised.** These documents use bold constantly, and a
+bold span containing prose cannot be told from emphasis by anything but reading
+it. **A rule a tool cannot apply is a rule nothing enforces**, which is the
+condition every other convention here is written to avoid.
+
+**Measured rather than supposed.** Before the form was fixed, a search for bold
+spans beginning with a mark's name returned four false positives in this corpus
+alone: two sentences *about* marks, and two beginning "Definitions". **Under the
+form above both classes disappear by construction.**
+
+### What is not a mark
+
+**A sentence naming marks**, however emphasised. *A definition may be
+Established, Open or Disputed* names three and marks nothing.
+
+**Bold emphasis that begins with a mark's name.** *Definitions accumulate
+downward* is not a Definition mark.
+
+### A mark that needs to say more
+
+**Put the mark in the bold span and the rest outside it, within a blockquote.**
+
+> **Specialized.** This section assumes order theory.
+
+**The blockquote is what carries the extra**, so the bold span stays exactly a
+mark and the reader still gets the qualification the mark alone cannot give.
+
 ## Epistemic standing
 
 **How much to believe a section.** Five levels.
@@ -31,8 +78,8 @@ appears in**, and a mark on the file's top heading reaches the whole file.
 
 ### Disputed sits below Open
 
-**Open means no answer. Disputed means answers that do not agree**, which is
-strictly worse: an unanswered question misleads nobody, and conflicting answers
+A section marked Open holds no answer; one marked Disputed holds answers that do
+not agree. **The second is strictly worse**: an unanswered question misleads nobody, and conflicting answers
 will each look usable on their own.
 
 **Look for contradictions.** That is the instruction the mark carries, and it is
@@ -70,6 +117,12 @@ whether it is still true, so it cannot be assessed at all.
 **Weight a Finding highly only if it is fresh enough for its subject.** How fresh
 is enough depends on how fast that subject moves. **A Finding old enough to doubt
 should be rechecked rather than relied on or deleted.**
+
+**This corpus has almost none, and that is expected.** Findings are verifiable
+facts about a subject matter, so **a corpus about a codebase is full of them**
+and a corpus about corpora is not: its subject does not move underfoot the way a
+codebase does. **The mark is heavily used in corpora about code**, which is where
+it earns the dating rule above.
 
 ## Definition
 

@@ -9,7 +9,7 @@ one, which is why it is not in the bootstrap.
 
 ## What the top corpus admits
 
-**Necessity against contingency.** Every corpus is *perforce* subject matter for
+**Established.** **Necessity against contingency.** Every corpus is *perforce* subject matter for
 what the top corpus defines: well-formedness, validity, soundness, the marks.
 **Those are necessary.** A concept that is merely useful, however widely, is
 **contingent** and does not belong there.
@@ -23,7 +23,7 @@ concepts have a home that is not the top corpus.
 
 ## Where things go
 
-**A corpus's theories live in `structure/` and `content/`**, and **definitions
+**Established.** **A corpus's theories live in `structure/` and `content/`**, and **definitions
 and claims sit together within each**, being one theory rather than two kinds of
 thing. What separates the two directories is what the claims are *about*, not
 whether they are definitions.
@@ -77,8 +77,10 @@ produce different content, so the split earns itself.
 
 ## Standing does not apply to structural documents
 
-**Established, 2026-09-01.** Three filenames are exempt from marks, and the list
-is in `marks.md`, "Epistemic standing", not repeated here. **They act within the
+**Established, 2026-09-01.** **Some filenames are exempt from marks. The list is
+in `marks.md`, "Epistemic standing", and is neither repeated nor counted here**,
+a count being a copy that goes stale the moment the list changes, as this one
+did. **They act within the
 structure of a corpus; they are not part of its content.**
 
 **So an error in one is a structural defect rather than a false position.**
@@ -91,7 +93,7 @@ irrelevant to them.
 
 ### The exemption is stated here, not in the exempt files
 
-**Derived, and it is the same argument one level down.** A line in `AGENTS.md`
+**Derived.** The same argument one level down. A line in `AGENTS.md`
 saying *standing does not apply to this file* would itself require the reader to
 know what standing is, **which is the defect it was written to avoid.** A
 smaller claim, falling to the same objection.

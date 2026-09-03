@@ -1,6 +1,6 @@
 # Ordering on corpora
 
-> **Specialized. This file declares itself a site for the contained vocabulary**
+> **Specialized.** This file declares itself a site for the contained vocabulary
 > listed in `corpus-relationships.md`, "Where the name is borrowed from", and
 > uses it throughout. **A reader who has not met order theory can skip the whole
 > file**; nothing outside it depends on what is here.
@@ -9,7 +9,7 @@
 
 ## Reading on gives no ordering worth having
 
-**Established, and it corrects an earlier claim in this file.**
+**Established.** This corrects an earlier claim in this file.
 
 **Reading on is not reflexive**, because the source must possess definitions of
 corpus-hood and an ordinary corpus has none. An earlier version proved
@@ -50,7 +50,7 @@ in context. The division explains the observation rather than being fitted to it
 
 ## Change, and what governs retraction
 
-**Open, and the connection is recorded rather than developed.**
+**Open.** The connection is recorded rather than developed.
 
 The edges between corpora are the **addition and deletion of statements and
 definitions**, which are the operations of belief revision: expansion,
