@@ -60,25 +60,46 @@ locator.**
 
     [<identifier> <locator>]
 
-**Two kinds of identifier.**
+**Two kinds of identifier, and the split is inside against outside.**
 
-- **A path**, for a body held in a repository: `../references.md`. **Relative to
-  the citing file**, so a path in a citation is resolvable by the same rule as any
-  other path in that file.
-- **A key**, for a work held elsewhere:
-  `ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik`. **Keys are the
-  permanent name of an external work** and must be governed, since a work keyed
-  two ways in two documents is the drift the syntax exists to prevent.
+- **A path**, for something **inside this corpus**: `../references.md`.
+  **Relative to the citing file**, so a path in a citation resolves by the same
+  rule as any other path in that file.
+- **A key**, for something **outside it**, whether an external work or another
+  corpus. **What a key names is recorded in `../references.md`** and nowhere
+  else, so a move costs one edit.
 
-**Three kinds of locator.**
+**The identifier is the discriminator.** It says which kind of thing is being
+cited, and therefore how the locator after it is to be read. **This is a sum
+type with the tag in front of it**, which is why the two kinds can share one
+slot without the ambiguity that shape usually carries.
 
-- **`*`** names the whole work and no place in it. **Required rather than
-  omitted**, so that a whole-work citation and a damaged pinpoint are not the
-  same string.
+**A locator is a sequence of steps**, each narrowing the last, and **how a step
+is read depends on the identifier**.
+
+**The steps available.**
+
+- **`*`** names the whole of what the identifier names, and no place in it.
+  **Required rather than omitted**, so that a whole-work citation and a damaged
+  pinpoint are not the same string.
+- **A path**, where the identifier names a corpus. It narrows from the corpus to
+  a file in it, and **resolves against that corpus's root rather than against the
+  citing file** — which is the opposite of a path *identifier*, and is why the
+  two cannot be told apart by shape alone.
 - **A heading**, in double quotes: `"The syntax"`. **This is what prose should
   use**, headings surviving edits that move every line.
 - **A line locator**, `L12` or `L12-L40`. **For material that does not move**: a
   file taken as fixed, or a work whose text is settled.
+
+**How the sequence resolves, by identifier.**
+
+- **A path identifier** takes a within-file step: `*`, a heading, or a line.
+- **A corpus key** takes a path step first, then a within-file step:
+  `[ref-top-corpus structure/marks.md "Epistemic standing"]`.
+- **A work key** takes `*` or a within-work step.
+
+**A step that the identifier's kind does not admit is a malformed citation**, not
+a citation to be interpreted charitably.
 
 ## Line numbering
 
@@ -162,6 +183,22 @@ first three words of the title with each capitalised, function words such as
 **Two things about it are unverified**: where numeric disambiguation starts, and
 which title field `shorttitle` reads. Both want one test against a real library
 before being relied on.
+
+### Citing another corpus
+
+**A corpus is cited by key like any other outside thing**, and the entry in
+`../references.md` records where it is.
+
+**This is the corpus's exit point for corpus-to-corpus citation.** Every such
+citation passes through it, so **what a corpus depends on can be read off one
+file** instead of gathered by scanning every file that cites.
+
+**`defining` is the word for the relation**, not a label on a corpus: *A is the
+defining corpus for B* separates them where calling a corpus a defining corpus
+does not. See `corpus-relationships.md`, "The top corpus".
+
+**The top corpus has no such entries**, citing no corpus by construction. **So
+this apparatus is invisible from here** and is exercised only by a corpus below.
 
 ### Where entries live
 

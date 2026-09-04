@@ -33,28 +33,71 @@ serves findability, so **bootstrap need overrides genre for something brief**. A
 one-line consequence that an agent must have in order to apply a definition stays
 with the definition rather than being correct and unreachable.
 
-## Finding aid and overview, which differ by direction
+## Should have, and the cost of absence
 
-**Established, 2026-09-01.** A corpus directory may hold two documents about
-itself, distinguished by **the reader's initial state of knowledge** rather than
-by audience.
+**Established.** **A *should have* states a cost, or it is a preference wearing a
+modality.** A reader given a should with no cost has two options, comply blindly
+or ignore it, and both are wrong.
+
+**Stating the cost also sorts the modality.** If the cost is nil the rule is not
+a should; if the cost cannot be paid it is a must. **The rule decides itself once
+the cost is written**, which is why the cost is required and not merely
+encouraged.
+
+## Navigation
+
+**Established.** **A corpus's navigational documents get a reader somewhere.**
+They do not claim anything about the subject matter, which is why **none of them
+carries a mark**: a document that points has nothing to be more or less believed.
+
+**Three positions**, distinguished by where the reader is coming from and going
+to.
+
+| position   | document                             | modality                  |
+|------------|--------------------------------------|---------------------------|
+| **entry**  | `AGENTS.md`                          | should have               |
+| **within** | `CORPUS.md` contents, `README.md`    | must have; should have    |
+| **exit**   | `interpretation/`, `references.md`   | must have; may have       |
+
+### Entry
+
+**`AGENTS.md` is where a reader arrives from outside any corpus.** It is an
+instruction saying where to go, **and following it requires no corpus context**,
+which is what makes it an entry rather than a finding aid.
+
+**Should have. The cost of absence**: an agent arriving from outside has no way
+in, **and cannot recover one**, because recovering it would mean already knowing
+the convention the file exists to convey. **The cost falls on every arrival and
+is not payable by effort.**
+
+**For a corpus reachable by reference from outside, that cost is high enough that
+the modality is arguably a must.** Not settled.
+
+### Within
+
+**Two documents, distinguished by the reader's initial state of knowledge**
+rather than by audience.
 
 - **`CORPUS.md` is the finding aid**, and **the only document that carries that
   name.** The reader starts from a **term or a need** and wants to know where in
   the corpus to go, or whether to go at all.
 - **`README.md` is orientation.** The reader starts from a **directory** and does
   not know what is in it. Direction: location to contents.
-- **`AGENTS.md` is an entry point.** Not a finding aid: it is an instruction
-  saying where to go, valuable precisely because **following it requires no
-  corpus context.**
 
-### The two audiences want opposite things from a finding aid
+**Audience is the wrong axis.** These are public files, any declaration of
+audience is prose, and prose binds no reader. **Direction is a property of the
+reader's need** and holds whoever the reader is.
 
-**An agent's finding aid is a search.** It does not browse, and a term-to-location
-map is largely redundant when the term is searchable. **What it cannot get by
-searching is permission to skip**, its scarce resource being context rather than
-search. So what it needs is: what must be read, what may be read on demand, and
-what may be skipped.
+**`README.md` should have. The cost of absence**: a human arriving at the
+directory infers its contents from a file listing. **Recoverable, slowly**, and
+the cost falls on one reader once rather than on every arrival.
+
+#### The two audiences want opposite things from a finding aid
+
+**An agent's finding aid is a search.** It does not browse, and a
+term-to-location map is largely redundant when the term is searchable. **What it
+cannot get by searching is permission to skip**, its scarce resource being
+context rather than search.
 
 **A human's finding aid is a map.** It cannot search the corpus in its head or
 hold the file tree, and arrives not knowing what exists. **What it needs is
@@ -67,30 +110,49 @@ serves the agent and denies the human the index they wanted. **The rule is
 correct and its audience should be stated**, because a large corpus will make
 that denial felt.
 
-**Audience is the wrong axis.** These are public files, any declaration of
-audience is prose, and prose binds no reader. **Direction is a property of the
-reader's need** and holds whoever the reader is.
+### Exit
 
-**The test for whether the split is real**: if the two would say the same
-things, it is duplication and a drift surface. Two directions of learning
-produce different content, so the split earns itself.
+**An exit points out of the corpus.**
 
-## Standing does not apply to structural documents
+**`interpretation/` points at another body**, a reading being a connection
+between this corpus and something outside it.
 
-**Established, 2026-09-01.** **Some filenames are exempt from marks. The list is
-in `marks.md`, "Files that carry no marks", and is neither repeated nor counted
-here**,
-a count being a copy that goes stale the moment the list changes, as this one
-did. **They act within the
-structure of a corpus; they are not part of its content.**
+**The exception sits here because it must**: **a self-interpretation is not an
+exit.** It reads the corpus onto itself and leaves nothing. **Only a corpus that
+defines corpus-hood has one**, so the exception is confined to the bootstrapping
+cases.
 
-**So an error in one is a structural defect rather than a false position.**
-There is nothing to retract, and the damage is to the utility of the corpus as a
-whole rather than to one claim.
+| corpus                              | its interpretations                            | exits |
+|-------------------------------------|------------------------------------------------|-------|
+| the top corpus                      | a self-interpretation                          | none  |
+| another corpus-defining corpus      | a self-interpretation, and its reading as a corpus | one   |
+| an ordinary corpus                  | its reading as a corpus                        | one   |
 
-**For `CORPUS.md` this holds in every corpus**, not only the top one. Its
-assertions are structural by definition, so epistemic status is simply
-irrelevant to them.
+**The middle row is the case that shows both**, and none exists yet.
+
+**`references.md` points at external works and at other corpora.** Every citation
+leaving the corpus passes through it, so **what a corpus depends on can be read
+off one file.** See `citation.md`, "Citing another corpus".
+
+### `CORPUS.md` does something that is not navigation
+
+**Its presence is constitutive.** A directory is a corpus because that file is
+there, and no amount of navigating makes a directory into anything.
+
+**So it does double duty**: **its presence is structural and its contents are
+navigational.** That is an exception rather than a pattern, it is acknowledged
+rather than tidied away, and **no other document has both jobs.**
+
+## Standing does not apply to navigational documents
+
+**Established, 2026-09-01.** Some filenames are exempt from marks. **The list
+and the reason are both in `marks.md`, "Files that carry no marks"**, and neither
+is repeated here; the exempt files are the navigational ones set out under
+"Navigation" above.
+
+**What follows from it, and is not stated there: an error in one is a structural
+defect rather than a false position.** There is nothing to retract, and the
+damage is to the utility of the corpus as a whole rather than to one claim.
 
 ### The exemption is stated here, not in the exempt files
 

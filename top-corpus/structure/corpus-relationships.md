@@ -107,9 +107,15 @@ onto.** It reads on every corpus, including itself.
 
 ***Top* is a borrowed name.** Where it is borrowed from is below.
 
-**`defining corpus` is retired.** All corpora contain definitions, so the term
-does not separate the one that defines corpus-hood from the rest. **`top corpus`
-replaces it.**
+**`defining corpus` names a relation and not a thing.** *A is the defining
+corpus for B* says how two corpora stand to one another. **There is no such
+thing as "the defining corpus" on its own**, since every corpus contains
+definitions and the phrase would separate nothing.
+
+**It is not a synonym for `top corpus`.** **Many corpora may be defining
+corpora**, each for whatever reads on it. **There is exactly one top corpus**,
+and it is the defining corpus for whatever reads on it directly, which is not
+necessarily everything: a corpus with a nearer definer has that one instead.
 
 **`working corpus` is not a structural term and should not be used as one.** It
 names **the site where the focus of the work currently is**, a fact about

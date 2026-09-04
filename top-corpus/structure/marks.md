@@ -300,9 +300,12 @@ unchallenged.
 ## Files that carry no marks
 
 **Four filenames carry no marks at all, wherever they occur**: `AGENTS.md`,
-`README.md`, `CORPUS.md` and `references.md`. They act within the structure of a
-corpus rather than forming part of its content, so nothing in them is a claim,
-**and the absence is not a silence to be interpreted.**
+`README.md`, `CORPUS.md` and `references.md`.
+
+**They are the corpus's navigational documents, and a navigational document
+points rather than claims.** Nothing in them is a claim, so there is nothing for
+a mark to qualify, **and the absence is not a silence to be interpreted.** The
+positions they occupy are set out in `corpus-structure.md`, "Navigation".
 
 **Every other file carries marks**, including files that define rather than
 assert. **This is the whole of the exemption**; it is not stated anywhere else.

@@ -1,7 +1,26 @@
 # References
 
-**Every external work this corpus cites, in one place.** A citation elsewhere
-names a key; the entry for that key is here.
+**Everything outside this corpus that it cites, in one place**: external works,
+and other corpora. A citation elsewhere names a key; the entry for that key is
+here.
+
+**This is the corpus's exit point.** Every citation leaving the corpus passes
+through it, so **what the corpus depends on can be read off this file** rather
+than gathered by scanning.
+
+## Corpora
+
+**None.** This is the top corpus and it cites no corpus, so it has no entries
+here. **A corpus below would have one row per defining corpus it cites:**
+
+| key                | corpus         | at             |
+|--------------------|----------------|----------------|
+| `ref-top-corpus`   | the top corpus | `../top-corpus` |
+
+**The path is relative to this file.** Moving a cited corpus is one edit here and
+none anywhere else, which is the whole point of routing citations through a key.
+
+## Works
 
 **This file carries no marks.** Its entries are records rather than claims, so
 standing does not apply to them. See `structure/marks.md`.

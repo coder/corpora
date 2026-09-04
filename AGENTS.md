@@ -80,11 +80,14 @@ here keeps the set finite and findable.
 `misalignment` appears there and in
 `top-corpus/structure/completeness_precondition.md`.
 
-**Retired, and not to be reintroduced.** `defining corpus`, because all corpora
-contain definitions and it does not separate them; `working corpus`, because it
-names where attention is rather than a structural position. **Neither is
-provisional**: both have been replaced, and they appear only in the passage of
-`top-corpus/structure/corpus-relationships.md` that retires them.
+**Retired, and not to be reintroduced.** `working corpus`, because it names
+where attention is rather than a structural position. **It is not provisional**:
+it has been replaced, and appears only in the passage of
+`top-corpus/structure/corpus-relationships.md` that retires it.
+
+**`defining corpus` is a relation, not a name.** *A is the defining corpus for
+B* is settled and in use. **It is not a synonym for `top corpus`**: many corpora
+may be defining corpora, and there is exactly one top corpus. Same passage.
 
 **`top corpus` is the settled term** for the corpus nothing is above. It is an
 arbitrarily designated name, borrowed from a technical sense defined elsewhere,

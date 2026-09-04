@@ -9,9 +9,16 @@ another. Read it when the question is about corpora. **Any question about a
 particular subject matter belongs to the corpus for that subject, not to this
 one.**
 
-**This file is a self-declaration.** It asserts that this directory is a corpus.
-It does not assert that the corpus is any good, and nothing here has been
-checked by anything.
+**This file does two things, and they are different in kind.**
+
+**Its presence declares that this directory is a corpus**, which is what makes it
+one. **The declaration says nothing about whether the corpus is any good**, and
+nothing here has been checked by anything.
+
+**Its contents are this corpus's finding aid. A finding aid tells a reader where
+in a body to go, and whether to go at all.** What else that means, how it differs
+from orientation and from an entry point, and whose interest is served by keeping
+this file short, are in `structure/corpus-structure.md`, "Navigation".
 
 ## Files required for a complete bootstrap
 
@@ -23,11 +30,11 @@ which is set out below.
 
 1. **`CORPUS.md`**, this file. The declaration, what is here, and this listing.
 2. **`structure/marks.md`**. What a section is, and the marks that qualify one.
-   **Every section in every corpus carries these**, and they are uninterpretable
-   without it.
+   **Every section in every corpus is qualified by a mark, whether or not it
+   carries one of its own**, since a mark reaches every subsection beneath it.
 3. **`structure/structure-of-a-corpus.md`**. **The distinction between
-   structure and content**, without which the two directories and the marks are
-   uninterpretable, and what a corpus must have.
+   structure and content**, without which `structure/`, `content/` and the marks
+   are uninterpretable, and what a corpus must have.
 4. **`structure/correctness.md`**. Well-formed, valid and sound. **Read the
    definition of a well-formed corpus first**; it is a predicate on a directory
    and depends on nothing else.
@@ -84,9 +91,9 @@ bootstrapping means here.
 **The bootstrap above lists what must be read. This names what else a reader is
 likely to want**, and nothing named there is repeated here.
 
-**It is not complete, by the rule that this file is a finding aid and not an
-index.** `structure/` holds more than is named below, and **the way to see all of
-it is to list the directory**, which costs nothing and stays true.
+**It is not complete, this file being a finding aid and not an index.**
+`structure/` holds more than is named below, and **the way to see all of it is to
+list the directory**, which costs nothing and stays true.
 
 - `structure/` holds this corpus's structural theory: the language for
   describing corpus structure, and the claims that hold of it.
