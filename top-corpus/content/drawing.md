@@ -26,9 +26,9 @@ formal strength is a choice about legibility.
 **This cites the orderings rather than deriving anything from them.**
 
 A Hasse diagram conventionally puts the greater element above.
-`../structure/corpus-relationships.md`, "Where the name is borrowed from",
-carries two orderings that run antitone to each other, **so which convention this
-one agrees with depends on which of them is meant.**
+`[self structure/corpus-relationships.md "Where the name is borrowed from"]`
+carries two orderings that run antitone to each other, **so which convention
+this one agrees with depends on which of them is meant.**
 
 **Ordered by extension**, the greatest element is the top corpus, which this
 convention draws above: **the two agree.** **Ordered by constraint**, or under

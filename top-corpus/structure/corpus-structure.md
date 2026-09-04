@@ -23,10 +23,10 @@ concepts have a home that is not the top corpus.
 
 ## Where things go
 
-**Established.** **A corpus's theories live in `structure/` and `content/`**, and **definitions
-and claims sit together within each**, being one theory rather than two kinds of
-thing. What separates the two directories is what the claims are *about*, not
-whether they are definitions.
+**Established.** **A corpus's theories live in `{structure/}` and
+`{content/}`**, and **definitions and claims sit together within each**, being
+one theory rather than two kinds of thing. What separates the two directories is
+what the claims are *about*, not whether they are definitions.
 
 **And unless it is a short instruction a reader needs at bootstrap.** The rule
 serves findability, so **bootstrap need overrides genre for something brief**. A
@@ -53,15 +53,15 @@ carries a mark**: a document that points has nothing to be more or less believed
 **Three positions**, distinguished by where the reader is coming from and going
 to.
 
-| position   | document                             | modality                  |
-|------------|--------------------------------------|---------------------------|
-| **entry**  | `AGENTS.md`                          | should have               |
-| **within** | `CORPUS.md` contents, `README.md`    | must have; should have    |
-| **exit**   | `interpretation/`, `references.md`   | must have; may have       |
+| position   | document                               | modality               |
+|------------|----------------------------------------|------------------------|
+| **entry**  | `{AGENTS.md}`                          | should have            |
+| **within** | `{CORPUS.md}` contents, `{README.md}`  | must have; should have |
+| **exit**   | `{interpretation/}`, `{references.md}` | must have; may have    |
 
 ### Entry
 
-**`AGENTS.md` is where a reader arrives from outside any corpus.** It is an
+**`{AGENTS.md}` is where a reader arrives from outside any corpus.** It is an
 instruction saying where to go, **and following it requires no corpus context**,
 which is what makes it an entry rather than a finding aid.
 
@@ -78,17 +78,17 @@ the modality is arguably a must.** Not settled.
 **Two documents, distinguished by the reader's initial state of knowledge**
 rather than by audience.
 
-- **`CORPUS.md` is the finding aid**, and **the only document that carries that
+- **`{CORPUS.md}` is the finding aid**, and **the only document that carries that
   name.** The reader starts from a **term or a need** and wants to know where in
   the corpus to go, or whether to go at all.
-- **`README.md` is orientation.** The reader starts from a **directory** and does
+- **`{README.md}` is orientation.** The reader starts from a **directory** and does
   not know what is in it. Direction: location to contents.
 
 **Audience is the wrong axis.** These are public files, any declaration of
 audience is prose, and prose binds no reader. **Direction is a property of the
 reader's need** and holds whoever the reader is.
 
-**`README.md` should have. The cost of absence**: a human arriving at the
+**`{README.md}` should have. The cost of absence**: a human arriving at the
 directory infers its contents from a file listing. **Recoverable, slowly**, and
 the cost falls on one reader once rather than on every arrival.
 
@@ -105,8 +105,8 @@ coverage**, a listing complete enough that anything present can be located from
 it.
 
 **These pull opposite ways, and one rule already picks a side.** *Enough to find
-things, and no more; a finding aid, not an index* keeps `CORPUS.md` short, which
-serves the agent and denies the human the index they wanted. **The rule is
+things, and no more; a finding aid, not an index* keeps `{CORPUS.md}` short,
+which serves the agent and denies the human the index they wanted. **The rule is
 correct and its audience should be stated**, because a large corpus will make
 that denial felt.
 
@@ -114,7 +114,7 @@ that denial felt.
 
 **An exit points out of the corpus.**
 
-**`interpretation/` points at another body**, a reading being a connection
+**`{interpretation/}` points at another body**, a reading being a connection
 between this corpus and something outside it.
 
 **The exception sits here because it must**: **a self-interpretation is not an
@@ -122,20 +122,20 @@ exit.** It reads the corpus onto itself and leaves nothing. **Only a corpus that
 defines corpus-hood has one**, so the exception is confined to the bootstrapping
 cases.
 
-| corpus                              | its interpretations                            | exits |
-|-------------------------------------|------------------------------------------------|-------|
-| the top corpus                      | a self-interpretation                          | none  |
-| another corpus-defining corpus      | a self-interpretation, and its reading as a corpus | one   |
-| an ordinary corpus                  | its reading as a corpus                        | one   |
+| corpus                         | its interpretations                                | exits |
+|--------------------------------|----------------------------------------------------|-------|
+| the top corpus                 | a self-interpretation                              | none  |
+| another corpus-defining corpus | a self-interpretation, and its reading as a corpus | one   |
+| an ordinary corpus             | its reading as a corpus                            | one   |
 
 **The middle row is the case that shows both**, and none exists yet.
 
-**`references.md` points at external works and at other corpora.** Every
+**`{references.md}` points at external works and at other corpora.** Every
 citation leaving the corpus passes through it, so **what a corpus depends on can
 be read off one file.** See
 `[self structure/citation.md "Citing another corpus"]`.
 
-### `CORPUS.md` does something that is not navigation
+### `{CORPUS.md}` does something that is not navigation
 
 **Its presence is constitutive.** A directory is a corpus because that file is
 there, and no amount of navigating makes a directory into anything.
@@ -158,17 +158,17 @@ damage is to the utility of the corpus as a whole rather than to one claim.
 
 ### The exemption is stated here, not in the exempt files
 
-**Derived.** The same argument one level down. A line in `AGENTS.md`
+**Derived.** The same argument one level down. A line in `{AGENTS.md}`
 saying *standing does not apply to this file* would itself require the reader to
 know what standing is, **which is the defect it was written to avoid.** A
 smaller claim, falling to the same objection.
 
 **What only a corpus-literate reader needs belongs in the corpus. What a cold
-reader needs belongs in the file.** `AGENTS.md` is reachable by reference from
+reader needs belongs in the file.** `{AGENTS.md}` is reachable by reference from
 outside any corpus, so an agent arriving there has no corpus context by
 construction, and the file must not require any.
 
-**The rule generalises past standing: define, do not depend.** `AGENTS.md` may
+**The rule generalises past standing: define, do not depend.** `{AGENTS.md}` may
 define a convention and point at things. It may not use marks, containment
 declarations, or citation syntax to make itself intelligible.
 

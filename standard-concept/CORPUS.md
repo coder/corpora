@@ -21,12 +21,12 @@ nowhere. This corpus is that somewhere.
 
 ## What is here
 
-- `structure/` holds its structural theory. **This corpus makes no claims about
+- `{structure/}` holds its structural theory. **This corpus makes no claims about
   corpora, so nothing belongs there** and nothing ever will. **A file found there
   is misplaced**, which is a stronger statement than a count and does not go
   stale.
-- `content/` holds its claims.
-- `interpretation/` holds readings of this corpus onto other bodies.
+- `{content/}` holds its claims.
+- `{interpretation/}` holds readings of this corpus onto other bodies.
 
 ## Standing
 

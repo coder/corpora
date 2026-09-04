@@ -1,7 +1,7 @@
 # Corpus: the top corpus
 
 **A corpus is a body of claims about some subject matter, held in a directory
-that a `CORPUS.md` at its root declares to be one.**
+that a `{CORPUS.md}` at its root declares to be one.**
 
 **This corpus's subject matter is corpora themselves**: what one is, how one is
 authored, how its claims are marked, and how one corpus stands in relation to
@@ -29,13 +29,13 @@ can be read on demand.
 **Read in this order. The order is not arbitrary and there is no cycle in it**,
 which is set out below.
 
-1. **`CORPUS.md`**, this file. The declaration, what is here, and this listing.
+1. **`{CORPUS.md}`**, this file. The declaration, what is here, and this listing.
 2. **`structure/marks.md`**. What a section is, and the marks that qualify one.
    **Every section in every corpus is qualified by a mark, whether or not it
    carries one of its own**, since a mark reaches every subsection beneath it.
 3. **`structure/structure-of-a-corpus.md`**. **The distinction between
-   structure and content**, without which `structure/`, `content/` and the marks
-   are uninterpretable, and what a corpus must have.
+structure and content**, without which `{structure/}`, `{content/}` and the
+marks are uninterpretable, and what a corpus must have.
 4. **`structure/correctness.md`**. Well-formed, valid and sound. **Read the
    definition of a well-formed corpus first**; it is a predicate on a directory
    and depends on nothing else.
@@ -58,8 +58,8 @@ corpus. **That appearance comes from taking a consequence for a definition.**
 
 The definitions run in a line:
 
-1. **A well-formed corpus** is a directory with `CORPUS.md`, `structure/`,
-   `content/` and `interpretation/`. **This needs no other corpus, no
+1. **A well-formed corpus** is a directory with `{CORPUS.md}`, `{structure/}`,
+   `{content/}` and `{interpretation/}`. **This needs no other corpus, no
    interpretation, and no relation.** It is decidable by looking.
 2. **Reading on** is defined using the predicate above. The predicate does not
    use it.
@@ -93,22 +93,22 @@ bootstrapping means here.
 likely to want**, and nothing named there is repeated here.
 
 **It is not complete, this file being a finding aid and not an index.**
-`structure/` holds more than is named below, and **the way to see all of it is to
-list the directory**, which costs nothing and stays true.
+`{structure/}` holds more than is named below, and **the way to see all of it is
+to list the directory**, which costs nothing and stays true.
 
-- `structure/` holds this corpus's structural theory: the language for
+- `{structure/}` holds this corpus's structural theory: the language for
   describing corpus structure, and the claims that hold of it.
-- `content/` holds its content theory. **This corpus asserts almost nothing
+- `{content/}` holds its content theory. **This corpus asserts almost nothing
   about arbitrary subject matter, which is the point of it**, so this directory
   is not expected to accumulate. Only
   `content/drawing.md`, the direction conventions for diagrams, **attached to
   the corpus definition because a drawing is a standard way of communicating
   about corpora and the orientation is arguably part of what *top* means.**
-- `interpretation/` holds readings of this corpus onto other bodies, and onto
+- `{interpretation/}` holds readings of this corpus onto other bodies, and onto
   itself.
-- `references.md` holds every external work this corpus cites, in one file so
+- `{references.md}` holds every external work this corpus cites, in one file so
   that a reader of any other file need not load them.
-- Within `structure/`, beyond the bootstrap: `structure/citation.md`,
+- Within `{structure/}`, beyond the bootstrap: `structure/citation.md`,
   **copied from another repository and to be replaced by a
   definition-by-reference**; `structure/content-of-a-corpus.md`,
   `structure/additional-marks.md` for marks qualifying a document's state, and
@@ -131,7 +131,7 @@ to Gödel. **"No outgoing reference" would be too strong**, and would also inver
 the arrow, this corpus being the source for every corpus and so the tail of
 many.
 
-**It reads on itself**, which is why it carries a `CORPUS.md` like any other.
+**It reads on itself**, which is why it carries a `{CORPUS.md}` like any other.
 **That is a peculiarity of this corpus rather than of the relation**: reading on
 requires the source to define corpus-hood, and only this corpus does. See
 `[self structure/corpus-relationships.md "Only a corpus that defines corpus-hood can be a source"]`.

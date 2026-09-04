@@ -37,8 +37,8 @@ lands, and listing the directory answers it.
 **An expectation is different and does belong.** Whether a directory will ever
 fill is not recoverable from the filesystem, and *none yet* and *none ever* call
 for opposite responses. **Such a declaration is authoritative in a corpus's
-`CORPUS.md`**; a directory's own README may be consistent with it and is not the
-authority.
+`{CORPUS.md}`**; a directory's own README may be consistent with it and is not
+the authority.
 
 ## Marks
 
@@ -71,10 +71,10 @@ something or you have simply not read the part that answers it.
 These are in use and not settled. Renaming them is expected, and listing them
 here keeps the set finite and findable.
 
-| Term           | Provisional because                                          |
-|----------------|--------------------------------------------------------------|
-| `alignment`    | Used and defined nowhere here.                               |
-| `misalignment` | Same, and it names a category as well as an instance.        |
+| Term           | Provisional because                                   |
+|----------------|-------------------------------------------------------|
+| `alignment`    | Used and defined nowhere here.                        |
+| `misalignment` | Same, and it names a category as well as an instance. |
 
 `alignment` appears in `top-corpus/interpretation/README.md` only.
 `misalignment` appears there and in

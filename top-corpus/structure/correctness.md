@@ -59,9 +59,9 @@ where soundness is the property that what a system proves is true.
 definitions and claims of one body onto aspects of another.
 
 **Which theory is the source is what separates the two kinds**, and the tag is
-already in the corpus's own layout. **A source in `structure/` maps onto another
-corpus**, which is reading on. **A source in `content/` maps onto whatever that
-content is about**, code most often.
+already in the corpus's own layout. **A source in `{structure/}` maps onto
+another corpus**, which is reading on. **A source in `{content/}` maps onto
+whatever that content is about**, code most often.
 
 **So the source restriction on reading on is a consequence, not a stipulation.**
 Only a corpus with a non-empty structural theory can read on anything, and almost
@@ -80,9 +80,9 @@ claim and the mark definitions alone.
 **A valid claim.** A well-formed claim whose named terms are defined and whose
 cited locations resolve. Requires the things it names to be present.
 
-**A well-formed corpus.** A directory with a `CORPUS.md` at its root, and
-`structure/`, `content/` and `interpretation/` directories. **Decidable from the
-directory alone**, with no other corpus present and nothing opened.
+**A well-formed corpus.** A directory with a `{CORPUS.md}` at its root, and
+`{structure/}`, `{content/}` and `{interpretation/}` directories. **Decidable
+from the directory alone**, with no other corpus present and nothing opened.
 
 **A valid corpus.** A well-formed corpus carrying a sound interpretation from the
 top corpus onto itself. Requires both bodies, so no scan decides it.
@@ -95,6 +95,5 @@ top corpus onto itself. Requires both bodies, so no scan decides it.
 
 ## References
 
-Entries are in `[self references.md *]`, one file for the whole corpus. The
-borrowings above are `[ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik
+The borrowings above are `[ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik
 *]` and `[ref-1929-Godel-UberVollstandigkeitLogikkalkuls *]`.

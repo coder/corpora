@@ -37,8 +37,8 @@ another body.
 
 Given a directory, report whether it has:
 
-- `CORPUS.md` at its root, whose presence is what makes the directory a corpus;
-- `structure/`, `content/` and `interpretation/`, each **permitted to be
+- `{CORPUS.md}` at its root, whose presence is what makes the directory a corpus;
+- `{structure/}`, `{content/}` and `{interpretation/}`, each **permitted to be
   empty**.
 
 Given a workspace, report which directories are corpora, so that a scan can find
@@ -56,7 +56,7 @@ practice for checks whose subject is missing.
 
 **Not yet started**, in the sense `../structure/additional-marks.md`
 gives that phrase. Written as prose rather than as a mark, this being a
-`README.md` and so exempt from marks.
+`{README.md}` and so exempt from marks.
 
 **The recognition criterion it needs now exists**, in
 `[self structure/marks.md "How a mark is written"]`: a mark is a bold

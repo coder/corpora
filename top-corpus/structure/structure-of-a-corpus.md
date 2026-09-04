@@ -21,7 +21,7 @@ implication separately.**
 
 **Three consequences follow, and they are why the distinction is bootstrap.**
 
-- **The two live in separate directories**, `structure/` and `content/`, so the
+- **The two live in separate directories**, `{structure/}` and `{content/}`, so the
   boundary is visible rather than remembered.
 - **A contradiction in one does not reach the other.** The damage is partitioned
   by construction rather than by an argument about relevance.
@@ -37,8 +37,8 @@ implication separately.**
 
 **Subject matter is a sum with two variants, structure and content.** It is a
 proper sum, not an untagged one: **the discriminator is the directory.** A claim
-in `structure/` is structural and a claim in `content/` is content, and nothing
-else has to be consulted.
+in `{structure/}` is structural and a claim in `{content/}` is content, and
+nothing else has to be consulted.
 
 **So use *subject matter* where either variant will do, and name the variant
 where it matters.** *Findings holds verifiable facts about the subject matter* is
@@ -48,11 +48,11 @@ correct as written, a Finding being able to concern either.
 content *because it is about the subject matter* says nothing, both variants
 being about it.
 
-**The two variants are radically lopsided in practice.** `structure/` holds
+**The two variants are radically lopsided in practice.** `{structure/}` holds
 claims about corpora, so **almost every corpus has an empty one**, and the top
 corpus is close to the only one that ever fills it. **The symmetry of the two
 directory names is misleading**: an author who expects both to fill will put
-things in `structure/` that are not about corpora at all.
+things in `{structure/}` that are not about corpora at all.
 
 **The boundary blocks implication, not citation.** Content claims are marked by
 standing, which is structural, so content cites structure constantly. **A
@@ -66,18 +66,18 @@ assert.
 
 **Established.** Four things, of which the first carries the weight.
 
-**A `CORPUS.md` at the directory root.** Its presence is what marks the directory
-as a corpus, and nothing about its contents is consulted to establish that. **Its
-contents are the corpus's finding aid**, and no other document carries that
-name.
+**A `{CORPUS.md}` at the directory root.** Its presence is what marks the
+directory as a corpus, and nothing about its contents is consulted to establish
+that. **Its contents are the corpus's finding aid**, and no other document
+carries that name.
 
-**A `structure/` directory.** The corpus's structural theory. **Permitted to be
+**A `{structure/}` directory.** The corpus's structural theory. **Permitted to
+be empty.**
+
+**A `{content/}` directory.** The corpus's content theory. **Permitted to be
 empty.**
 
-**A `content/` directory.** The corpus's content theory. **Permitted to be
-empty.**
-
-**An `interpretation/` directory.** Every reading in which this corpus is one
+**An `{interpretation/}` directory.** Every reading in which this corpus is one
 end: readings from its theories onto other bodies, and the reading from the top
 corpus onto it that makes it valid. **Permitted to be empty**, and a corpus that
 has just been declared has none.
@@ -87,14 +87,15 @@ not be rederived on every encounter. **A reading that records only where two
 bodies disagree makes the reader establish agreement afresh every time**, which
 is the cost the directory exists to avoid.
 
-**The names are fixed**, so that a scan can find them and a `CORPUS.md` need not
-say where they are. **The directories are required even while empty**, because an
-empty directory says *none yet* where a missing one says nothing at all.
+**The names are fixed**, so that a scan can find them and a `{CORPUS.md}` need
+not say where they are. **The directories are required even while empty**,
+because an empty directory says *none yet* where a missing one says nothing at
+all.
 
 **Formally this is well-formedness**, defined in
 `[self structure/correctness.md *]`.
 
-### The name `CORPUS.md` is settled
+### The name `{CORPUS.md}` is settled
 
 **Established, 2026-08-30. Two independent arguments support it, from directions
 that do not touch**, which is a better position than either alone.
@@ -112,13 +113,13 @@ and prevents drift entirely**, which is worth doing in a few places and no more.
 **Filenames of this kind are a scarce resource**, and spending one here is
 apposite.
 
-It sits beside `AGENTS.md` where a repository has one, and they do not compete:
-`AGENTS.md` carries instructions to an agent, `CORPUS.md` is the corpus's own
-identity and finding aid.
+It sits beside `{AGENTS.md}` where a repository has one, and they do not
+compete: `{AGENTS.md}` carries instructions to an agent, `{CORPUS.md}` is the
+corpus's own identity and finding aid.
 
-## `CORPUS.md` declares, and declares nothing about quality
+## `{CORPUS.md}` declares, and declares nothing about quality
 
-**Established.** The point most likely to be misread. `CORPUS.md` is a
+**Established.** The point most likely to be misread. `{CORPUS.md}` is a
 **self-declaration of being a corpus**. It is not a declaration of being a good
 one, and no part of it is checked by anything at the time it is written.
 
@@ -126,7 +127,7 @@ one, and no part of it is checked by anything at the time it is written.
 to the empty corpus: the one that places no restrictions and is therefore
 satisfied by everything. **That is a real position and not an error state.**
 
-## What `CORPUS.md` should carry
+## What `{CORPUS.md}` should carry
 
 **Open.** A first attempt.
 
@@ -146,8 +147,8 @@ Then:
 - **The files required for its own bootstrap.** Each corpus enumerates its own;
   the top corpus's listing is not a template.
 
-Nothing needs to say where `structure/`, `content/` and `interpretation/` are,
-the names being fixed.
+Nothing needs to say where `{structure/}`, `{content/}` and `{interpretation/}`
+are, the names being fixed.
 
 ## Open questions
 

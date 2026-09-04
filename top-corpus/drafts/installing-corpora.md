@@ -53,7 +53,7 @@ below. It is not a requirement.
 
 ## Part one: reading
 
-Add this to the target repository's `CLAUDE.md`.
+Add this to the target repository's `{CLAUDE.md}`.
 
 ```markdown
 ## Corpora
@@ -72,7 +72,7 @@ rather than fail.
 ```
 
 **Two sentences were removed from an earlier version of this block**: that a
-directory is a corpus when it has a `CORPUS.md` at its root, and that the file
+directory is a corpus when it has a `{CORPUS.md}` at its root, and that the file
 says what the corpus covers. **Both are general facts held in the top corpus**,
 so a copy here would be a second thing to maintain in every repository that
 installs. **The block does not need them, because it enumerates the corpora.** A
@@ -88,11 +88,11 @@ can write it, and it changes when that repository changes.
 **Ensure the path satisfies the predicate above.** It names a filesystem
 location, never the repository name.
 
-**Ensure the block names `CORPUS.md` rather than describing it.** A file name
+**Ensure the block names `{CORPUS.md}` rather than describing it.** A file name
 can be acted on; a description of a file's role cannot.
 
 **The block should carry no content that is true elsewhere.** In particular it
-should not reproduce anything from the top corpus's own `CORPUS.md`. A copy
+should not reproduce anything from the top corpus's own `{CORPUS.md}`. A copy
 becomes a second thing to maintain, and then a wrong thing, in every repository
 holding one.
 
@@ -101,8 +101,8 @@ holding one.
 **Not yet started.**
 
 What it has to cover: how the target repository obtains the programs under
-`tools/`, how it invokes them over its own corpus directories, and how they are
-pinned so that a check means the same thing twice.
+`{tools/}`, how it invokes them over its own corpus directories, and how they
+are pinned so that a check means the same thing twice.
 
 ## Degrading when the checkout is absent
 
@@ -123,7 +123,7 @@ so.
    startup file has been read before corpus work.
 3. Removing the checkout produces a statement of absence rather than an error.
 
-**A check for the first two would suit `tools/`**, being a question about
+**A check for the first two would suit `{tools/}`**, being a question about
 whether an installation is well-formed rather than about any subject matter.
 
 ## Open questions

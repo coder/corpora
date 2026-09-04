@@ -115,6 +115,92 @@ belongs here*. **A placeholder is greppable, countable, and can be worked
 through**, and an old one says something about whether it is going to be
 resolved.
 
+## Every mention takes one of three forms
+
+**Established.** **A name in backticks is one of three things, and its form says
+which.**
+
+| form                          | denotes                     | rigid |
+|-------------------------------|-----------------------------|-------|
+| `` `{structure/}` ``          | a position every corpus has | no    |
+| `` `top-corpus/tools/` ``     | one thing in one corpus     | yes   |
+| `` `[self <path> <where>]` `` | a passage, and points at it | yes   |
+
+**The three exhaust it on the same argument as the table above.** A name in a
+corpus denotes either something the corpus's structure requires of every corpus,
+or something particular. **There is no third thing available to denote**, so a
+mention that is none of the three is a defect rather than a case the scheme
+failed to anticipate.
+
+**What this closes is the unmarked residue.** A backticked filename used to be
+silent about which of these it was, so a deliberate mention and a citation
+nobody had converted looked identical. **A reader could settle that and a tool
+could not.**
+
+### The structural designator
+
+**A structural designator names a position rather than a thing.** `{structure/}`
+denotes the directory holding a corpus's structural theory, and **which
+directory that is depends on which corpus.** The top corpus and
+`standard-concept` each have one, and they are different directories.
+
+**It is nonrigid, and that is the whole of the distinction.** The term is
+borrowed from `[ref-1980-Kripke-NamingNecessity *]`, where a **rigid
+designator** picks out the same object in every possible world. **A structural
+designator does the opposite**: it picks out a different thing in each corpus,
+as *the President* picks out a different person in each administration while
+*Gödel* does not.
+
+**The borrowing is confined to this definition.** *Rigid* and *nonrigid* are
+not working vocabulary of this corpus and appear nowhere else in it.
+
+**The test is whether the sentence survives a change of corpus.** *`{tools/}`
+holds a corpus's checks* stays true of every corpus and takes braces. *The
+reader is in `top-corpus/tools/`* names one directory in one repository and does
+not.
+
+**Braces go inside the code span**, `` `{CORPUS.md}` ``, never bare
+`{CORPUS.md}` and never `` `CORPUS.md` `` followed by braces. **A code span is
+literal in every markdown processor**, so what is inside it cannot be
+reinterpreted; **a brace immediately after a code span is an attribute block in
+Pandoc**, which is exactly the position the alternative would occupy; and the
+form parallels a citation, same outer shape with a different bracket, so a
+reader learns one pattern and reads two.
+
+### The rigid designator, and the rooting rule
+
+**A rigid designator names one thing in one corpus** and is written as an
+ordinary backticked path.
+
+**It must be rooted.** A bare filename does not designate anything on its own:
+`marks.md` names a file in some corpus without saying which, and more than one
+corpus may hold a file of that name. **Rooting is what makes the designation
+rigid.** Without it the form collapses back into the ambiguity the three-way
+split exists to remove.
+
+#### What the rule makes detectable
+
+**Findings, 2026-09-04.** An unrooted, unbraced name is a defect by construction
+rather than a case a reader must judge one at a time. Measured over both corpora
+at the time the rule was adopted: **91 structural designators, 59 rooted
+particulars, and 3 names that were neither.**
+
+**All three were already known to be wrong by other means**, two being citations
+left unconverted and one a reference to a file not yet written. **The
+partition's entire residue was the set of things independently established as
+defects**, which is the strongest evidence available that the three forms are
+the right three.
+
+### Why a citation is not merely a rigid designator
+
+**Both name one thing, and only one of them points.** *The reader is in
+`top-corpus/tools/`* designates a directory without sending anyone to it. A
+citation sends the reader, and carries a locator saying where to land.
+
+**So the distinction is use rather than reference.** A citation is a rigid
+designator put to work, which is what the extra syntax pays for: an identifier
+that survives a move, and a locator a tool can check.
+
 ## Well-formed and valid, which are two different failures
 
 **Not a well-formed citation.** The token fails the grammar. **Determinable from
@@ -203,7 +289,7 @@ which is why the two are separate here.
 ### Keys
 
 **A key names an external work, and its only hard requirement is that it be
-unique within its corpus.** Entries live in one `references.md` at the corpus
+unique within its corpus.** Entries live in one `{references.md}` at the corpus
 root, so **that is the scope of uniqueness.**
 
 **Collisions are ordinary, not exotic.** Two works collide when they share
@@ -278,9 +364,9 @@ this apparatus is invisible from here** and is exercised only by a corpus below.
 
 ### Where entries live
 
-**In one `references.md` at the corpus root**, never inline and never per file.
-**The argument carries the citation; the entry carries the record**, and the two
-do not travel together.
+**In one `{references.md}` at the corpus root**, never inline and never per
+file. **The argument carries the citation; the entry carries the record**, and
+the two do not travel together.
 
 **The reason is context.** A biblatex entry is a record and never an argument, so
 **an agent reading a file that cites a work should not have to load the entry for
@@ -291,8 +377,8 @@ key.
 repository-level file makes it depend on its neighbours. Two corpora citing one
 work carry two entries, which is a small and visible cost.
 
-**Optional.** A corpus citing no external work has no `references.md`, so it is
-not part of well-formedness.
+**Optional.** A corpus citing no external work has no `{references.md}`, so it
+is not part of well-formedness.
 
 **It carries no marks**, its entries being records rather than claims.
 

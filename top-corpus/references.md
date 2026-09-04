@@ -27,7 +27,7 @@ through a key.
 **This file carries no marks.** Its entries are records rather than claims, so
 standing does not apply to them. See `[self structure/marks.md *]`.
 
-**Optional.** A corpus that cites no external work has no `references.md`.
+**Optional.** A corpus that cites no external work has no `{references.md}`.
 
 **Work in progress.** The keys below were composed by hand following the shape
 in `[self structure/citation.md "Keys"]`, and **have not been checked against
@@ -52,6 +52,15 @@ since a plausible-looking reference is worse than an absent one.
   type   = {phdthesis},
   institution = {Universität Wien},                % unverified
   note   = {Published 1930; publication details unverified},
+}
+
+@book{ref-1980-Kripke-NamingNecessity,
+  author    = {Kripke, Saul A.},
+  title     = {Naming and Necessity},
+  year      = {1980},
+  publisher = {Harvard University Press},          % unverified
+  location  = {Cambridge, MA},                     % unverified
+  note      = {Delivered as lectures in 1970},     % unverified
 }
 
 @article{ref-1985-Alchourron.etal-LogicTheoryChange,

@@ -206,11 +206,11 @@ incompatibility is exclusivity on that axis rather than an ad hoc rule.
 section came into being; the second names what it is. They pick out the same
 three.
 
-| how it came to be                  | what it does | mark          |
-|------------------------------------|--------------|---------------|
-| the writing process                | asserts      | *(unmarked)*  |
-| a performative act of declaring    | stipulates   | `Definition`  |
-| tools applied to subject matter    | reports      | `Findings`    |
+| how it came to be               | what it does | mark         |
+|---------------------------------|--------------|--------------|
+| the writing process             | asserts      | *(unmarked)* |
+| a performative act of declaring | stipulates   | `Definition` |
+| tools applied to subject matter | reports      | `Findings`   |
 
 **Performative is Austin's sense**: a definition does not describe a term as
 existing, it makes it exist.
@@ -299,8 +299,8 @@ unchallenged.
 
 ## Files that carry no marks
 
-**Four filenames carry no marks at all, wherever they occur**: `AGENTS.md`,
-`README.md`, `CORPUS.md` and `references.md`.
+**Four filenames carry no marks at all, wherever they occur**: `{AGENTS.md}`,
+`{README.md}`, `{CORPUS.md}` and `{references.md}`.
 
 **They are the corpus's navigational documents, and a navigational document
 points rather than claims.** Nothing in them is a claim, so there is nothing for

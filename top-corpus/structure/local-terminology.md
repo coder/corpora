@@ -51,8 +51,9 @@ vocabulary should never encounter it**, and a passage that lets it leak imposes
 a prerequisite on everyone downstream.
 
 **The membership of that set is not restated here.** It is kept in one place,
-`corpus-relationships.md`, "Where the name is borrowed from", because three copies of a list drift and a tool is specified
-over exactly this set.
+`[self structure/corpus-relationships.md "Where the name is borrowed from"]`,
+because three copies of a list drift and a tool is specified over exactly this
+set.
 
 ### Two strengths, and both are wanted
 
