@@ -14,9 +14,9 @@ than gathered by scanning.
 |------------------|----------------|-----------------|
 | `ref-top-corpus` | the top corpus | `../top-corpus` |
 
-**The path is relative to this file.** A path step in a citation resolves against
-the cited corpus's root, not against the citing file, which is why the same
-citation reads the same from any file here.
+**The path is relative to this file.** A path step in a citation resolves
+against the cited corpus's root, not against the citing file, which is why the
+same citation reads the same from any file here.
 
 ## Works
 

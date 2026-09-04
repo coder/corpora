@@ -13,14 +13,15 @@
 ## The term, and its short form
 
 **The full term is "formal citation".** Formal in the sense of a formal grammar:
-the thing conforms to a defined syntax. **"Citation" unadorned is a licensed short
-form** where the context is clear, and **the bare word keeps its ordinary sense**,
-any reference to a source. A formal citation is a species of that genus.
+the thing conforms to a defined syntax. **"Citation" unadorned is a licensed
+short form** where the context is clear, and **the bare word keeps its ordinary
+sense**, any reference to a source. A formal citation is a species of that
+genus.
 
 **Defined against the reading it invites.** *Formal* also means *merely formal*,
 form without substance. **That is close to the opposite of the meaning here**,
-since the whole point is that a formal citation resolves and checks where a prose
-reference cannot.
+since the whole point is that a formal citation resolves and checks where a
+prose reference cannot.
 
 ## The syntax is enforcement, not notation
 
@@ -57,19 +58,19 @@ a defect rather than a stylistic choice.** A prohibition without the coverage
 would forbid saying things that have no formal way of being said.
 
 **So an informal citation is a defect or a discovery, and which is not decidable
-without looking.** Either a formal form was available and went unused, or **a new
-kind of citable thing has appeared and the table above is incomplete.**
+without looking.** Either a formal form was available and went unused, or **a
+new kind of citable thing has appeared and the table above is incomplete.**
 
 **A new kind will always appear informally first**, having no syntax to appear
-in. **That makes informal citations the signal that the coverage has a gap**, and
-it is the reason to notice them rather than merely to correct them.
+in. **That makes informal citations the signal that the coverage has a gap**,
+and it is the reason to notice them rather than merely to correct them.
 
 ### What the prohibition buys
 
 **A citation becomes distinguishable from a mention.** A backticked filename in
 prose is a name being talked about; a bracketed token points. **Nothing
-distinguished them before**, so citations could not be counted, checked, or found
-without a reader deciding one at a time which was which.
+distinguished them before**, so citations could not be counted, checked, or
+found without a reader deciding one at a time which was which.
 
 **They become checkable.** A formal citation either resolves or does not, and a
 tool can say which. **An informal one can only be checked by reading**, so in
@@ -77,8 +78,8 @@ practice it is not checked.
 
 **They survive a move.** `self` resolves against the corpus root, so a file
 changing directory breaks none of its citations. **Four renames in this
-repository have each cost a rewriting pass over relative paths**; none would have
-touched a formal citation.
+repository have each cost a rewriting pass over relative paths**; none would
+have touched a formal citation.
 
 **And a corpus's dependencies can be read off one file**, since every citation
 leaving the corpus names a key recorded in `[self references.md *]`.
@@ -94,8 +95,8 @@ citations.
 
 **Three reasons, calling for different responses.**
 
-- **The reference has not been chased down.** That is a task, and the note should
-  carry enough to finish it.
+- **The reference has not been chased down.** That is a task, and the note
+  should carry enough to finish it.
 - **No syntax exists for citing this kind of thing.** That is a defect in the
   table above, and the note is the evidence for it. **These are the informal
   citations worth reading rather than correcting.**
@@ -109,10 +110,10 @@ without enough context becomes a wrong conversion that looks settled.** With it,
 uncertainty leaves a mark instead: the pass converts what is clear, and the rest
 lands in one greppable set for someone who knows more.
 
-**It converts an absence into a presence.** An intended citation left as prose is
-invisible: nothing distinguishes *a citation is missing here* from *no citation
-belongs here*. **A placeholder is greppable, countable, and can be worked
-through**, and an old one says something about whether it is going to be
+**It converts an absence into a presence.** An intended citation left as prose
+is invisible: nothing distinguishes *a citation is missing here* from *no
+citation belongs here*. **A placeholder is greppable, countable, and can be
+worked through**, and an old one says something about whether it is going to be
 resolved.
 
 ## Every mention takes one of three forms
@@ -257,8 +258,8 @@ published before it was caught.
 the token alone**, with no materials present.
 
 **Not a valid citation.** The token is well-formed and fails against the
-materials: the cited body does not exist, the locator names a place past its end,
-or carried text is not found where it says.
+materials: the cited body does not exist, the locator names a place past its
+end, or carried text is not found where it says.
 
 **Keeping them apart matters** because one word for a broken citation would
 merge two failures with different causes, different fixes, and different people
@@ -293,9 +294,9 @@ is read depends on the identifier**.
   **Required rather than omitted**, so that a whole-work citation and a damaged
   pinpoint are not the same string.
 - **A path**, where the identifier names a corpus. It narrows from the corpus to
-  a file in it, and **resolves against that corpus's root rather than against the
-  citing file** — which is the opposite of a path *identifier*, and is why the
-  two cannot be told apart by shape alone.
+  a file in it, and **resolves against that corpus's root rather than against
+  the citing file** — which is the opposite of a path *identifier*, and is why
+  the two cannot be told apart by shape alone.
 - **A heading**, in double quotes: `"The syntax"`. **This is what prose should
   use**, headings surviving edits that move every line.
 - **A line locator**, `L12` or `L12-L40`. **For material that does not move**: a
@@ -310,12 +311,13 @@ is read depends on the identifier**.
   `[ref-top-corpus structure/marks.md "Mark-Group: Epistemic standing"]`.
 - **A work key** takes `*` or a within-work step.
 
-**A step that the identifier's kind does not admit is a malformed citation**, not
-a citation to be interpreted charitably.
+**A step that the identifier's kind does not admit is a malformed citation**,
+not a citation to be interpreted charitably.
 
 ## Line numbering
 
-**Applies to any individual text file**, not only to material taken into custody.
+**Applies to any individual text file**, not only to material taken into
+custody.
 
 - **The first line is `L1`.**
 - **A range is inclusive at both ends**, so `L12-L12` and `L12` name the same
@@ -329,12 +331,12 @@ a citation to be interpreted charitably.
 ## Citing an external work
 
 **The format is biblatex**, named rather than left as "BibTeX", since BibTeX and
-biblatex differ in fields and semantics and **a standard borrowed by an ambiguous
-name is two standards.**
+biblatex differ in fields and semantics and **a standard borrowed by an
+ambiguous name is two standards.**
 
 **The entry is the bibliographic record; the citation is a key plus a locator.**
-biblatex carries no locator, page and section citation happening at the use site,
-which is why the two are separate here.
+biblatex carries no locator, page and section citation happening at the use
+site, which is why the two are separate here.
 
 ### Keys
 
@@ -348,23 +350,23 @@ construction**: *Part I* and *Part II* differ only after the point where the key
 format stops looking. **The format discards exactly the information that
 separates them**, so this is designed in rather than unlucky.
 
-**So disambiguation is routine and not a fallback.** The suffix will be used, and
-the rule for it has to be one someone will actually follow.
+**So disambiguation is routine and not a fallback.** The suffix will be used,
+and the rule for it has to be one someone will actually follow.
 
 **The shape is `ref-` followed by year, author, and the opening words of the
 title**, in that order, so that a key is readable and roughly guessable:
 `ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik`.
 
-**`ref-` is required, and it is not about uniqueness.** It is what tells a reader
-and a tool that the token is a key rather than a path, the two sharing one slot
-in a citation. **It names the role rather than the tool**, so it survives a change
-of format or of reference manager.
+**`ref-` is required, and it is not about uniqueness.** It is what tells a
+reader and a tool that the token is a key rather than a path, the two sharing
+one slot in a citation. **It names the role rather than the tool**, so it
+survives a change of format or of reference manager.
 
 **Beyond that the shape is approximate.** A key written by hand is acceptable if
 it follows the shape and does not collide. **Check the file's references section
 for a duplicate and append `-2`, `-3` where there is one**, which for a
-multi-part work means the part number is carried by the suffix rather than by the
-title fragment.
+multi-part work means the part number is carried by the suffix rather than by
+the title fragment.
 
 #### Prefer the generator anyway
 
@@ -418,10 +420,10 @@ this apparatus is invisible from here** and is exercised only by a corpus below.
 file. **The argument carries the citation; the entry carries the record**, and
 the two do not travel together.
 
-**The reason is context.** A biblatex entry is a record and never an argument, so
-**an agent reading a file that cites a work should not have to load the entry for
-it.** One file holds them all and almost nobody opens it; a lookup greps for the
-key.
+**The reason is context.** A biblatex entry is a record and never an argument,
+so **an agent reading a file that cites a work should not have to load the entry
+for it.** One file holds them all and almost nobody opens it; a lookup greps for
+the key.
 
 **Per corpus, not per repository**, because a corpus should be movable and a
 repository-level file makes it depend on its neighbours. Two corpora citing one
@@ -432,9 +434,9 @@ is not part of well-formedness.
 
 **It carries no marks**, its entries being records rather than claims.
 
-**This is also what makes keys corpus-unique rather than file-unique**, since one
-namespace holds them all. **The generator recommendation stops being anticipatory
-and becomes the plain way to meet a present requirement.**
+**This is also what makes keys corpus-unique rather than file-unique**, since
+one namespace holds them all. **The generator recommendation stops being
+anticipatory and becomes the plain way to meet a present requirement.**
 
 ### Why the `ref-` prefix survives
 
@@ -455,8 +457,8 @@ comma in `@book{key,`, and both are already delimited.
 
 **A pinpoint citation** names a body and a place within it.
 
-**A quotation** carries the cited text inline, so that a checker can compare what
-is quoted against what is there.
+**A quotation** carries the cited text inline, so that a checker can compare
+what is quoted against what is there.
 
 ## The opposite of a citation
 
@@ -482,6 +484,6 @@ generally useful and is **not about corpora**, so by the necessity criterion it
 is contingent and does not belong in the top corpus.
 
 **A citation to an external work is a special case of it.** An accession record
-names a body we hold; a reference names one we do not. **The permanent identifier
-is the same idea in both**, which is why keys above must be governed the way
-accession identifiers are.
+names a body we hold; a reference names one we do not. **The permanent
+identifier is the same idea in both**, which is why keys above must be governed
+the way accession identifiers are.

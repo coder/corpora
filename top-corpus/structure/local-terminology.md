@@ -61,20 +61,21 @@ set.
 
 **Contained.** The term may appear in **any section that declares itself
 specialized and cites the authoritative list.** The purpose is served, because a
-reader who skips declared sections meets the vocabulary nowhere. **The scope is a
-kind of site, not a particular one.**
+reader who skips declared sections meets the vocabulary nowhere. **The scope is
+a kind of site, not a particular one.**
 
 **Purely local.** The term may appear **only in the section that declares it**,
 and no specialized declaration elsewhere admits it.
 
-**Purely local is for a term coined for one definition.** A coinage that stays in
-one place costs nothing; **a coinage that spreads incurs a definition debt** and
-becomes vocabulary whether or not anyone decided it should. Confining it is how
-that is prevented rather than noticed later.
+**Purely local is for a term coined for one definition.** A coinage that stays
+in one place costs nothing; **a coinage that spreads incurs a definition debt**
+and becomes vocabulary whether or not anyone decided it should. Confining it is
+how that is prevented rather than noticed later.
 
-**The check differs with the strength.** A contained term escapes when it appears
-outside every declared section; **a purely local term escapes the moment it
-appears anywhere but its own**, which is a narrower question and a cheaper one.
+**The check differs with the strength.** A contained term escapes when it
+appears outside every declared section; **a purely local term escapes the moment
+it appears anywhere but its own**, which is a narrower question and a cheaper
+one.
 
 **So a contained term is not redefined outside its scope, it is absent from
 outside its scope.** Where the idea is still needed there, a plain word carries

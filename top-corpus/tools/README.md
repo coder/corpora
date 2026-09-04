@@ -37,7 +37,8 @@ another body.
 
 Given a directory, report whether it has:
 
-- `{CORPUS.md}` at its root, whose presence is what makes the directory a corpus;
+- `{CORPUS.md}` at its root, whose presence is what makes the directory a
+  corpus;
 - `{structure/}`, `{content/}` and `{interpretation/}`, each **permitted to be
   empty**.
 
@@ -79,9 +80,9 @@ of its own and none inherited. Report, for each section, which mark reaches it
 and from where.
 
 **Decided by a reader, and expensive.** Whether an inherited mark fits what the
-section asserts. **A mark reaches every subsection of the section it qualifies**,
-so a section acquires one by being placed under it, and **a filing error becomes
-a standing error with nothing signalling the change.** Catching that means
-reading what the section says, which no search does.
+section asserts. **A mark reaches every subsection of the section it
+qualifies**, so a section acquires one by being placed under it, and **a filing
+error becomes a standing error with nothing signalling the change.** Catching
+that means reading what the section says, which no search does.
 
 **The first runs on every change; the second occasionally, or on suspicion.**

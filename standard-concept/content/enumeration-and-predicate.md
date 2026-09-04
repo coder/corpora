@@ -21,11 +21,11 @@ what it missed. Those call for different repairs.
 
 ## The instance it came from
 
-The installation block in `../../top-corpus/drafts/installing-corpora.md` enumerates the
-corpora in a repository. It formerly also carried the rule for recognising a
-corpus, which was **both redundant and a copy of content held in the top
-corpus**, and would have become a second thing to maintain in every repository
-that installed it.
+The installation block in `../../top-corpus/drafts/installing-corpora.md`
+enumerates the corpora in a repository. It formerly also carried the rule for
+recognising a corpus, which was **both redundant and a copy of content held in
+the top corpus**, and would have become a second thing to maintain in every
+repository that installed it.
 
 **The block was expected to tell rather than to have the reader discover.** That
 is what made the rule unemployed rather than merely duplicated.

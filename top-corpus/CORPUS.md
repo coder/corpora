@@ -11,9 +11,9 @@ one.**
 
 **This file does two things, and they are different in kind.**
 
-**Its presence declares that this directory is a corpus**, which is what makes it
-one. **The declaration says nothing about whether the corpus is any good**, and
-nothing here has been checked by anything.
+**Its presence declares that this directory is a corpus**, which is what makes
+it one. **The declaration says nothing about whether the corpus is any good**,
+and nothing here has been checked by anything.
 
 **Its contents are this corpus's finding aid. A finding aid tells a reader where
 in a body to go, and whether to go at all.** What else that means, how it
@@ -56,8 +56,8 @@ almost no content, and **it is in the bootstrap of any corpus that has some.**
 ### There is no reference cycle, and here is the order
 
 **A fresh reader will suspect one**, because a corpus is spoken of as what the
-top corpus reads on, and reading on is defined as determining that something is a
-corpus. **That appearance comes from taking a consequence for a definition.**
+top corpus reads on, and reading on is defined as determining that something is
+a corpus. **That appearance comes from taking a consequence for a definition.**
 
 The definitions run in a line:
 
@@ -69,7 +69,8 @@ The definitions run in a line:
 3. **A valid corpus** is defined using both. Neither uses it.
 
 **"A corpus is what the top corpus reads on" is a consequence and not a
-definition.** Written as one it closes the loop; nothing here writes it that way.
+definition.** Written as one it closes the loop; nothing here writes it that
+way.
 
 **Forward references remain, and a forward reference is not a cycle.** The two
 are easy to confuse and the difference is what this section turns on.
@@ -86,8 +87,8 @@ such; `./structure/marks.md` deferring contained vocabulary to
 count is not the point: what matters is that the definitions themselves form a
 line.**
 
-**The top corpus reading onto itself is self-application, not circularity.** It is
-a fixed-point condition on an already-defined relation, which is what
+**The top corpus reading onto itself is self-application, not circularity.** It
+is a fixed-point condition on an already-defined relation, which is what
 bootstrapping means here.
 
 ## What else is here

@@ -1,6 +1,7 @@
 # Additional marks
 
-**Definition, Established.** This file stipulates rather than asserts; evaluate it for fitness rather than for truth.
+**Definition, Established.** This file stipulates rather than asserts; evaluate
+it for fitness rather than for truth.
 
 **Marks that qualify the state of a document rather than the standing of a
 claim.** The distinction is the subject: **standing is about a claim, these are
@@ -36,8 +37,8 @@ done on it.** A heading with a plan under it and nothing else.
 
 **It is the trivial case of Work in progress**, the one where the progress is
 none. Kept separate because the two say different things to a reader deciding
-whether to wait: **work in progress may be usable in part, and this is not usable
-at all.**
+whether to wait: **work in progress may be usable in part, and this is not
+usable at all.**
 
 **It says nothing about whether the thing is wanted.** A section marked this way
 has been decided on and not begun; a section that should not exist carries no
@@ -47,8 +48,8 @@ mark, because it is absent.
 
 **They are removed by finishing, not by deciding.** A Draft stops being a draft
 when it settles; a work in progress stops when it is done; a thing not yet
-started stops the moment anyone begins. **None expires**, and none becomes weaker
-with age.
+started stops the moment anyone begins. **None expires**, and none becomes
+weaker with age.
 
 **But an old one is evidence.** A Draft untouched for a long time says something
 about whether it is going to settle, and **an old Not yet started says it more

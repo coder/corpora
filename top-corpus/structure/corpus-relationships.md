@@ -22,8 +22,8 @@ this one.
 ### Only a corpus that defines corpus-hood can be a source
 
 **Established.** Reading on requires the source to possess definitions of
-corpus-hood. **An ordinary corpus has claims about its own subject and none about
-what a corpus is, so it cannot read on anything, itself included.**
+corpus-hood. **An ordinary corpus has claims about its own subject and none
+about what a corpus is, so it cannot read on anything, itself included.**
 
 **So reading on is not reflexive.** The top corpus reads onto itself because it
 defines corpus-hood and is a corpus, which is a property of *that corpus* rather
@@ -32,9 +32,9 @@ subcorpus definition would create another.
 
 ### The two ends
 
-**Definition, Established.** **`source` and `target` name the ends of the arrow. The source is read from; the
-target is read upon.** In plain language the source is **above** and constrains,
-the target **below** and is constrained.
+**Definition, Established.** **`source` and `target` name the ends of the arrow.
+The source is read from; the target is read upon.** In plain language the source
+is **above** and constrains, the target **below** and is constrained.
 
 **Two prepositions carry the direction, and only two. `from` names the source;
 `onto` names the target.**
@@ -44,22 +44,23 @@ interpretation of mine*, or as subject matter, as in *an interpretation of
 events*. Neither is meant.
 
 **Never *by*.** The actor it reaches for is the analyst who posits the
-interpretation, and **interpretations are not canonical**, so *by* implies either
-a uniqueness that does not hold or a choice that is not the analyst's to make.
+interpretation, and **interpretations are not canonical**, so *by* implies
+either a uniqueness that does not hold or a choice that is not the analyst's to
+make.
 
 ### Two forms, and when each is wanted
 
-**"Reads onto" and "reads on" are the same relation.** *Onto* is the formal
-form and *on* the colloquial one. **Use *onto* where precision matters**, which
-is normally the first time the phrase appears with a particular source and target
+**"Reads onto" and "reads on" are the same relation.** *Onto* is the formal form
+and *on* the colloquial one. **Use *onto* where precision matters**, which is
+normally the first time the phrase appears with a particular source and target
 named, before pronouns take over; **use *on* thereafter and in general
 statements about the relation.**
 
 **The verb form suppresses the interpretation; the noun form exposes it.**
 
-**"A reads onto B"** asserts that *there exists* an interpretation from A onto B.
-The existential quantifier hides the details and leaves only the direction, which
-is why this is the ordinary form.
+**"A reads onto B"** asserts that *there exists* an interpretation from A onto
+B. The existential quantifier hides the details and leaves only the direction,
+which is why this is the ordinary form.
 
 **"an interpretation from A onto B"** names the interpretation itself, and is
 wanted only where the interpretation is the subject, unavoidably when defining
@@ -159,17 +160,16 @@ out. It is therefore the wrong word for installation, which is structural.
 > A reader who has never met a lattice should not meet one. See
 > `[self structure/local-terminology.md "The second use: containment, so the vocabulary does not escape"]`.
 
-**`top corpus` is a borrowed name.** Formally it names the top
-of the sublattice of consistent corpora, ordered by extension: every corpus
-satisfies it, so its extension is the largest among corpora that are corpora at
-all. **The empty corpus is the bottom**, placing no restrictions and so satisfied
-by everything.
+**`top corpus` is a borrowed name.** Formally it names the top of the sublattice
+of consistent corpora, ordered by extension: every corpus satisfies it, so its
+extension is the largest among corpora that are corpora at all. **The empty
+corpus is the bottom**, placing no restrictions and so satisfied by everything.
 
 **The ordering has two sides and they reverse each other.** Order by
-**extension**, how much satisfies a corpus, and the top corpus is greatest. Order
-by **constraint**, how much a corpus demands, and it is least. **These are the
-two halves of an antitone Galois connection**, so the reversal is the structure
-rather than a defect in it.
+**extension**, how much satisfies a corpus, and the top corpus is greatest.
+Order by **constraint**, how much a corpus demands, and it is least. **These are
+the two halves of an antitone Galois connection**, so the reversal is the
+structure rather than a defect in it.
 
 **Within this section, name the side.** *Top by extension* and *top by
 constraint* are different elements. **That obligation does not leave the
@@ -178,8 +178,8 @@ else.
 
 ### An ordering to be defined rather than borrowed
 
-**Open, 2026-09-02.** Neither borrowed ordering is the one wanted; the one wanted
-conjoins the two halves of the structure-content division.
+**Open, 2026-09-02.** Neither borrowed ordering is the one wanted; the one
+wanted conjoins the two halves of the structure-content division.
 
 **Proposal.** `A ≤ B` when **the structure of A is a supertype of the structure
 of B**, the same type being the trivial case, **and the content of A is a

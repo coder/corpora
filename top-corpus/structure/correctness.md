@@ -1,21 +1,24 @@
 # Correctness: well-formed, valid, sound
 
-**Definition, Established.** This file stipulates rather than asserts; evaluate it for fitness rather than for truth.
+**Definition, Established.** This file stipulates rather than asserts; evaluate
+it for fitness rather than for truth.
 
 Three ways a thing can be right, doing work the others do not. **All three are
-borrowed**, and the borrowings are given below the informal definitions and above
-the formal ones. **Each is fully defined in "The formal definitions" at the foot
-of this file**, and the informal statements here are sufficient for ordinary use.
+borrowed**, and the borrowings are given below the informal definitions and
+above the formal ones. **Each is fully defined in "The formal definitions" at
+the foot of this file**, and the informal statements here are sufficient for
+ordinary use.
 
 **Each applies at more than one level**, and the levels are given together
 rather than in separate files. **A term used loosely at one level is then used
-loosely at the other in plain view**, and a local declaration about a word covers
-both definitions at once instead of being made twice.
+loosely at the other in plain view**, and a local declaration about a word
+covers both definitions at once instead of being made twice.
 
 ## Well-formed
 
-**Something is well-formed when it has the shape the rules require**, and whether
-it does can be told from the thing alone, without consulting anything else.
+**Something is well-formed when it has the shape the rules require**, and
+whether it does can be told from the thing alone, without consulting anything
+else.
 
 - **A claim** is well-formed when its sentence has the required shape and it
   carries the marks a claim must carry.
@@ -43,8 +46,8 @@ needing two things present to state at all.
 
 **Well-formed** and **valid** come from Hilbert and Ackermann, *Grundzüge der
 Theoretischen Logik*, 1928, where a well-formed formula is a string matching the
-formation rules and a valid formula is one true under every interpretation. **The
-sense of *valid* here is narrower** than the borrowed one.
+formation rules and a valid formula is one true under every interpretation.
+**The sense of *valid* here is narrower** than the borrowed one.
 
 **Sound** comes from Kurt Gödel's doctoral dissertation of 1929, published 1930,
 where soundness is the property that what a system proves is true.
@@ -64,14 +67,14 @@ another corpus**, which is reading on. **A source in `{content/}` maps onto
 whatever that content is about**, code most often.
 
 **So the source restriction on reading on is a consequence, not a stipulation.**
-Only a corpus with a non-empty structural theory can read on anything, and almost
-none has one.
+Only a corpus with a non-empty structural theory can read on anything, and
+almost none has one.
 
-**A sound interpretation.** An interpretation satisfying two conditions. **Completeness**: every
-requisite of a source definition has an image. **Structure preservation**: the
-relationships among the abstract terms hold among their images. Together these
-give the model-theoretic condition, that whatever the source proves is true in
-the target under the map.
+**A sound interpretation.** An interpretation satisfying two conditions.
+**Completeness**: every requisite of a source definition has an image.
+**Structure preservation**: the relationships among the abstract terms hold
+among their images. Together these give the model-theoretic condition, that
+whatever the source proves is true in the target under the map.
 
 **A well-formed claim.** A sentence in the corpus's language, carrying a
 standing mark, and a **Definition** mark where it stipulates. Decidable from the
@@ -84,8 +87,8 @@ cited locations resolve. Requires the things it names to be present.
 `{structure/}`, `{content/}` and `{interpretation/}` directories. **Decidable
 from the directory alone**, with no other corpus present and nothing opened.
 
-**A valid corpus.** A well-formed corpus carrying a sound interpretation from the
-top corpus onto itself. Requires both bodies, so no scan decides it.
+**A valid corpus.** A well-formed corpus carrying a sound interpretation from
+the top corpus onto itself. Requires both bodies, so no scan decides it.
 
 > **A forward reference, not a cycle.** *From* and *onto* are defined in
 > `[self structure/corpus-relationships.md "The two ends"]`, which is read after
@@ -95,5 +98,6 @@ top corpus onto itself. Requires both bodies, so no scan decides it.
 
 ## References
 
-The borrowings above are `[ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik
-*]` and `[ref-1929-Godel-UberVollstandigkeitLogikkalkuls *]`.
+The borrowings above are
+`[ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik *]` and
+`[ref-1929-Godel-UberVollstandigkeitLogikkalkuls *]`.

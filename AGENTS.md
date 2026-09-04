@@ -6,8 +6,8 @@ A corpus about corpora, its tooling, and its reading onto itself. It records
 positions, not the behaviour of any running system.
 
 **It must satisfy its own definitions.** This corpus is a corpus, so every rule
-stated here binds `top-corpus/`. A rule tightened past the point where the documents
-stating it still qualify is a defect, not a stricter standard.
+stated here binds `top-corpus/`. A rule tightened past the point where the
+documents stating it still qualify is a defect, not a stricter standard.
 
 **This file is structure rather than content**, so the rules about standing do
 not reach it. It is reachable by reference from outside any corpus, and must
@@ -18,16 +18,16 @@ stay readable by someone who has read no corpus at all.
 - `standard-concept/` is a second corpus, of commonly reused concepts that are
   not about corpora as such. The top corpus reads onto it, as it does onto any
   corpus.
-- `top-corpus/` is the corpus. `top-corpus/CORPUS.md` declares it and is its finding
-  aid; `top-corpus/structure/` and `top-corpus/content/` hold its two theories;
-  `top-corpus/interpretation/` holds
-  this corpus read onto itself and onto `top-corpus/tools/`. Those directory names are
-  fixed for every corpus.
-- `top-corpus/tools/` holds checks on well-formedness, soundness and validity, whether
-  performed by a program or by a reader.
+- `top-corpus/` is the corpus. `top-corpus/CORPUS.md` declares it and is its
+  finding aid; `top-corpus/structure/` and `top-corpus/content/` hold its two
+  theories; `top-corpus/interpretation/` holds this corpus read onto itself and
+  onto `top-corpus/tools/`. Those directory names are fixed for every corpus.
+- `top-corpus/tools/` holds checks on well-formedness, soundness and validity,
+  whether performed by a program or by a reader.
 - `top-corpus/drafts/` holds unsettled material bound for one of the above.
-- `top-corpus/prompts/` holds prompts that prime a reader for a task. A prompt that
-  produces a finding about material is a check and lives in `top-corpus/tools/`.
+- `top-corpus/prompts/` holds prompts that prime a reader for a task. A prompt
+  that produces a finding about material is a check and lives in
+  `top-corpus/tools/`.
 
 These directories are listed because the declaration is part of the design.
 **What each is for does not depend on how much is in it**, and **a count of what
@@ -46,8 +46,8 @@ Sections of a corpus carry marks: how much to believe a section, and what a
 reader needs in order to read it. **The marks are not interpretable without
 their definitions.**
 
-**Read `top-corpus/structure/marks.md`.** It is short, it says what a section is,
-and it points at anything it does not define itself.
+**Read `top-corpus/structure/marks.md`.** It is short, it says what a section
+is, and it points at anything it does not define itself.
 
 **The same instruction serves any corpus**, since the definitions live in one
 file that other corpora cite rather than copy. A corpus in another repository
@@ -95,9 +95,10 @@ and a reader needs nothing of that sense to use it.
 
 **Terminology needed only by one definition is declared local to that site**
 rather than renamed to avoid a collision elsewhere. See
-`top-corpus/structure/local-terminology.md`. **The authoritative list of confined terms is
-kept there and not repeated here**, in `top-corpus/structure/corpus-relationships.md`, "Where
-the name is borrowed from".
+`top-corpus/structure/local-terminology.md`. **The authoritative list of
+confined terms is kept there and not repeated here**, in
+`top-corpus/structure/corpus-relationships.md`, "Where the name is borrowed
+from".
 
 ## Status
 

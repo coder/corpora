@@ -6,12 +6,12 @@ distinguishes the two is in
 
 ## What a claim is
 
-**Definition, Established.** **A claim is a sentence about the corpus's subject matter,
-marked by standing.**
+**Definition, Established.** **A claim is a sentence about the corpus's subject
+matter, marked by standing.**
 
 **A sentence**, so it is the kind of thing that can be true or false, and the
-kind of thing other sentences can follow from. A heading is not a claim, nor is a
-finding aid, nor is an instruction to a reader.
+kind of thing other sentences can follow from. A heading is not a claim, nor is
+a finding aid, nor is an instruction to a reader.
 
 **Marked by standing**, which is how much to believe it. An unmarked sentence in
 a `{content/}` directory is a defect: it asserts without saying how far it is to
@@ -27,8 +27,8 @@ file is.
 
 ## Content is a theory
 
-**Definition, Established.** A corpus's content is **a language and a set of sentences in
-it**. Definitions extend the language; claims are sentences.
+**Definition, Established.** A corpus's content is **a language and a set of
+sentences in it**. Definitions extend the language; claims are sentences.
 
 **So definitions and claims sit in the same directory**, being one theory rather
 than two kinds of thing that happen to be nearby.

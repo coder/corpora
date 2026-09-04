@@ -35,6 +35,6 @@ convention draws above: **the two agree.** **Ordered by constraint**, or under
 the proposal in the same section, the greatest element is the most specific,
 which this convention draws below: **the two disagree.**
 
-**A reader expecting the Hasse convention is meeting a different one, not reading
-a mistake.** Nothing here follows from either ordering; they are named so that
-the agreement and the disagreement can be seen rather than tripped over.
+**A reader expecting the Hasse convention is meeting a different one, not
+reading a mistake.** Nothing here follows from either ordering; they are named
+so that the agreement and the disagreement can be seen rather than tripped over.

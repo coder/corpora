@@ -9,15 +9,15 @@ one, which is why it is not in the bootstrap.
 
 ## What the top corpus admits
 
-**Established.** **Necessity against contingency.** Every corpus is *perforce* subject matter for
-what the top corpus defines: well-formedness, validity, soundness, the marks.
-**Those are necessary.** A concept that is merely useful, however widely, is
-**contingent** and does not belong there.
+**Established.** **Necessity against contingency.** Every corpus is *perforce*
+subject matter for what the top corpus defines: well-formedness, validity,
+soundness, the marks. **Those are necessary.** A concept that is merely useful,
+however widely, is **contingent** and does not belong there.
 
 **The pressure runs inward.** A widely useful concept will always have some
 argument for being defined at the base, and **admitting it makes the base larger
-for every corpus that must read it.** `../../standard-concept/` exists so that such
-concepts have a home that is not the top corpus.
+for every corpus that must read it.** `../../standard-concept/` exists so that
+such concepts have a home that is not the top corpus.
 
 **Stated because it will never be easier to apply than now.**
 
@@ -30,25 +30,26 @@ what the claims are *about*, not whether they are definitions.
 
 **And unless it is a short instruction a reader needs at bootstrap.** The rule
 serves findability, so **bootstrap need overrides genre for something brief**. A
-one-line consequence that an agent must have in order to apply a definition stays
-with the definition rather than being correct and unreachable.
+one-line consequence that an agent must have in order to apply a definition
+stays with the definition rather than being correct and unreachable.
 
 ## Should have, and the cost of absence
 
-**Established.** **A *should have* states a cost, or it is a preference wearing a
-modality.** A reader given a should with no cost has two options, comply blindly
-or ignore it, and both are wrong.
+**Established.** **A *should have* states a cost, or it is a preference wearing
+a modality.** A reader given a should with no cost has two options, comply
+blindly or ignore it, and both are wrong.
 
 **Stating the cost also sorts the modality.** If the cost is nil the rule is not
-a should; if the cost cannot be paid it is a must. **The rule decides itself once
-the cost is written**, which is why the cost is required and not merely
+a should; if the cost cannot be paid it is a must. **The rule decides itself
+once the cost is written**, which is why the cost is required and not merely
 encouraged.
 
 ## Navigation
 
 **Established.** **A corpus's navigational documents get a reader somewhere.**
 They do not claim anything about the subject matter, which is why **none of them
-carries a mark**: a document that points has nothing to be more or less believed.
+carries a mark**: a document that points has nothing to be more or less
+believed.
 
 **Three positions**, distinguished by where the reader is coming from and going
 to.
@@ -70,19 +71,19 @@ in, **and cannot recover one**, because recovering it would mean already knowing
 the convention the file exists to convey. **The cost falls on every arrival and
 is not payable by effort.**
 
-**For a corpus reachable by reference from outside, that cost is high enough that
-the modality is arguably a must.** Not settled.
+**For a corpus reachable by reference from outside, that cost is high enough
+that the modality is arguably a must.** Not settled.
 
 ### Within
 
 **Two documents, distinguished by the reader's initial state of knowledge**
 rather than by audience.
 
-- **`{CORPUS.md}` is the finding aid**, and **the only document that carries that
-  name.** The reader starts from a **term or a need** and wants to know where in
-  the corpus to go, or whether to go at all.
-- **`{README.md}` is orientation.** The reader starts from a **directory** and does
-  not know what is in it. Direction: location to contents.
+- **`{CORPUS.md}` is the finding aid**, and **the only document that carries
+  that name.** The reader starts from a **term or a need** and wants to know
+  where in the corpus to go, or whether to go at all.
+- **`{README.md}` is orientation.** The reader starts from a **directory** and
+  does not know what is in it. Direction: location to contents.
 
 **Audience is the wrong axis.** These are public files, any declaration of
 audience is prose, and prose binds no reader. **Direction is a property of the

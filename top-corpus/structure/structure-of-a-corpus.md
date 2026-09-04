@@ -21,8 +21,8 @@ implication separately.**
 
 **Three consequences follow, and they are why the distinction is bootstrap.**
 
-- **The two live in separate directories**, `{structure/}` and `{content/}`, so the
-  boundary is visible rather than remembered.
+- **The two live in separate directories**, `{structure/}` and `{content/}`, so
+  the boundary is visible rather than remembered.
 - **A contradiction in one does not reach the other.** The damage is partitioned
   by construction rather than by an argument about relevance.
 - **Structure is a type system and content is a theory.** Type checking is
@@ -41,8 +41,8 @@ in `{structure/}` is structural and a claim in `{content/}` is content, and
 nothing else has to be consulted.
 
 **So use *subject matter* where either variant will do, and name the variant
-where it matters.** *Findings holds verifiable facts about the subject matter* is
-correct as written, a Finding being able to concern either.
+where it matters.** *Findings holds verifiable facts about the subject matter*
+is correct as written, a Finding being able to concern either.
 
 **Defining a variant by the sum is the error to avoid.** Saying that a claim is
 content *because it is about the subject matter* says nothing, both variants
@@ -101,8 +101,8 @@ all.
 that do not touch**, which is a better position than either alone.
 
 **The mechanical argument.** One artifact satisfies both the marking and the
-finding aid, and **the split between its name and its contents is what makes that
-work**: presence is decidable by a scan in constant time, without opening
+finding aid, and **the split between its name and its contents is what makes
+that work**: presence is decidable by a scan in constant time, without opening
 anything, while whether the contents are adequate is not decidable that way at
 all. That is well-formedness and validity, arriving before either word had been
 applied to it.
@@ -123,23 +123,24 @@ corpus's own identity and finding aid.
 **self-declaration of being a corpus**. It is not a declaration of being a good
 one, and no part of it is checked by anything at the time it is written.
 
-**A badly written one degrades rather than fails.** In the limit it is equivalent
-to the empty corpus: the one that places no restrictions and is therefore
-satisfied by everything. **That is a real position and not an error state.**
+**A badly written one degrades rather than fails.** In the limit it is
+equivalent to the empty corpus: the one that places no restrictions and is
+therefore satisfied by everything. **That is a real position and not an error
+state.**
 
 ## What `{CORPUS.md}` should carry
 
 **Open.** A first attempt.
 
 **A subject statement, first, whose job is to let a reader decline to read.**
-Most corpora in a workspace are irrelevant to any given task, and this file earns
-its place by making that determination cheap.
+Most corpora in a workspace are irrelevant to any given task, and this file
+earns its place by making that determination cheap.
 
 Then:
 
 - **Enough to find things, and no more. This is a finding aid, not an index.** A
-  complete listing becomes a non-local maintenance burden as the directories grow
-  into trees, and every addition anywhere then obliges an edit here.
+  complete listing becomes a non-local maintenance burden as the directories
+  grow into trees, and every addition anywhere then obliges an edit here.
 - **What the marks mean.** **Stating them and incorporating them by reference
   have the same meaning**, and either is allowed.
 - **What reads on this corpus**, which for most corpora is the top corpus and
@@ -152,8 +153,8 @@ are, the names being fixed.
 
 ## Open questions
 
-- **Whether the subject statement belongs in frontmatter** as well as prose, so a
-  scan can report subjects without reading. That buys something only once the
+- **Whether the subject statement belongs in frontmatter** as well as prose, so
+  a scan can report subjects without reading. That buys something only once the
   number of corpora is large.
 - **Whether a corpus may contain another corpus.** Nothing here forbids it and
   nothing requires it.

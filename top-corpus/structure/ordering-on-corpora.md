@@ -23,8 +23,8 @@ phrase.**
 and while only the top corpus defines corpus-hood there is only one. A subcorpus
 definition would create another, and the question becomes live then.
 
-**So reading on is not a preorder on corpora**, and the ordering wanted has to be
-defined rather than read off this relation.
+**So reading on is not a preorder on corpora**, and the ordering wanted has to
+be defined rather than read off this relation.
 
 ## The ordering to be defined
 
@@ -48,7 +48,8 @@ is decidable; logical consequence is not.**
 
 **That predicts a measurement made before it.** Structural checks were found to
 be cheap and decidable by a program, and content checks to need a reader working
-in context. The division explains the observation rather than being fitted to it.
+in context. The division explains the observation rather than being fitted to
+it.
 
 ## Change, and what governs retraction
 
@@ -59,9 +60,9 @@ definitions**, which are the operations of belief revision: expansion,
 contraction, revision. **Alchourrón, Gärdenfors and Makinson, 1985**, whose
 subject is the ordinary one here, texts changed over time toward a goal.
 
-**These operate on content**, not on structure. Structure is governed by the type
-system, and **nothing implies across the boundary**, so a contradiction in one
-does not reach the other.
+**These operate on content**, not on structure. Structure is governed by the
+type system, and **nothing implies across the boundary**, so a contradiction in
+one does not reach the other.
 
 **Contraction is underdetermined**, so a selection function is needed to choose
 among the ways of restoring consistency, and the standard one is epistemic

@@ -1,13 +1,13 @@
 # Completeness is a precondition, not a lesser virtue
 
-**Derived, Work in progress.** The theorem is stated and the argument is sketched rather
-than made.
+**Derived, Work in progress.** The theorem is stated and the argument is
+sketched rather than made.
 
 **Theorem.** The two conditions on a sound interpretation fail differently. **An
 incomplete map fails before it can be tested**, because a statement involving a
-requisite with no image has no truth value in the target at all, so the criterion
-is silent rather than violated. **A complete map that does not preserve structure
-fails a test that can be run.**
+requisite with no image has no truth value in the target at all, so the
+criterion is silent rather than violated. **A complete map that does not
+preserve structure fails a test that can be run.**
 
 **Consequence.** The conditions are therefore not independent and not equal in
 rank. Completeness is what makes structure preservation testable, so it is a
