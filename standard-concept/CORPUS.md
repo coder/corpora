@@ -11,7 +11,7 @@ It does not assert that the corpus is any good.
 
 **To keep contingent concepts out of the top corpus.** The criterion is stated
 in
-`[ref-top-corpus structure/corpus-structure.md "What the top corpus admits"]`:
+`[corpus-top-corpus structure/corpus-structure.md "What the top corpus admits"]`:
 necessary concepts, which every corpus is perforce subject to, belong at the
 base; merely useful ones do not.
 
@@ -30,7 +30,7 @@ nowhere. This corpus is that somewhere.
 
 ## Standing
 
-Defined in `[ref-top-corpus structure/marks.md *]`.
+Defined in `[corpus-top-corpus structure/marks.md *]`.
 
 ## What reads on this corpus
 

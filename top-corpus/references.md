@@ -10,17 +10,20 @@ than gathered by scanning.
 
 ## Corpora
 
-**None.** This is the top corpus and it cites no corpus, so it has no entries
-here.
+**No other corpus is authoritative for the top corpus.** Nothing is above it, so
+every entry here besides its own is informative.
 
-**A corpus below has one row per defining corpus it cites**, in a table of key,
-corpus and path. **The shape is not shown here as a table**, because a row given
-as an example sits in the same position as an entry and nothing tells them
-apart. See `../standard-concept/references.md` for a real one.
+| key                       | corpus            | authority     | at                    |
+|---------------------------|-------------------|---------------|-----------------------|
+| `self`                    | the top corpus    | authoritative | `{<self>/}`           |
+| `corpus-standard-concept` | standard concepts | informative   | `../standard-concept` |
 
-**The path is relative to the references file.** Moving a cited corpus is one
-edit there and none anywhere else, which is the point of routing citations
-through a key.
+**A corpus's own content binds it**, which is what the authority column records
+for the self entry. **Every corpus cited gets a row**, and the column says of
+each whether it is above the citing corpus.
+
+**The path is relative to this file.** Moving a cited corpus is one edit here
+and none anywhere else, which is the point of routing citations through a key.
 
 ## Works
 

@@ -172,8 +172,8 @@ designator does the opposite**: it picks out a different thing in each corpus,
 as *the President* picks out a different person in each administration while
 *Gödel* does not.
 
-**The borrowing is confined to this definition.** *Rigid* and *nonrigid* are
-not working vocabulary of this corpus and appear nowhere else in it.
+**The borrowing is confined to this definition.** *Rigid* and *nonrigid* are not
+working vocabulary of this corpus and appear nowhere else in it.
 
 **The test is whether the sentence survives a change of corpus.** *`{tools/}`
 holds a corpus's checks* stays true of every corpus and takes braces. *The
@@ -181,13 +181,12 @@ reader is in `top-corpus/tools/`* names one directory in one repository and does
 not.
 
 **Braces go inside the code span**, `` `{CORPUS.md}` ``, never bare
-`{CORPUS.md}`, and never braces placed after a code span rather than
-inside it. **A code span is
-literal in every markdown processor**, so what is inside it cannot be
-reinterpreted; **a brace immediately after a code span is an attribute block in
-Pandoc**, which is exactly the position the alternative would occupy; and the
-form parallels a citation, same outer shape with a different bracket, so a
-reader learns one pattern and reads two.
+`{CORPUS.md}`, and never braces placed after a code span rather than inside it.
+**A code span is literal in every markdown processor**, so what is inside it
+cannot be reinterpreted; **a brace immediately after a code span is an attribute
+block in Pandoc**, which is exactly the position the alternative would occupy;
+and the form parallels a citation, same outer shape with a different bracket, so
+a reader learns one pattern and reads two.
 
 ### The rigid designator, and the rooting rule
 
@@ -205,7 +204,7 @@ it to a known origin.** Two anchors exist.
 
 - **`./` and `../`** anchor to the directory of the file the path is written in.
 - **A first segment naming a top-level directory of the repository** anchors to
-  the repository root, as in `top-corpus/tools/`.
+the repository root, as in `top-corpus/tools/`.
 
 **A path whose first segment is neither is not rooted, however many segments it
 has.** A bare filename names a file in some corpus without saying which, and a
@@ -222,13 +221,40 @@ path, consulting the filesystem, or knowing whether the target exists, **and
 that is what makes it checkable**. A rule about designation that could be
 applied only by looking would not be worth stating.
 
-**There is no anchor for the corpus root**, only for the repository root and for
-the file's own directory. **A citation has one**: `self` resolves against the
-corpus root, which is why a citation survives its file moving and a rooted
-designator need not. **No third anchor is introduced here**, because the case
-that would demand one has not arisen. The designators that would want it sit in
-`{CORPUS.md}`, and that file cannot move without the directory ceasing to be a
-corpus.
+**A third anchor names the corpus root**, written `{<self>/}`. It is a
+structural designator like any other: every corpus has a root, and which
+directory that is depends on the corpus. **The angle brackets and the braces do
+different jobs.** `<self>` is a schema, filled in by whichever corpus the text
+sits in; the braces are what make the filled result a designator. So `<self>/`
+alone is not rooted and `{<self>/}` is, and the clause above about metavariables
+is untouched.
+
+**Inside a citation the anchor is implicit.** A locator resolves against the
+root of the corpus its identifier names, so a leading `/` there means the corpus
+root and cannot mean the repository root. **That is why a citation survives its
+file moving** and a rooted designator in prose need not.
+
+#### What a locator may contain
+
+**Definition, Established.** **A locator is a sequence of steps, and a step is
+either a structural designator or a path.** Nothing else is admitted. **The
+first step is rooted at the corpus root; each later step resolves beneath the
+one before it**, so a leading `/` appears at most once and only on the first.
+
+**`[corpus-standard-concept {content/} enumeration-and-predicate.md *]`** reads
+as: that corpus, its content theory, the named file beneath it. **The first step
+does not depend on how the cited corpus arranges itself**, which is the point of
+allowing a designator there at all.
+
+**This is what a corpus reference can do that a work reference cannot**, and the
+reason the two are different types rather than one. **A corpus's structure is
+mandated, so there are positions to address**; a work has no structure this
+corpus requires, so a work reference has nothing to name but the work and a
+place inside it.
+
+**No vocabulary of exported names is defined**, and none is needed for anything
+written so far. **A step is a designator or a path**, and if a case appears that
+neither reaches, that is the evidence for defining more.
 
 #### What the rule makes detectable
 
@@ -308,7 +334,7 @@ is read depends on the identifier**.
   `[self structure/marks.md "Mark-Group: Epistemic standing"]`. **The path is
   from the corpus root**, so the same citation reads the same from any file.
 - **A corpus key** takes the same shape, against that corpus's root:
-  `[ref-top-corpus structure/marks.md "Mark-Group: Epistemic standing"]`.
+  `[corpus-top-corpus structure/marks.md "Mark-Group: Epistemic standing"]`.
 - **A work key** takes `*` or a within-work step.
 
 **A step that the identifier's kind does not admit is a malformed citation**,
@@ -411,8 +437,9 @@ file** instead of gathered by scanning every file that cites.
 defining corpus for B* separates them where calling a corpus a defining corpus
 does not. See `[self structure/corpus-relationships.md "The top corpus"]`.
 
-**The top corpus has no such entries**, citing no corpus by construction. **So
-this apparatus is invisible from here** and is exercised only by a corpus below.
+**Nothing is above the top corpus**, so it cites no other corpus
+authoritatively. **It may still cite one informatively**, and the apparatus is
+exercised here rather than only by a corpus below.
 
 ### Where entries live
 

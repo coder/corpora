@@ -10,9 +10,10 @@ than gathered by scanning.
 
 ## Corpora
 
-| key              | corpus         | at              |
-|------------------|----------------|-----------------|
-| `ref-top-corpus` | the top corpus | `../top-corpus` |
+| key                 | corpus                 | authority     | at              |
+|---------------------|------------------------|---------------|-----------------|
+| `self`              | this corpus            | authoritative | `{<self>/}`     |
+| `corpus-top-corpus` | the top corpus         | authoritative | `../top-corpus` |
 
 **The path is relative to this file.** A path step in a citation resolves
 against the cited corpus's root, not against the citing file, which is why the

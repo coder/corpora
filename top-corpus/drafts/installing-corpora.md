@@ -77,7 +77,8 @@ says what the corpus covers. **Both are general facts held in the top corpus**,
 so a copy here would be a second thing to maintain in every repository that
 installs. **The block does not need them, because it enumerates the corpora.** A
 reader told which directories are corpora has no use for a rule that recognises
-one. See `../../standard-concept/content/enumeration-and-predicate.md`.
+one. See
+`[corpus-standard-concept {content/} enumeration-and-predicate.md *]`.
 
 **Requirements the added text must satisfy.**
 

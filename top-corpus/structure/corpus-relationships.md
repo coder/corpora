@@ -77,6 +77,60 @@ constraints**. Everything satisfying the refinement satisfies what it refines.
 support intersecting ranges, and the two commingle, so the structure is not a
 tree.
 
+## Authority, and how a corpus acquires a dependency
+
+**Established.** **A corpus is authoritative for another when it is above it**,
+where above is what the two structural relations generate together. Reading on
+puts a source above its target; refinement puts what is refined above the
+refinement.
+
+### A dependency passes through an explicit citation
+
+**Established.** **A corpus depends on another only where it cites it.** There
+is no other mechanism: a corpus is a body of text, and text that names nothing
+reaches nothing. **Reliance that leaves no citation is not a dependency of the
+corpus**, whatever happened in the writing of it.
+
+**This makes dependency a property of the text rather than of its history**, and
+so a thing that can be checked. The alternative notion, every reliance whatever
+its trace, cannot be verified from the corpus and would be asserted rather than
+known wherever it claimed to be complete.
+
+### Authoritative and informative
+
+**Definition, Established.** **An authoritative citation cites a corpus that is
+above the citing one.** What it cites binds. **An informative citation cites a
+corpus that is not**, and binds nothing; it points because the prose around it
+gives a reason to point.
+
+**The declaration belongs to the cited corpus, not to the citation.** It is
+recorded once, in the entry at the exit point, and every citation using that key
+inherits it. **A corpus is above another or it is not**, so a per-citation
+override would let one corpus bind in some sentences and not in others, which is
+not a state of affairs that can obtain.
+
+**Informative is the only category of non-authoritative citation so far**, and
+nothing forces it to stay the only one.
+
+### The declaration is checked, not trusted
+
+**Derived.** **An authoritative entry claims the cited corpus is above the
+citing one, and the structural relations say whether it is.** The two are
+recorded separately and can disagree.
+
+**A disagreement names a pair without settling which side is wrong.** Either a
+structural relation holds and was never declared, or the entry claims an
+authority the structure does not support. **That is the reason to declare rather
+than derive**: a derived label agrees with the structure by construction and can
+therefore catch nothing.
+
+**This is the check that reaches an interpretation.** An interpretation is what
+makes a reading on hold, so an authoritative entry with no interpretation behind
+it is a claim of authority with nothing under it, and an interpretation whose
+corpora do not cite each other authoritatively is unreachable from the text.
+**Whether the interpretations in `{interpretation/}` are well-formed and valid
+is answered here or not at all.**
+
 ## The content relations, which are neither of the above
 
 **Established.**
