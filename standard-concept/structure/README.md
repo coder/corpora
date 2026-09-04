@@ -9,8 +9,8 @@ where it is authoritative; this file is consistent with it and is not.**
 
 **Almost every corpus is in this position.** The top corpus is close to the only
 one that ever fills a `structure/` directory. See
-`../../top-corpus/structure/structure-of-a-corpus.md`.
+`[ref-top-corpus structure/structure-of-a-corpus.md *]`.
 
 **The boundary between this theory and `../content/` is stated in
-`../../top-corpus/structure/structure-of-a-corpus.md`, "Structure and content",
+`[ref-top-corpus structure/structure-of-a-corpus.md "Structure and content"]`
 and not restated here.**

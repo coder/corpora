@@ -4,5 +4,5 @@
 widely reused without being about corpora as such.
 
 **The boundary between this theory and `../structure/` is stated in
-`../../top-corpus/structure/structure-of-a-corpus.md`, "Structure and content",
+`[ref-top-corpus structure/structure-of-a-corpus.md "Structure and content"]`
 and not restated here.**

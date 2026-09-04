@@ -11,14 +11,16 @@ than gathered by scanning.
 ## Corpora
 
 **None.** This is the top corpus and it cites no corpus, so it has no entries
-here. **A corpus below would have one row per defining corpus it cites:**
+here.
 
-| key                | corpus         | at             |
-|--------------------|----------------|----------------|
-| `ref-top-corpus`   | the top corpus | `../top-corpus` |
+**A corpus below has one row per defining corpus it cites**, in a table of key,
+corpus and path. **The shape is not shown here as a table**, because a row given
+as an example sits in the same position as an entry and nothing tells them
+apart. See `../standard-concept/references.md` for a real one.
 
-**The path is relative to this file.** Moving a cited corpus is one edit here and
-none anywhere else, which is the whole point of routing citations through a key.
+**The path is relative to the references file.** Moving a cited corpus is one
+edit there and none anywhere else, which is the point of routing citations
+through a key.
 
 ## Works
 

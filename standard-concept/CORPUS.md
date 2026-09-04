@@ -10,7 +10,7 @@ It does not assert that the corpus is any good.
 ## Why this corpus exists
 
 **To keep contingent concepts out of the top corpus.** The criterion is stated
-in `../top-corpus/structure/corpus-structure.md`, "What the top corpus admits": necessary
+in `[ref-top-corpus structure/corpus-structure.md "What the top corpus admits"]`: necessary
 concepts, which every corpus is perforce subject to, belong at the base; merely
 useful ones do not.
 
@@ -29,7 +29,7 @@ nowhere. This corpus is that somewhere.
 
 ## Standing
 
-Defined in `../top-corpus/structure/marks.md`.
+Defined in `[ref-top-corpus structure/marks.md *]`.
 
 ## What reads on this corpus
 

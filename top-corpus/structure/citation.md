@@ -39,6 +39,82 @@ reference cannot.
 **This is the same principle as a mark needing a syntactic form rather than a
 word in prose: prose is not a boundary anything can enforce.**
 
+## Every citation has a formal form
+
+**Established.** **Three places are all the places there are.** Anything a
+document cites is inside this corpus, in another corpus, or outside every
+corpus, and each has an identifier.
+
+| what is cited            | identifier   |
+|--------------------------|--------------|
+| something in this corpus | `self`       |
+| another corpus           | a corpus key |
+| an external work         | a work key   |
+
+**The three rows exhaust it**, and **that exhaustiveness is what licenses the
+rule**: there is always a formal way to make a citation, so **an informal one is
+a defect rather than a stylistic choice.** A prohibition without the coverage
+would forbid saying things that have no formal way of being said.
+
+**So an informal citation is a defect or a discovery, and which is not decidable
+without looking.** Either a formal form was available and went unused, or **a new
+kind of citable thing has appeared and the table above is incomplete.**
+
+**A new kind will always appear informally first**, having no syntax to appear
+in. **That makes informal citations the signal that the coverage has a gap**, and
+it is the reason to notice them rather than merely to correct them.
+
+### What the prohibition buys
+
+**A citation becomes distinguishable from a mention.** A backticked filename in
+prose is a name being talked about; a bracketed token points. **Nothing
+distinguished them before**, so citations could not be counted, checked, or found
+without a reader deciding one at a time which was which.
+
+**They become checkable.** A formal citation either resolves or does not, and a
+tool can say which. **An informal one can only be checked by reading**, so in
+practice it is not checked.
+
+**They survive a move.** `self` resolves against the corpus root, so a file
+changing directory breaks none of its citations. **Four renames in this
+repository have each cost a rewriting pass over relative paths**; none would have
+touched a formal citation.
+
+**And a corpus's dependencies can be read off one file**, since every citation
+leaving the corpus names a key recorded in `../references.md`.
+
+### `[?]`, where a citation belongs and is not there yet
+
+**A placeholder, and not a citation.** It occupies the position a citation will
+occupy and resolves to nothing. **A checker reports placeholders as outstanding
+rather than as failures**, so *every citation resolves* stays true of the
+citations.
+
+**Write `[? note]`**, where the note says why it is not a citation yet.
+
+**Three reasons, calling for different responses.**
+
+- **The reference has not been chased down.** That is a task, and the note should
+  carry enough to finish it.
+- **No syntax exists for citing this kind of thing.** That is a defect in the
+  table above, and the note is the evidence for it. **These are the informal
+  citations worth reading rather than correcting.**
+- **The reader is not sure a citation belongs here at all.** During a pass over
+  existing text, a case that could be a citation or a mention **is marked rather
+  than decided.**
+
+**The third is what makes a conversion pass safe.** Without it, every uncertain
+case must be resolved by whoever is passing through, and **a judgement made
+without enough context becomes a wrong conversion that looks settled.** With it,
+uncertainty leaves a mark instead: the pass converts what is clear, and the rest
+lands in one greppable set for someone who knows more.
+
+**It converts an absence into a presence.** An intended citation left as prose is
+invisible: nothing distinguishes *a citation is missing here* from *no citation
+belongs here*. **A placeholder is greppable, countable, and can be worked
+through**, and an old one says something about whether it is going to be
+resolved.
+
 ## Well-formed and valid, which are two different failures
 
 **Not a well-formed citation.** The token fails the grammar. **Determinable from
@@ -60,19 +136,17 @@ locator.**
 
     [<identifier> <locator>]
 
-**Two kinds of identifier, and the split is inside against outside.**
+**Every identifier is a key**, and there are three kinds. **A path never appears
+as an identifier**; it appears only as a locator step.
 
-- **A path**, for something **inside this corpus**: `../references.md`.
-  **Relative to the citing file**, so a path in a citation resolves by the same
-  rule as any other path in that file.
-- **A key**, for something **outside it**, whether an external work or another
-  corpus. **What a key names is recorded in `../references.md`** and nowhere
-  else, so a move costs one edit.
+- **`self`**, for something inside this corpus. **It resolves against the corpus
+  root**, not against the citing file.
+- **A corpus key**, for another corpus. **What it names is recorded in
+  `../references.md`** and nowhere else, so a move costs one edit.
+- **A work key**, for an external work. Likewise.
 
 **The identifier is the discriminator.** It says which kind of thing is being
-cited, and therefore how the locator after it is to be read. **This is a sum
-type with the tag in front of it**, which is why the two kinds can share one
-slot without the ambiguity that shape usually carries.
+cited, and therefore how the locator after it is to be read.
 
 **A locator is a sequence of steps**, each narrowing the last, and **how a step
 is read depends on the identifier**.
@@ -93,9 +167,11 @@ is read depends on the identifier**.
 
 **How the sequence resolves, by identifier.**
 
-- **A path identifier** takes a within-file step: `*`, a heading, or a line.
-- **A corpus key** takes a path step first, then a within-file step:
-  `[ref-top-corpus structure/marks.md "Epistemic standing"]`.
+- **`self`** takes a path step first, then a within-file step:
+  `[self structure/marks.md "Mark-Group: Epistemic standing"]`. **The path is
+  from the corpus root**, so the same citation reads the same from any file.
+- **A corpus key** takes the same shape, against that corpus's root:
+  `[ref-top-corpus structure/marks.md "Mark-Group: Epistemic standing"]`.
 - **A work key** takes `*` or a within-work step.
 
 **A step that the identifier's kind does not admit is a malformed citation**, not
@@ -224,19 +300,18 @@ not part of well-formedness.
 namespace holds them all. **The generator recommendation stops being anticipatory
 and becomes the plain way to meet a present requirement.**
 
-### An identifier is a path or a key, and the prefix says which
+### Why the `ref-` prefix survives
 
-**`[<identifier> <locator>]` admits both, which was an untagged sum until `ref-`
-tagged it.** A path carries no prefix; a key carries `ref-`. Nothing else is
-consulted.
+**It is no longer telling a key from a path.** Every identifier is a key, so
+there is nothing to tell apart there.
 
-**This is a requirement we have that a reference manager does not.** Zotero needs
-only to tell one key from another. **We need a reader and a tool to tell a key
-from surrounding text**, which is why the prefix exists at all and why it is
-required whatever generates the key.
+**It tells a key from surrounding text**, which is a requirement we have that a
+reference manager does not: Zotero needs only to tell one key from another.
+**`self` needs no prefix**, being a reserved word that occupies the position and
+nothing else.
 
-**No terminator is needed.** A key appears inside `[...]` or before the comma in
-`@book{key,`, and both are already delimited.
+**No terminator is needed.** An identifier appears inside `[...]` or before the
+comma in `@book{key,`, and both are already delimited.
 
 ## Three kinds
 
