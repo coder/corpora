@@ -145,7 +145,7 @@ out. It is therefore the wrong word for installation, which is structural.
 > **`order` was on this list and has been removed.** It is ordinary English, so
 > containing it is unenforceable and produces false positives, and it is needed
 > in the name of a file about ordering. **`meet` and `join` are the same class**
-> and are retained, `ordering-on-corpora.md` needing both. That file declares
+> and are retained, `./ordering-on-corpora.md` needing both. That file declares
 > itself specialized and cites this list, which is what admits them.
 >
 > `constraint` is contained **only in its ordering sense**, *ordered by

@@ -19,7 +19,7 @@ are written on the presumption that whoever follows them has little prior
 experience. In that case there is exactly one source and one target, and the
 unsettled questions about how corpora relate at large do not reach this page.
 
-**`example_corpus/`** stands for the target corpus's directory.
+**`<example_corpus>/`** stands for the target corpus's directory.
 
 ## Two things are installed, and they are of equal rank
 
@@ -65,7 +65,7 @@ read the top corpus as well.
 - **The top corpus**: checked out at `../corpora`. It constrains the corpora
   in this repository. Read `../corpora/prompts/startup.md` first.
 - **The corpora in this repository**:
-  - `example_corpus/`: one line saying what subject it covers.
+  - `<example_corpus>/`: one line saying what subject it covers.
 
 If the checkout is absent, say so and continue. Checks depending on it skip
 rather than fail.
@@ -128,8 +128,9 @@ whether an installation is well-formed rather than about any subject matter.
 
 ## Open questions
 
-- **Whether `prompts/startup.md` is one file or one per level.** The argument is
-in ``[self prompts/README.md "Planned: `startup.md`"]``, and is not restated here.
+- **Whether `../prompts/startup.md` is one file or one per level.** The argument
+  is in ``[self prompts/README.md "Planned: `./startup.md`"]``, and is not
+  restated here.
 - **Whether the path should be a variable rather than a convention.** A variable
   survives a move to a managed checkout without editing consumers; a convention
   is one less thing to explain. It matters once the checkout stops being a

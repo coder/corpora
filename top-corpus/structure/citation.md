@@ -124,7 +124,20 @@ which.**
 |-------------------------------|-----------------------------|-------|
 | `` `{structure/}` ``          | a position every corpus has | no    |
 | `` `top-corpus/tools/` ``     | one thing in one corpus     | yes   |
-| `` `[self <path> <where>]` `` | a passage, and points at it | yes   |
+| `` `[self <path> <where>]` `` | a passage in one corpus     | yes   |
+
+**What separates the third from the other two is not what it denotes but what it
+asks of the reader.** A citation carries an instruction it never states: *there
+is more here, read it if you need more.* It offers to elaborate on the sentence
+it sits in, and it places that sentence in a larger body of discourse.
+
+**A designator asks nothing.** It names, and any purpose has to be supplied by
+the prose around it. The reading list in `{CORPUS.md}` does exactly that, saying
+in words what a citation would have left implicit: read this to get started.
+
+**So a locator is not what separates them either.** A structural designator
+could carry one, were a corpus ever required to have a particular section, and
+it would still not be a citation.
 
 **The three exhaust it on the same argument as the table above.** A name in a
 corpus denotes either something the corpus's structure requires of every corpus,
@@ -136,6 +149,13 @@ failed to anticipate.
 silent about which of these it was, so a deliberate mention and a citation
 nobody had converted looked identical. **A reader could settle that and a tool
 could not.**
+
+### The name for what a citation carries
+
+> **Specialized.** The unstated instruction is the citation's **illocutionary
+> force**, in the sense of `[ref-1962-Austin-HowDoThingsWords *]`. **The plain
+> statement above is sufficient**, and the term is used nowhere else in this
+> corpus.
 
 ### The structural designator
 
@@ -160,7 +180,8 @@ reader is in `top-corpus/tools/`* names one directory in one repository and does
 not.
 
 **Braces go inside the code span**, `` `{CORPUS.md}` ``, never bare
-`{CORPUS.md}` and never `` `CORPUS.md` `` followed by braces. **A code span is
+`{CORPUS.md}`, and never braces placed after a code span rather than
+inside it. **A code span is
 literal in every markdown processor**, so what is inside it cannot be
 reinterpreted; **a brace immediately after a code span is an attribute block in
 Pandoc**, which is exactly the position the alternative would occupy; and the
@@ -172,34 +193,63 @@ reader learns one pattern and reads two.
 **A rigid designator names one thing in one corpus** and is written as an
 ordinary backticked path.
 
-**It must be rooted.** A bare filename does not designate anything on its own:
-`marks.md` names a file in some corpus without saying which, and more than one
-corpus may hold a file of that name. **Rooting is what makes the designation
-rigid.** Without it the form collapses back into the ambiguity the three-way
-split exists to remove.
+**It must be rooted.** **Rooting is what makes the designation rigid**, and
+without it the form collapses back into the ambiguity the three-way split exists
+to remove.
+
+#### Rooted
+
+**Definition, Established.** **A path is rooted when its first segment anchors
+it to a known origin.** Two anchors exist.
+
+- **`./` and `../`** anchor to the directory of the file the path is written in.
+- **A first segment naming a top-level directory of the repository** anchors to
+  the repository root, as in `top-corpus/tools/`.
+
+**A path whose first segment is neither is not rooted, however many segments it
+has.** A bare filename names a file in some corpus without saying which, and a
+leading directory name narrows the guess without anchoring it, since every
+corpus may have a directory of that name.
+
+**A path holding an angle-bracketed metavariable is a schema, not a
+designator**, and the rule does not reach it. `<path>/top-corpus/CORPUS.md`
+describes a shape to be filled in rather than naming a location, so there is
+nothing for an anchor to attach to.
+
+**The test is the first segment alone.** It can be applied without resolving the
+path, consulting the filesystem, or knowing whether the target exists, **and
+that is what makes it checkable**. A rule about designation that could be
+applied only by looking would not be worth stating.
+
+**There is no anchor for the corpus root**, only for the repository root and for
+the file's own directory. **A citation has one**: `self` resolves against the
+corpus root, which is why a citation survives its file moving and a rooted
+designator need not. **No third anchor is introduced here**, because the case
+that would demand one has not arisen. The designators that would want it sit in
+`{CORPUS.md}`, and that file cannot move without the directory ceasing to be a
+corpus.
 
 #### What the rule makes detectable
 
 **Findings, 2026-09-04.** An unrooted, unbraced name is a defect by construction
 rather than a case a reader must judge one at a time. Measured over both corpora
-at the time the rule was adopted: **91 structural designators, 59 rooted
-particulars, and 3 names that were neither.**
+after they were brought into conformance: **98 structural designators, 34 rigid
+designators rooted by prefix, 28 rooted from the repository root, 3 schemas, and
+no unrooted name.**
 
-**All three were already known to be wrong by other means**, two being citations
-left unconverted and one a reference to a file not yet written. **The
-partition's entire residue was the set of things independently established as
-defects**, which is the strongest evidence available that the three forms are
-the right three.
+**What that supports is exhaustiveness and little more.** All 163 mentions fell
+into one of the three forms and none demanded a fourth, which is evidence the
+partition covers what a corpus actually writes. **It is not evidence that the
+boundaries fall in the right places**, and nothing here could be.
 
-### Why a citation is not merely a rigid designator
-
-**Both name one thing, and only one of them points.** *The reader is in
-`top-corpus/tools/`* designates a directory without sending anyone to it. A
-citation sends the reader, and carries a locator saying where to land.
-
-**So the distinction is use rather than reference.** A citation is a rigid
-designator put to work, which is what the extra syntax pays for: an identifier
-that survives a move, and a locator a tool can check.
+**The first attempt at this measurement was wrong**, and instructively so. It
+counted any path holding a separator as rooted, so the corpus-relative entries
+in the reading list of `{CORPUS.md}` all passed, when not one of them was
+rooted. **The rule said paths must be rooted and never said what rooted meant**,
+so an implementation could contradict the intent without contradicting the text.
+**That is the argument for defining the term rather than illustrating it**, and
+the definition above exists because leaving it out cost a false result that was
+published before it was caught.
 
 ## Well-formed and valid, which are two different failures
 

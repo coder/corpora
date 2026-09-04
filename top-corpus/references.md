@@ -54,6 +54,15 @@ since a plausible-looking reference is worse than an absent one.
   note   = {Published 1930; publication details unverified},
 }
 
+@book{ref-1962-Austin-HowDoThingsWords,
+  author    = {Austin, J. L.},
+  title     = {How to Do Things with Words},
+  year      = {1962},
+  publisher = {Clarendon Press},                   % unverified
+  location  = {Oxford},                            % unverified
+  note      = {Delivered as the William James Lectures, 1955},  % unverified
+}
+
 @book{ref-1980-Kripke-NamingNecessity,
   author    = {Kripke, Saul A.},
   title     = {Naming and Necessity},

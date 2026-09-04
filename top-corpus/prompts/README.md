@@ -12,7 +12,7 @@ priming a reading is not specific to any one subject.
 Each prompt should say what task the reading serves, what the agent may assume,
 and what it must not decide on its own.
 
-## Planned: `startup.md`
+## Planned: `./startup.md`
 
 **The prompt an agent reads before doing corpus work**, named by the
 installation instructions in `[self drafts/installing-corpora.md *]`. It does
