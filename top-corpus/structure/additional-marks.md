@@ -9,9 +9,9 @@ about the artifact holding it.**
 **So the two are independent.** A Draft file may hold an Established position,
 and a finished file may hold an Open one. Neither mark constrains the other.
 
-**They are not in the bootstrap** because their instructions are recoverable from
-the words. A reader meeting one and guessing will guess right, which is not true
-of every mark. See `marks.md`, "Marks not defined here".
+**They are not in the bootstrap** because their instructions are recoverable
+from the words. A reader meeting one and guessing will guess right, which is not
+true of every mark. See `[self structure/marks.md "Marks not defined here"]`.
 
 ## Mark: Draft
 

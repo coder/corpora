@@ -1,7 +1,8 @@
 # The content of a corpus
 
 **A structural definition of what content is**, not itself content. What
-distinguishes the two is in `structure-of-a-corpus.md`, "Structure and content".
+distinguishes the two is in
+`[self structure/structure-of-a-corpus.md "Structure and content"]`.
 
 ## What a claim is
 
@@ -13,8 +14,8 @@ kind of thing other sentences can follow from. A heading is not a claim, nor is 
 finding aid, nor is an instruction to a reader.
 
 **Marked by standing**, which is how much to believe it. An unmarked sentence in
-a `content/` directory is a defect: it asserts without saying how far it is to be
-trusted. See `marks.md`.
+a `content/` directory is a defect: it asserts without saying how far it is to
+be trusted. See `[self structure/marks.md *]`.
 
 **Subject matter covers both structure and content**, so being about it does not
 make a claim one or the other. **A content claim is one about something other

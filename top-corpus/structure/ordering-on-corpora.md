@@ -1,9 +1,10 @@
 # Ordering on corpora
 
 > **Specialized.** This file declares itself a site for the contained vocabulary
-> listed in `corpus-relationships.md`, "Where the name is borrowed from", and
-> uses it throughout. **A reader who has not met order theory can skip the whole
-> file**; nothing outside it depends on what is here.
+> listed in
+> `[self structure/corpus-relationships.md "Where the name is borrowed from"]`,
+> and uses it throughout. **A reader who has not met order theory can skip the
+> whole file**; nothing outside it depends on what is here.
 
 **Work in progress.** Claims are stated; the arguments are sketched.
 
@@ -27,9 +28,10 @@ defined rather than read off this relation.
 
 ## The ordering to be defined
 
-**Open.** Proposed in `corpus-relationships.md`, "An ordering to be defined
-rather than borrowed": `A ≤ B` when the structure of A is a supertype of the
-structure of B and the content of A is a consequence of the content of B.
+**Open.** Proposed in
+`[self structure/corpus-relationships.md "An ordering to be defined rather than borrowed"]`:
+`A ≤ B` when the structure of A is a supertype of the structure of B and the
+content of A is a consequence of the content of B.
 
 **Reflexive and transitive**, since supertyping and consequence are both, so a
 preorder, and a partial order on equivalence classes.
@@ -64,7 +66,7 @@ does not reach the other.
 **Contraction is underdetermined**, so a selection function is needed to choose
 among the ways of restoring consistency, and the standard one is epistemic
 entrenchment: what would be given up last. **Standing is that ordering**, per
-`marks.md`.
+`[self structure/marks.md *]`.
 
 **One selector among several.** Entrenchment is a partial order, so the pairs it
 leaves incomparable are where a second selector is required. That is structural
@@ -72,5 +74,5 @@ rather than a caution.
 
 ## References
 
-The AGM citation above is `[ref-1985-Alchourron.etal-LogicTheoryChange *]`, whose
-entry is in `../references.md`.
+The AGM citation above is `[ref-1985-Alchourron.etal-LogicTheoryChange *]`,
+whose entry is in `[self references.md *]`.

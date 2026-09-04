@@ -88,13 +88,13 @@ directory alone**, with no other corpus present and nothing opened.
 top corpus onto itself. Requires both bodies, so no scan decides it.
 
 > **A forward reference, not a cycle.** *From* and *onto* are defined in
-> `corpus-relationships.md`, "The two ends", which is read after this file. The
-> definition of a **well-formed** corpus above uses nothing from there, so the
-> order holds; only *valid* reaches forward. See `../CORPUS.md`, "There is no
-> reference cycle, and here is the order".
+> `[self structure/corpus-relationships.md "The two ends"]`, which is read after
+> this file. The definition of a **well-formed** corpus above uses nothing from
+> there, so the order holds; only *valid* reaches forward. See
+> `[self CORPUS.md "There is no reference cycle, and here is the order"]`.
 
 ## References
 
-Entries are in `../references.md`, one file for the whole corpus. The borrowings
-above are `[ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik *]` and
-`[ref-1929-Godel-UberVollstandigkeitLogikkalkuls *]`.
+Entries are in `[self references.md *]`, one file for the whole corpus. The
+borrowings above are `[ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik
+*]` and `[ref-1929-Godel-UberVollstandigkeitLogikkalkuls *]`.

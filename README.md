@@ -10,7 +10,7 @@ marked by standing, and how one corpus reads on another.
 - **`standard-concept/`** is a corpus of concepts that are common and widely
   reused without being about corpora as such. The top corpus reads onto it, as
   it does onto any corpus.
-- **`tools/`** holds checks on corpora: well-formedness, soundness and validity.
+- **`top-corpus/tools/`** holds checks on corpora: well-formedness, soundness and validity.
   Those concepts span all corpora, which is why the checks live here rather than
   beside any one body. Some are performed by a program and some by a reader;
   both are checks.
@@ -18,8 +18,8 @@ marked by standing, and how one corpus reads on another.
   and onto itself. It sits inside `top-corpus/` because that is where a corpus's
   interpretations always live, under a fixed name.
 
-`drafts/` holds material heading for one of the above that has not settled.
-`prompts/` holds prompts that prime a reader for a task, as distinct from
+`top-corpus/drafts/` holds material heading for one of the above that has not settled.
+`top-corpus/prompts/` holds prompts that prime a reader for a task, as distinct from
 checks, which produce a finding.
 
 ## Status

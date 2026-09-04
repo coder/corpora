@@ -21,13 +21,13 @@ stay readable by someone who has read no corpus at all.
 - `top-corpus/` is the corpus. `top-corpus/CORPUS.md` declares it and is its finding
   aid; `top-corpus/structure/` and `top-corpus/content/` hold its two theories;
   `top-corpus/interpretation/` holds
-  this corpus read onto itself and onto `tools/`. Those directory names are
+  this corpus read onto itself and onto `top-corpus/tools/`. Those directory names are
   fixed for every corpus.
-- `tools/` holds checks on well-formedness, soundness and validity, whether
+- `top-corpus/tools/` holds checks on well-formedness, soundness and validity, whether
   performed by a program or by a reader.
-- `drafts/` holds unsettled material bound for one of the above.
-- `prompts/` holds prompts that prime a reader for a task. A prompt that
-  produces a finding about material is a check and lives in `tools/`.
+- `top-corpus/drafts/` holds unsettled material bound for one of the above.
+- `top-corpus/prompts/` holds prompts that prime a reader for a task. A prompt that
+  produces a finding about material is a check and lives in `top-corpus/tools/`.
 
 These directories are listed because the declaration is part of the design.
 **What each is for does not depend on how much is in it**, and **a count of what

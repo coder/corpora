@@ -223,7 +223,7 @@ defect.
 ##### What supports it
 
 **The corpus already says the second half and never joined it up.**
-`../../tools/README.md` states that **a check produces a finding about the
+`../tools/README.md` states that **a check produces a finding about the
 material**, written of the directory and in lowercase, with no reference to the
 mark. **The axis predicts they are the same thing**: a Finding is what a tool
 applied to subject matter produces.
@@ -305,7 +305,8 @@ unchallenged.
 **They are the corpus's navigational documents, and a navigational document
 points rather than claims.** Nothing in them is a claim, so there is nothing for
 a mark to qualify, **and the absence is not a silence to be interpreted.** The
-positions they occupy are set out in `corpus-structure.md`, "Navigation".
+positions they occupy are set out in
+`[self structure/corpus-structure.md "Navigation"]`.
 
 **Every other file carries marks**, including files that define rather than
 assert. **This is the whole of the exemption**; it is not stated anywhere else.
@@ -353,14 +354,14 @@ Open section may need nothing.
 ## Mark: Contained vocabulary
 
 **A further mark, on the same footing.** A section may declare vocabulary that
-does not leave it. See `local-terminology.md`.
+does not leave it. See `[self structure/local-terminology.md *]`.
 
 ## Marks not defined here
 
-**A mark not defined here is defined in `additional-marks.md`.** Those qualify
-the state of a document rather than the standing of a claim, and their
-instructions are recoverable from the words, which is why they are not in the
-bootstrap.
+**A mark not defined here is defined in
+`[self structure/additional-marks.md *]`.** Those qualify the state of a
+document rather than the standing of a claim, and their instructions are
+recoverable from the words, which is why they are not in the bootstrap.
 
 **If you meet a mark defined in neither, that is a defect.** Report it rather
 than interpreting it. **A guessed mark is worse than an unmarked section**,

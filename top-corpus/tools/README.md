@@ -21,9 +21,9 @@ and it holds however the check is performed.
 belong here.**
 
 **Why that is so, and what follows from the difference in cost**, is in
-`../top-corpus/structure/local-terminology.md`, "Two classes of check, differing
-in cost". **It is not restated here**, this being a directory README rather than
-a place claims live.
+`[self structure/local-terminology.md "Two classes of check, differing in cost"]`.
+**It is not restated here**, this being a directory README rather than a place
+claims live.
 
 **A prompt that primes a reader rather than producing a finding is not a check**
 and belongs in `../prompts/`.
@@ -31,7 +31,7 @@ and belongs in `../prompts/`.
 ## Planned: a well-formedness check for corpus directories
 
 **A simple script suffices.** It checks the criteria in
-`../top-corpus/structure/structure-of-a-corpus.md`, "What a corpus must have", which are
+`[self structure/structure-of-a-corpus.md "What a corpus must have"]`, which are
 deliberately cheap: each is decidable from the directory alone, without opening
 another body.
 
@@ -54,12 +54,12 @@ practice for checks whose subject is missing.
 
 ## Planned: a mark check
 
-**Not yet started**, in the sense `../top-corpus/structure/additional-marks.md`
+**Not yet started**, in the sense `../structure/additional-marks.md`
 gives that phrase. Written as prose rather than as a mark, this being a
 `README.md` and so exempt from marks.
 
 **The recognition criterion it needs now exists**, in
-`../top-corpus/structure/marks.md`, "How a mark is written": a mark is a bold
+`[self structure/marks.md "How a mark is written"]`: a mark is a bold
 span containing marks and nothing else, and it is the first content of the
 section it qualifies.
 

@@ -15,8 +15,8 @@ and what it must not decide on its own.
 ## Planned: `startup.md`
 
 **The prompt an agent reads before doing corpus work**, named by the
-installation instructions in `../drafts/installing-corpora.md`. It does not
-exist yet, and every reference to it is a reference to this plan.
+installation instructions in `[self drafts/installing-corpora.md *]`. It does
+not exist yet, and every reference to it is a reference to this plan.
 
 **Levels nest**, level 2 including all of level 1, which argues for one
 progressive document entered at a level rather than several duplicating a

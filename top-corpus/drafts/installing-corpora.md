@@ -77,7 +77,7 @@ says what the corpus covers. **Both are general facts held in the top corpus**,
 so a copy here would be a second thing to maintain in every repository that
 installs. **The block does not need them, because it enumerates the corpora.** A
 reader told which directories are corpora has no use for a rule that recognises
-one. See `../standard-concept/content/enumeration-and-predicate.md`.
+one. See `../../standard-concept/content/enumeration-and-predicate.md`.
 
 **Requirements the added text must satisfy.**
 
@@ -129,7 +129,7 @@ whether an installation is well-formed rather than about any subject matter.
 ## Open questions
 
 - **Whether `prompts/startup.md` is one file or one per level.** The argument is
-  in `../prompts/README.md`, "Planned: `startup.md`", and is not restated here.
+in ``[self prompts/README.md "Planned: `startup.md`"]``, and is not restated here.
 - **Whether the path should be a variable rather than a convention.** A variable
   survives a move to a managed checkout without editing consumers; a convention
   is one less thing to explain. It matters once the checkout stops being a

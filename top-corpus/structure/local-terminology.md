@@ -26,12 +26,12 @@ ordinary meaning is preserved everywhere else.** The declaration exists to
 protect the outside from the inside.
 
 **Example.** `opposite` already names the reversed end of a citation, defined in
-`citation.md`, "The opposite of a citation", and borrowed there from the
-category-theoretic sense of reversing an arrow. It is also the natural word
-for the reversed member of a pair of relationships between corpora. Those are
-unrelated uses, neither is wrong, and **neither should be renamed to avoid the
-other.** The definition needing the second declares it local, and the collision
-does not occur.
+`[self structure/citation.md "The opposite of a citation"]`, and borrowed there
+from the category-theoretic sense of reversing an arrow. It is also the natural
+word for the reversed member of a pair of relationships between corpora. Those
+are unrelated uses, neither is wrong, and **neither should be renamed to avoid
+the other.** The definition needing the second declares it local, and the
+collision does not occur.
 
 **Why this beats the alternatives.** Renaming spends a good word to protect a
 distant use, and good words are the scarce thing. Qualifying at every use is
@@ -171,7 +171,7 @@ and runs occasionally, or on suspicion.
 **`preorder` belongs to the first class** and was omitted when these were
 written: distinctive in form, so a search decides it.
 
-**Both are checks and both belong in `../../tools/`.** They differ in what performs
+**Both are checks and both belong in `../tools/`.** They differ in what performs
 them and how often they run, not in what they are for. **Where an instrument
 lives follows from what it does rather than from what runs it**, and dividing
 them by mechanism would be confusing mechanism for purpose.

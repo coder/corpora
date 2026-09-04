@@ -13,7 +13,8 @@ file is arranged to prevent.
 
 **Established.** **The top corpus reads onto the structure of another corpus to
 determine that it is a well-formed corpus.** The reading is an interpretation,
-sound when it is complete and preserves structure. See `correctness.md`.
+sound when it is complete and preserves structure. See
+`[self structure/correctness.md *]`.
 
 **It says nothing about content.** The content relations are below and are not
 this one.
@@ -156,8 +157,7 @@ out. It is therefore the wrong word for installation, which is structural.
 > **`bottom` has no such counterpart and does not leave at all.**
 >
 > A reader who has never met a lattice should not meet one. See
-> `local-terminology.md`, "The second use: containment, so the
-> vocabulary does not escape".
+> `[self structure/local-terminology.md "The second use: containment, so the vocabulary does not escape"]`.
 
 **`top corpus` is a borrowed name.** Formally it names the top
 of the sublattice of consistent corpora, ordered by extension: every corpus
@@ -185,13 +185,14 @@ conjoins the two halves of the structure-content division.
 of B**, the same type being the trivial case, **and the content of A is a
 consequence of the content of B**. Both conjuncts say that A is the weaker.
 
-**Consequences, if it holds.** It is reflexive and transitive, so a preorder, and
-a partial order on equivalence classes. **A refinement is the greater of the two
-under this order, and is drawn below what it refines**, being the more specific;
-saying only "above" or "below" of it is ambiguous between the order and the
-drawing. Unrelated corpora are incomparable. **And the top corpus is the least element**,
-having the most general structure and no content, which the drawing convention in
-`../content/drawing.md` accommodates by orienting on abstraction rather than on strength.
+**Consequences, if it holds.** It is reflexive and transitive, so a preorder,
+and a partial order on equivalence classes. **A refinement is the greater of the
+two under this order, and is drawn below what it refines**, being the more
+specific; saying only "above" or "below" of it is ambiguous between the order
+and the drawing. Unrelated corpora are incomparable. **And the top corpus is the
+least element**, having the most general structure and no content, which the
+drawing convention in `[self content/drawing.md *]` accommodates by orienting on
+abstraction rather than on strength.
 
 **These are flagged rather than resolved:**
 
@@ -229,4 +230,4 @@ structural one.
 
 *Within this section*, and **purely locally**, **opposite** means the reversed
 member of that pair. **It is unrelated to the opposite of a citation.** See
-`local-terminology.md`, "Two strengths, and both are wanted".
+`[self structure/local-terminology.md "Two strengths, and both are wanted"]`.

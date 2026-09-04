@@ -25,16 +25,16 @@ through a key.
 ## Works
 
 **This file carries no marks.** Its entries are records rather than claims, so
-standing does not apply to them. See `structure/marks.md`.
+standing does not apply to them. See `[self structure/marks.md *]`.
 
 **Optional.** A corpus that cites no external work has no `references.md`.
 
-**Work in progress.** The keys below were composed by hand following the shape in
-`structure/citation.md`, "Keys", and **have not been checked against the
-generator**; two things about its behaviour are recorded there as unverified.
-Fields marked `% unverified` are believed rather than checked, and **a field
-marked that way should be verified before the entry is relied on**, since a
-plausible-looking reference is worse than an absent one.
+**Work in progress.** The keys below were composed by hand following the shape
+in `[self structure/citation.md "Keys"]`, and **have not been checked against
+the generator**; two things about its behaviour are recorded there as
+unverified. Fields marked `% unverified` are believed rather than checked, and
+**a field marked that way should be verified before the entry is relied on**,
+since a plausible-looking reference is worse than an absent one.
 
 ```bibtex
 @book{ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik,

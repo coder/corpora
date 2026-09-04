@@ -20,4 +20,4 @@ different responses**: an incomplete map wants a missing image supplied, where a
 structure-violating map wants the misalignment located among the map, the source
 and the target.
 
-Definitions at `correctness.md`.
+Definitions at `[self structure/correctness.md *]`.

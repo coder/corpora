@@ -81,7 +81,7 @@ repository have each cost a rewriting pass over relative paths**; none would hav
 touched a formal citation.
 
 **And a corpus's dependencies can be read off one file**, since every citation
-leaving the corpus names a key recorded in `../references.md`.
+leaving the corpus names a key recorded in `[self references.md *]`.
 
 ### `[?]`, where a citation belongs and is not there yet
 
@@ -124,10 +124,10 @@ the token alone**, with no materials present.
 materials: the cited body does not exist, the locator names a place past its end,
 or carried text is not found where it says.
 
-**Keeping them apart matters** because one word for a broken citation would merge
-two failures with different causes, different fixes, and different people
-responsible. See `correctness.md`, where the same pair is defined for claims and
-for corpora.
+**Keeping them apart matters** because one word for a broken citation would
+merge two failures with different causes, different fixes, and different people
+responsible. See `[self structure/correctness.md *]`, where the same pair is
+defined for claims and for corpora.
 
 ## The syntax
 
@@ -142,7 +142,7 @@ as an identifier**; it appears only as a locator step.
 - **`self`**, for something inside this corpus. **It resolves against the corpus
   root**, not against the citing file.
 - **A corpus key**, for another corpus. **What it names is recorded in
-  `../references.md`** and nowhere else, so a move costs one edit.
+  `[self references.md *]`** and nowhere else, so a move costs one edit.
 - **A work key**, for an external work. Likewise.
 
 **The identifier is the discriminator.** It says which kind of thing is being
@@ -263,7 +263,7 @@ before being relied on.
 ### Citing another corpus
 
 **A corpus is cited by key like any other outside thing**, and the entry in
-`../references.md` records where it is.
+`[self references.md *]` records where it is.
 
 **This is the corpus's exit point for corpus-to-corpus citation.** Every such
 citation passes through it, so **what a corpus depends on can be read off one
@@ -271,7 +271,7 @@ file** instead of gathered by scanning every file that cites.
 
 **`defining` is the word for the relation**, not a label on a corpus: *A is the
 defining corpus for B* separates them where calling a corpus a defining corpus
-does not. See `corpus-relationships.md`, "The top corpus".
+does not. See `[self structure/corpus-relationships.md "The top corpus"]`.
 
 **The top corpus has no such entries**, citing no corpus by construction. **So
 this apparatus is invisible from here** and is exercised only by a corpus below.
@@ -332,7 +332,8 @@ where it is pointed from, so that neither end can move without the other
 knowing.
 
 > **Purely local.** *Opposite* here means the reversed end of a citation. It is
-> unrelated to the use in `corpus-relationships.md`, "The combined arrow", which
+> unrelated to the use in
+> `[self structure/corpus-relationships.md "The combined arrow"]`, which
 > declares its own.
 
 ## Accession, which is not copied and probably belongs elsewhere

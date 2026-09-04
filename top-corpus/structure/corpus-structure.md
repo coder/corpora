@@ -1,8 +1,8 @@
 # Corpus structure in practice
 
-**How a corpus is arranged, and why.** This builds on `corpus-relationships.md`,
-which says how corpora stand to one another; this says how one is put together
-so that it can be used.
+**How a corpus is arranged, and why.** This builds on
+`[self structure/corpus-relationships.md *]`, which says how corpora stand to
+one another; this says how one is put together so that it can be used.
 
 **None of it is required to read a corpus.** It is required to build or maintain
 one, which is why it is not in the bootstrap.
@@ -130,9 +130,10 @@ cases.
 
 **The middle row is the case that shows both**, and none exists yet.
 
-**`references.md` points at external works and at other corpora.** Every citation
-leaving the corpus passes through it, so **what a corpus depends on can be read
-off one file.** See `citation.md`, "Citing another corpus".
+**`references.md` points at external works and at other corpora.** Every
+citation leaving the corpus passes through it, so **what a corpus depends on can
+be read off one file.** See
+`[self structure/citation.md "Citing another corpus"]`.
 
 ### `CORPUS.md` does something that is not navigation
 
@@ -146,8 +147,9 @@ rather than tidied away, and **no other document has both jobs.**
 ## Standing does not apply to navigational documents
 
 **Established, 2026-09-01.** Some filenames are exempt from marks. **The list
-and the reason are both in `marks.md`, "Files that carry no marks"**, and neither
-is repeated here; the exempt files are the navigational ones set out under
+and the reason are both in
+`[self structure/marks.md "Files that carry no marks"]`**, and neither is
+repeated here; the exempt files are the navigational ones set out under
 "Navigation" above.
 
 **What follows from it, and is not stated there: an error in one is a structural

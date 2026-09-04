@@ -10,9 +10,10 @@ It does not assert that the corpus is any good.
 ## Why this corpus exists
 
 **To keep contingent concepts out of the top corpus.** The criterion is stated
-in `[ref-top-corpus structure/corpus-structure.md "What the top corpus admits"]`: necessary
-concepts, which every corpus is perforce subject to, belong at the base; merely
-useful ones do not.
+in
+`[ref-top-corpus structure/corpus-structure.md "What the top corpus admits"]`:
+necessary concepts, which every corpus is perforce subject to, belong at the
+base; merely useful ones do not.
 
 **Without somewhere to put them, useful concepts migrate inward**, because each
 has an argument for being defined at the base and none has an argument for being

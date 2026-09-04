@@ -4,8 +4,8 @@
 
 **Nothing belongs here.** Structural claims are claims about corpora, and this
 corpus is about concepts that are common and widely reused **without** being
-about corpora. **The declaration is in `../CORPUS.md`, "What is here", which is
-where it is authoritative; this file is consistent with it and is not.**
+about corpora. **The declaration is in `[self CORPUS.md "What is here"]`, which
+is where it is authoritative; this file is consistent with it and is not.**
 
 **Almost every corpus is in this position.** The top corpus is close to the only
 one that ever fills a `structure/` directory. See

@@ -7,4 +7,5 @@ described, and the claims that hold of it.
 extends the language; a claim is a sentence in it.
 
 **The boundary between this theory and `../content/` is stated in
-`structure-of-a-corpus.md`, "Structure and content", and not restated here.**
+`[self structure/structure-of-a-corpus.md "Structure and content"]`, and not
+restated here.**

@@ -16,9 +16,10 @@ one. **The declaration says nothing about whether the corpus is any good**, and
 nothing here has been checked by anything.
 
 **Its contents are this corpus's finding aid. A finding aid tells a reader where
-in a body to go, and whether to go at all.** What else that means, how it differs
-from orientation and from an entry point, and whose interest is served by keeping
-this file short, are in `structure/corpus-structure.md`, "Navigation".
+in a body to go, and whether to go at all.** What else that means, how it
+differs from orientation and from an entry point, and whose interest is served
+by keeping this file short, are in
+`[self structure/corpus-structure.md "Navigation"]`.
 
 ## Files required for a complete bootstrap
 
@@ -42,7 +43,7 @@ which is set out below.
    relations, and the naming of the two ends. **Read to the first marked
    specialized section**; the rest is not bootstrap.
 6. **`structure/local-terminology.md`**. Scope, and the two things a scope is
-   used for. **Cited by `structure/marks.md` and
+   used for. **Cited by `[self structure/marks.md *]` and
    `structure/corpus-relationships.md`**, which declare contained vocabulary.
 
 **`structure/content-of-a-corpus.md`** defines what a claim is and what content
@@ -74,10 +75,10 @@ are easy to confuse and the difference is what this section turns on.
 so the text feels circular while being read. **A cycle is actual**: a definition
 consumes itself, and no reading order dissolves it.
 
-**Every apparent case here is a forward reference**, and each is flagged where it
-occurs. `structure/correctness.md` defining a valid corpus with *from* and
-*onto*, named later in `structure/corpus-relationships.md`, is one such;
-`structure/marks.md` deferring contained vocabulary to
+**Every apparent case here is a forward reference**, and each is flagged where
+it occurs. `structure/correctness.md` defining a valid corpus with *from* and
+*onto*, named later in `[self structure/corpus-relationships.md *]`, is one
+such; `structure/marks.md` deferring contained vocabulary to
 `structure/local-terminology.md` is another. **Neither is counted, because the
 count is not the point: what matters is that the definitions themselves form a
 line.**
@@ -116,7 +117,7 @@ list the directory**, which costs nothing and stays true.
 
 ## Marks
 
-Defined in `structure/marks.md`.
+Defined in `[self structure/marks.md *]`.
 
 ## What reads on this corpus
 
@@ -125,12 +126,12 @@ it and it cites no other corpus.**
 
 **That is a claim about corpus-to-corpus citation and nothing wider.** It cites
 works outside the corpus system freely, and must: the borrowings in
-`structure/correctness.md` are citations to Hilbert and Ackermann and to Gödel.
-**"No outgoing reference" would be too strong**, and would also invert the arrow,
-this corpus being the source for every corpus and so the tail of many.
+`[self structure/correctness.md *]` are citations to Hilbert and Ackermann and
+to Gödel. **"No outgoing reference" would be too strong**, and would also invert
+the arrow, this corpus being the source for every corpus and so the tail of
+many.
 
 **It reads on itself**, which is why it carries a `CORPUS.md` like any other.
 **That is a peculiarity of this corpus rather than of the relation**: reading on
 requires the source to define corpus-hood, and only this corpus does. See
-`structure/corpus-relationships.md`, "Only a corpus that defines corpus-hood can be a
-source".
+`[self structure/corpus-relationships.md "Only a corpus that defines corpus-hood can be a source"]`.

@@ -91,7 +91,8 @@ is the cost the directory exists to avoid.
 say where they are. **The directories are required even while empty**, because an
 empty directory says *none yet* where a missing one says nothing at all.
 
-**Formally this is well-formedness**, defined in `correctness.md`.
+**Formally this is well-formedness**, defined in
+`[self structure/correctness.md *]`.
 
 ### The name `CORPUS.md` is settled
 
