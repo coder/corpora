@@ -57,6 +57,15 @@ since a plausible-looking reference is worse than an absent one.
   note   = {Published 1930; publication details unverified},
 }
 
+@book{ref-1957-Suppes-IntroductionLogic,
+  author    = {Suppes, Patrick},
+  title     = {Introduction to Logic},
+  year      = {1957},
+  publisher = {Van Nostrand},                      % unverified
+  location  = {Princeton},                         % unverified
+  note      = {Criteria of eliminability and non-creativity},  % unverified
+}
+
 @book{ref-1962-Austin-HowDoThingsWords,
   author    = {Austin, J. L.},
   title     = {How to Do Things with Words},
