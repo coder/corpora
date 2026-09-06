@@ -54,12 +54,17 @@ where soundness is the property that what a system proves is true.
 
 ## The formal definitions
 
+**Established.** **Each definition below is stated at
+`[self structure/bootstrap.md *]` and is not restated here.** What follows cites
+one and expands it, saying what the bare definition leaves open to more than one
+reading. **No expansion changes the sense of what it expands**, and an expansion
+that did would be a defect rather than a refinement.
+
 > **Specialized.** This section assumes proof theory and model theory. Nothing
 > above requires either, and the informal statements are sufficient for ordinary
 > use.
 
-**An interpretation.** A map from a **theory** onto a **target**: from the
-definitions and claims of one body onto aspects of another.
+**An interpretation**, `[self structure/bootstrap.md "An interpretation"]`.
 
 **Which theory is the source is what separates the two kinds**, and the tag is
 already in the corpus's own layout. **A source in `{structure/}` maps onto
@@ -70,31 +75,24 @@ whatever that content is about**, code most often.
 Only a corpus with a non-empty structural theory can read on anything, and
 almost none has one.
 
-**A sound interpretation.** An interpretation satisfying two conditions.
-**Completeness**: every requisite of a source definition has an image.
-**Structure preservation**: the relationships among the abstract terms hold
-among their images. Together these give the model-theoretic condition, that
-whatever the source proves is true in the target under the map.
+**A sound interpretation**,
+`[self structure/bootstrap.md "A sound interpretation"]`. **Its two conditions
+together give the model-theoretic one**, that whatever the source proves is true
+in the target under the map.
 
-**A well-formed claim.** A sentence in the corpus's language, carrying a
-standing mark, and a **Definition** mark where it stipulates. Decidable from the
-claim and the mark definitions alone.
+**A well-formed claim**, `[self structure/bootstrap.md "A well-formed claim"]`.
+**Decidable from the claim and the mark definitions alone.**
 
 **A valid claim.** A well-formed claim whose named terms are defined and whose
 cited locations resolve. Requires the things it names to be present.
+**Stated here rather than cited**, nothing in the bootstrap using it.
 
-**A well-formed corpus.** A directory with a `{CORPUS.md}` at its root, and
-`{structure/}`, `{content/}` and `{interpretation/}` directories. **Decidable
-from the directory alone**, with no other corpus present and nothing opened.
+**A well-formed corpus**, `[self structure/bootstrap.md "A well-formed corpus"]`.
+**Decidable from the directory alone**, with no other corpus present and nothing
+opened.
 
-**A valid corpus.** A well-formed corpus carrying a sound interpretation from
-the top corpus onto itself. Requires both bodies, so no scan decides it.
-
-> **A forward reference, not a cycle.** *From* and *onto* are defined in
-> `[self structure/corpus-relationships.md "The two ends"]`, which is read after
-> this file. The definition of a **well-formed** corpus above uses nothing from
-> there, so the order holds; only *valid* reaches forward. See
-> `[self CORPUS.md "There is no reference cycle, and here is the order"]`.
+**A valid corpus**, `[self structure/bootstrap.md "A valid corpus"]`. **Requires
+both bodies**, so no scan decides it.
 
 ## References
 

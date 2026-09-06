@@ -31,20 +31,24 @@ which is set out below.
 
 1. **`{CORPUS.md}`**, this file. The declaration, what is here, and this
    listing.
-2. **`./structure/marks.md`**. What a section is, and the marks that qualify
+2. **`./structure/bootstrap.md`**. The definitions the rest of the corpus rests
+   on, each using only what precedes it. **It cites nothing outside itself**, so
+   an apparently circular definition met later is settled here rather than
+   followed.
+3. **`./structure/marks.md`**. What a section is, and the marks that qualify
    one. **Every section in every corpus is qualified by a mark, whether or not
    it carries one of its own**, since a mark reaches every subsection beneath
    it.
-3. **`./structure/structure-of-a-corpus.md`**. **The distinction between
-structure and content**, without which `{structure/}`, `{content/}` and the
-marks are uninterpretable, and what a corpus must have.
-4. **`./structure/correctness.md`**. Well-formed, valid and sound. **Read the
+4. **`./structure/structure-of-a-corpus.md`**. **The distinction between
+   structure and content**, without which `{structure/}`, `{content/}` and the
+   marks are uninterpretable, and what a corpus must have.
+5. **`./structure/correctness.md`**. Well-formed, valid and sound. **Read the
    definition of a well-formed corpus first**; it is a predicate on a directory
    and depends on nothing else.
-5. **`./structure/corpus-relationships.md`**. Reading on, refinement, the
+6. **`./structure/corpus-relationships.md`**. Reading on, refinement, the
    content relations, and the naming of the two ends. **Read to the first marked
    specialized section**; the rest is not bootstrap.
-6. **`./structure/local-terminology.md`**. Scope, and the two things a scope is
+7. **`./structure/local-terminology.md`**. Scope, and the two things a scope is
    used for. **Cited by `[self structure/marks.md *]` and
    `[self structure/corpus-relationships.md *]`**, which declare contained
    vocabulary.
@@ -52,44 +56,6 @@ marks are uninterpretable, and what a corpus must have.
 **`./structure/content-of-a-corpus.md`** defines what a claim is and what
 content is. **It is not in this corpus's bootstrap**, this corpus asserting
 almost no content, and **it is in the bootstrap of any corpus that has some.**
-
-### There is no reference cycle, and here is the order
-
-**A fresh reader will suspect one**, because a corpus is spoken of as what the
-top corpus reads on, and reading on is defined as determining that something is
-a corpus. **That appearance comes from taking a consequence for a definition.**
-
-The definitions run in a line:
-
-1. **A well-formed corpus** is a directory with `{CORPUS.md}`, `{structure/}`,
-   `{content/}` and `{interpretation/}`. **This needs no other corpus, no
-   interpretation, and no relation.** It is decidable by looking.
-2. **Reading on** is defined using the predicate above. The predicate does not
-   use it.
-3. **A valid corpus** is defined using both. Neither uses it.
-
-**"A corpus is what the top corpus reads on" is a consequence and not a
-definition.** Written as one it closes the loop; nothing here writes it that
-way.
-
-**Forward references remain, and a forward reference is not a cycle.** The two
-are easy to confuse and the difference is what this section turns on.
-
-**A forward reference is apparent**: a file uses a term the reader meets later,
-so the text feels circular while being read. **A cycle is actual**: a definition
-consumes itself, and no reading order dissolves it.
-
-**Every apparent case here is a forward reference**, and each is flagged where
-it occurs. `./structure/correctness.md` defining a valid corpus with *from* and
-*onto*, named later in `[self structure/corpus-relationships.md *]`, is one
-such; `./structure/marks.md` deferring contained vocabulary to
-`./structure/local-terminology.md` is another. **Neither is counted, because the
-count is not the point: what matters is that the definitions themselves form a
-line.**
-
-**The top corpus reading onto itself is self-application, not circularity.** It
-is a fixed-point condition on an already-defined relation, which is what
-bootstrapping means here.
 
 ## What else is here
 
@@ -126,7 +92,8 @@ Defined in `[self structure/marks.md *]`.
 ## What reads on this corpus
 
 **Nothing other than itself.** This is the top corpus, so **no corpus is above
-it and it cites no other corpus.**
+it and it cites no other corpus authoritatively.** It cites one informatively,
+and the entry recording that is in `[self references.md *]`.
 
 **That is a claim about corpus-to-corpus citation and nothing wider.** It cites
 works outside the corpus system freely, and must: the borrowings in

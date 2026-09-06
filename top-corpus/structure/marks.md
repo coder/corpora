@@ -356,7 +356,10 @@ Open section may need nothing.
 ## Mark: Contained vocabulary
 
 **A further mark, on the same footing.** A section may declare vocabulary that
-does not leave it. See `[self structure/local-terminology.md *]`.
+appears nowhere but in sections declaring themselves specialized and citing that
+declaration. **The declaring section is a kind of site rather than the only
+one**, which is what distinguishes this from a term confined to one section. See
+`[self structure/local-terminology.md "Two strengths, and both are wanted"]`.
 
 ## Marks not defined here
 
@@ -365,6 +368,15 @@ does not leave it. See `[self structure/local-terminology.md *]`.
 document rather than the standing of a claim, and their instructions are
 recoverable from the words, which is why they are not in the bootstrap.
 
-**If you meet a mark defined in neither, that is a defect.** Report it rather
-than interpreting it. **A guessed mark is worse than an unmarked section**,
-because it carries the authority of a convention it does not belong to.
+**If you meet a mark defined in neither, that is a defect.** Report it, and
+**keep reading**: an undefined mark is an error in the corpus and not a reason
+to stop.
+
+**Say what you took the mark to mean, and make that guess part of the report.**
+A report that an unknown mark appeared tells the author nothing about how it was
+read. One carrying the reader's construal tells them whether the name conveyed
+what they meant, which is what has to be repaired.
+
+**A guess offered as a guess carries no authority**, and that is what separates
+reporting a construal from adopting the mark. Acting on an undefined mark as
+though it were defined is the thing to avoid, not forming a view about it.

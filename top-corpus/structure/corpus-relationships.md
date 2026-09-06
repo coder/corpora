@@ -11,10 +11,14 @@ file is arranged to prevent.
 
 ## Reading on, which is structural
 
-**Established.** **The top corpus reads onto the structure of another corpus to
-determine that it is a well-formed corpus.** The reading is an interpretation,
-sound when it is complete and preserves structure. See
-`[self structure/correctness.md *]`.
+**Established.** **Reading on is defined at
+`[self structure/bootstrap.md "Reading on"]` and is not restated here.** What
+follows expands it and does not change it.
+
+**What the relation is for.** **The top corpus reads onto the structure of
+another corpus to determine that it is a well-formed corpus.** The definition
+says which interpretations count as reading on and does not say why anyone
+performs one.
 
 **It says nothing about content.** The content relations are below and are not
 this one.

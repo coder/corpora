@@ -62,6 +62,19 @@ other's symbols are independent, and nothing requires either to come first.
 against any language prior to it.** There is no `L` at which either is
 available.
 
+**A definition whose expansion contains the term being defined is not a
+definition at all.** It supplies no expansion into the earlier language, so
+there is nothing to eliminate and nothing to check. **Calling that a cycle
+flatters it.**
+
+**Recursion looks exactly like it and is legitimate.** A function defined in
+terms of itself at smaller arguments is not a direct extension: it is licensed
+by first proving that such a function exists, after which the definition is
+direct and uses the function that proof supplies. **So recursion stands to a
+term depending on itself as simultaneous introduction stands to two terms
+depending on each other**, and both turn an apparent cycle into one legitimate
+step.
+
 ### Simultaneous introduction
 
 **Definition, Established.** **Symbols that genuinely require each other are
@@ -76,6 +89,10 @@ it.** That is an ordering of exposition and not an ordering of extensions.
 **The test is whether what the term rests on reaches forward, not whether the
 prose does.** A term resting only on what is already available is well-formed
 however late in the document those things were discussed.
+
+**A forward reference is apparent and a cycle is actual.** The first is a
+property of the reading and is dissolved by reordering the text; the second is a
+property of what the terms rest on, and no reordering touches it.
 
 **So the two are told apart by looking at different things**: a cycle by looking
 at what each addition rests on, a forward reference by looking at the page.
