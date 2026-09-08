@@ -67,7 +67,7 @@ one does not reach the other.
 **Contraction is underdetermined**, so a selection function is needed to choose
 among the ways of restoring consistency, and the standard one is epistemic
 entrenchment: what would be given up last. **Standing is that ordering**, per
-`[self structure/marks.md *]`.
+`[self logic/marks.md *]`.
 
 **One selector among several.** Entrenchment is a partial order, so the pairs it
 leaves incomparable are where a second selector is required. That is structural

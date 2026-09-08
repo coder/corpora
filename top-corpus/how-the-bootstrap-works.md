@@ -1,7 +1,8 @@
 # How the bootstrap works
 
-**Derived.** Commentary on `[self structure/bootstrap.md *]`, which contains no
-commentary of its own.
+**Derived.** Commentary on the two bootstrap files,
+`[self logic/bootstrap.md *]` and `[self structure/bootstrap.md *]`, neither of
+which carries commentary of its own.
 
 ## Why the entries are gathered rather than left where they belong
 
@@ -24,7 +25,7 @@ argument from content while doing it.
 
 ## The order is a partial one, laid out as a line
 
-**`[self structure/bootstrap.md *]` presents one walk of a partial order.**
+**The two files present one walk of a partial order.**
 Completeness and structure preservation are independent of each other, as are a
 mark and a well-formed corpus, and a source and a target. **Nothing requires the
 sequence they appear in**, and a different walk of the same order would be
@@ -62,7 +63,7 @@ a corpus.
 **That appearance comes from taking a consequence for a definition.** *A corpus
 is what the top corpus reads on* is a consequence of a well-formed corpus and
 reading on and is not either of them. **Written as a definition it would close
-the loop**, and nothing in `[self structure/bootstrap.md *]` writes it that way.
+the loop**, and neither bootstrap file writes it that way.
 
 **The top corpus reading onto itself is self-application, not circularity.** It
 is a fixed-point condition on a relation already defined at reading on, which is
@@ -86,12 +87,16 @@ chain uses it, the claim level and the corpus level being parallel rather than
 sequential. **An entry no other entry uses does not belong in a bootstrap**,
 however true it is.
 
-## Why this file cites and the other does not
+## Why the logical bootstrap cites nothing
 
 **An outgoing citation puts part of the chain somewhere else**, which is the
-condition the gathering exists to remove. **`[self structure/bootstrap.md *]`
-therefore states what it needs rather than pointing at it**, and pays for that
-in duplication.
+condition the gathering exists to remove. **`[self logic/bootstrap.md *]`
+therefore cites nothing at all**, and pays for that in duplication.
 
-**Nothing prevents other files citing into it**, and the entries it holds are
-cited from their topical homes rather than repeated there.
+**The structural bootstrap cites the logical one and nothing else.** That is not
+the condition the rule guards against. **The two stand in a strict order**,
+logic before structure and never the reverse, so no citation between them can
+close a loop. What the rule forbids is a citation that could be part of one.
+
+**Nothing prevents other files citing into either**, and the entries they hold
+are cited from their topical homes rather than repeated there.

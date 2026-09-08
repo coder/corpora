@@ -123,11 +123,13 @@ exit.** It reads the corpus onto itself and leaves nothing. **Only a corpus that
 defines corpus-hood has one**, so the exception is confined to the bootstrapping
 cases.
 
-| corpus                         | its interpretations                                | exits |
+| corpus                         | its interpretations
+| exits |
 |--------------------------------|----------------------------------------------------|-------|
-| the top corpus                 | a self-interpretation                              | none  |
-| another corpus-defining corpus | a self-interpretation, and its reading as a corpus | one   |
-| an ordinary corpus             | its reading as a corpus                            | one   |
+| the top corpus                 | a self-interpretation
+| none  | | another corpus-defining corpus | a self-interpretation, and its
+reading as a corpus | one   | | an ordinary corpus             | its reading as
+a corpus                            | one   |
 
 **The middle row is the case that shows both**, and none exists yet.
 
@@ -147,11 +149,16 @@ rather than tidied away, and **no other document has both jobs.**
 
 ## Standing does not apply to navigational documents
 
-**Established, 2026-09-01.** Some filenames are exempt from marks. **The list
-and the reason are both in
-`[self structure/marks.md "Files that carry no marks"]`**, and neither is
-repeated here; the exempt files are the navigational ones set out under
-"Navigation" above.
+**Established, 2026-09-01.** **Four filenames carry no marks at all, wherever
+they occur**: `{AGENTS.md}`, `{README.md}`, `{CORPUS.md}` and `{references.md}`.
+
+**They are the corpus's navigational documents, and a navigational document
+points rather than claims.** Nothing in them is a claim, so there is nothing for
+a mark to qualify, **and the absence is not a silence to be interpreted.** The
+positions they occupy are set out under "Navigation" above.
+
+**Every other file carries marks**, including files that define rather than
+assert. **This is the whole of the exemption.**
 
 **What follows from it, and is not stated there: an error in one is a structural
 defect rather than a false position.** There is nothing to retract, and the

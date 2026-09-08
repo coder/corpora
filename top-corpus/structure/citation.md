@@ -331,10 +331,10 @@ is read depends on the identifier**.
 **How the sequence resolves, by identifier.**
 
 - **`self`** takes a path step first, then a within-file step:
-  `[self structure/marks.md "Mark-Group: Epistemic standing"]`. **The path is
+  `[self logic/marks.md "Mark-Group: Epistemic standing"]`. **The path is
   from the corpus root**, so the same citation reads the same from any file.
 - **A corpus key** takes the same shape, against that corpus's root:
-  `[corpus-top-corpus structure/marks.md "Mark-Group: Epistemic standing"]`.
+  `[corpus-top-corpus logic/marks.md "Mark-Group: Epistemic standing"]`.
 - **A work key** takes `*` or a within-work step.
 
 **A step that the identifier's kind does not admit is a malformed citation**,

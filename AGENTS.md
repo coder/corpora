@@ -46,7 +46,7 @@ Sections of a corpus carry marks: how much to believe a section, and what a
 reader needs in order to read it. **The marks are not interpretable without
 their definitions.**
 
-**Read `top-corpus/structure/marks.md`.** It is short, it says what a section
+**Read `top-corpus/logic/marks.md`.** It is short, it says what a section
 is, and it points at anything it does not define itself.
 
 **The same instruction serves any corpus**, since the definitions live in one

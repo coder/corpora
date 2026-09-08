@@ -109,7 +109,7 @@ sections**, which stipulate and assert nothing, and the corpus already keeps the
 two apart by marking them.
 
 **So the distinction is one the corpus was already making** and had no account
-of. See `[self structure/marks.md "Mark: Definition"]`.
+of. See `[self logic/marks.md "Mark: Definition"]`.
 
 **The test that separates them.** If introducing a term settles a question the
 corpus had left open, the introduction was not a definition. **In a formal

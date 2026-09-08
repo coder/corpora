@@ -55,12 +55,12 @@ practice for checks whose subject is missing.
 
 ## Planned: a mark check
 
-**Not yet started**, in the sense `../structure/additional-marks.md`
+**Not yet started**, in the sense `../logic/additional-marks.md`
 gives that phrase. Written as prose rather than as a mark, this being a
 `{README.md}` and so exempt from marks.
 
 **The recognition criterion it needs now exists**, in
-`[self structure/marks.md "How a mark is written"]`: a mark is a bold
+`[self logic/marks.md "How a mark is written"]`: a mark is a bold
 span containing marks and nothing else, and it is the first content of the
 section it qualifies.
 

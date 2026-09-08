@@ -28,7 +28,7 @@ and none anywhere else, which is the point of routing citations through a key.
 ## Works
 
 **This file carries no marks.** Its entries are records rather than claims, so
-standing does not apply to them. See `[self structure/marks.md *]`.
+standing does not apply to them. See `[self logic/marks.md *]`.
 
 **Optional.** A corpus that cites no external work has no `{references.md}`.
 
@@ -64,6 +64,14 @@ since a plausible-looking reference is worse than an absent one.
   publisher = {Van Nostrand},                      % unverified
   location  = {Princeton},                         % unverified
   note      = {Criteria of eliminability and non-creativity},  % unverified
+}
+
+@book{ref-1958-Toulmin-UsesArgument,
+  author    = {Toulmin, Stephen E.},
+  title     = {The Uses of Argument},
+  year      = {1958},
+  publisher = {Cambridge University Press},        % unverified
+  location  = {Cambridge},                         % unverified
 }
 
 @book{ref-1962-Austin-HowDoThingsWords,

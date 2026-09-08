@@ -31,25 +31,28 @@ which is set out below.
 
 1. **`{CORPUS.md}`**, this file. The declaration, what is here, and this
    listing.
-2. **`./structure/bootstrap.md`**. The definitions the rest of the corpus rests
-   on, each using only what precedes it. **It cites nothing outside itself**, so
-   an apparently circular definition met later is settled here rather than
-   followed.
-3. **`./structure/marks.md`**. What a section is, and the marks that qualify
+2. **`./logic/bootstrap.md`**. The definitions that are not about corpora: a
+   mark, a claim, a theory, a vocabulary, an interpretation and its soundness.
+   **It cites nothing at all.**
+3. **`./structure/bootstrap.md`**. The three that are about corpora:
+   well-formed, reading on, valid. **It cites the logical bootstrap and nothing
+   else**, so an apparently circular definition met later is settled across the
+   two.
+4. **`./logic/marks.md`**. What a section is, and the marks that qualify
    one. **Every section in every corpus is qualified by a mark, whether or not
    it carries one of its own**, since a mark reaches every subsection beneath
    it.
-4. **`./structure/structure-of-a-corpus.md`**. **The distinction between
+5. **`./structure/structure-of-a-corpus.md`**. **The distinction between
    structure and content**, without which `{structure/}`, `{content/}` and the
    marks are uninterpretable, and what a corpus must have.
-5. **`./structure/correctness.md`**. Well-formed, valid and sound. **Read the
+6. **`./structure/correctness.md`**. Well-formed, valid and sound. **Read the
    definition of a well-formed corpus first**; it is a predicate on a directory
    and depends on nothing else.
-6. **`./structure/corpus-relationships.md`**. Reading on, refinement, the
+7. **`./structure/corpus-relationships.md`**. Reading on, refinement, the
    content relations, and the naming of the two ends. **Read to the first marked
    specialized section**; the rest is not bootstrap.
-7. **`./structure/local-terminology.md`**. Scope, and the two things a scope is
-   used for. **Cited by `[self structure/marks.md *]` and
+8. **`./structure/local-terminology.md`**. Scope, and the two things a scope is
+   used for. **Cited by `[self logic/marks.md *]` and
    `[self structure/corpus-relationships.md *]`**, which declare contained
    vocabulary.
 
@@ -70,24 +73,31 @@ to list the directory**, which costs nothing and stays true.
   describing corpus structure, and the claims that hold of it.
 - `{content/}` holds its content theory. **This corpus asserts almost nothing
   about arbitrary subject matter, which is the point of it**, so this directory
-  is not expected to accumulate. Only
-  `./content/drawing.md`, the direction conventions for diagrams, **attached to
-  the corpus definition because a drawing is a standard way of communicating
-  about corpora and the orientation is arguably part of what *top* means.**
+  is not expected to accumulate. Only `./content/drawing.md`, the direction
+  conventions for diagrams, **attached to the corpus definition because a
+  drawing is a standard way of communicating about corpora and the orientation
+  is arguably part of what *top* means.**
 - `{interpretation/}` holds readings of this corpus onto other bodies, and onto
   itself.
+- `./logic/` holds what is not about corpora: the apparatus of asserting and
+  inferring, and the distinction between logical and subject vocabulary. Beyond
+  the bootstrap it holds `./logic/marks.md` and `./logic/additional-marks.md`,
+  the second for marks qualifying a document's state. **The directory is
+  peculiar to this corpus and optional for any other.**
+- `./how-the-bootstrap-works.md` is commentary on the two bootstrap files, kept
+  out of them so that neither carries argument.
 - `{references.md}` holds every external work this corpus cites, in one file so
   that a reader of any other file need not load them.
 - Within `{structure/}`, beyond the bootstrap: `./structure/citation.md`,
   **copied from another repository and to be replaced by a
   definition-by-reference**; `./structure/content-of-a-corpus.md`,
-  `./structure/additional-marks.md` for marks qualifying a document's state, and
-  `./structure/corpus-structure.md` for how a corpus is arranged and why. **The
-  last is needed to build or maintain a corpus, not to read one.**
+  `./structure/subject-matter.md` for open questions about what a corpus is
+  about, and `./structure/corpus-structure.md` for how a corpus is arranged and
+  why. **The last is needed to build or maintain a corpus, not to read one.**
 
 ## Marks
 
-Defined in `[self structure/marks.md *]`.
+Defined in `[self logic/marks.md *]`.
 
 ## What reads on this corpus
 

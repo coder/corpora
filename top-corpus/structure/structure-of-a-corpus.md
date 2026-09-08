@@ -29,38 +29,9 @@ implication separately.**
   decidable and logical consequence is not, which is why structural checks are
   cheap and content checks need a reader.
 
-### Subject matter is a sum
-
-> **Specialized.** This section assumes type vocabulary. **The plain statement
-> above is sufficient**, and a reader who never needs the distinction never needs
-> this.
-
-**Subject matter is a sum with two variants, structure and content.** It is a
-proper sum, not an untagged one: **the discriminator is the directory.** A claim
-in `{structure/}` is structural and a claim in `{content/}` is content, and
-nothing else has to be consulted.
-
-**So use *subject matter* where either variant will do, and name the variant
-where it matters.** *Findings holds verifiable facts about the subject matter*
-is correct as written, a Finding being able to concern either.
-
-**Defining a variant by the sum is the error to avoid.** Saying that a claim is
-content *because it is about the subject matter* says nothing, both variants
-being about it.
-
-**The two variants are radically lopsided in practice.** `{structure/}` holds
-claims about corpora, so **almost every corpus has an empty one**, and the top
-corpus is close to the only one that ever fills it. **The symmetry of the two
-directory names is misleading**: an author who expects both to fill will put
-things in `{structure/}` that are not about corpora at all.
-
-**The boundary blocks implication, not citation.** Content claims are marked by
-standing, which is structural, so content cites structure constantly. **A
-cross-directory citation is not a violation.**
-
-**The top corpus asserts almost no content.** Its subject matter is corpora, and
-claims about corpora are structural. See `../content/` for the little it does
-assert.
+**Subject matter divides into structure and content**, which is the distinction
+above seen as a sum. The account is at
+`[self structure/subject-matter.md "Subject matter is a sum"]`.
 
 ## What a corpus must have
 

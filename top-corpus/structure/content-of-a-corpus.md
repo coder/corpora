@@ -15,7 +15,7 @@ a finding aid, nor is an instruction to a reader.
 
 **Marked by standing**, which is how much to believe it. An unmarked sentence in
 a `{content/}` directory is a defect: it asserts without saying how far it is to
-be trusted. See `[self structure/marks.md *]`.
+be trusted. See `[self logic/marks.md *]`.
 
 **Subject matter covers both structure and content**, so being about it does not
 make a claim one or the other. **A content claim is one about something other

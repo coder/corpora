@@ -30,7 +30,7 @@ nowhere. This corpus is that somewhere.
 
 ## Standing
 
-Defined in `[corpus-top-corpus structure/marks.md *]`.
+Defined in `[corpus-top-corpus logic/marks.md *]`.
 
 ## What reads on this corpus
 

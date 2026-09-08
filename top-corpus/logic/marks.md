@@ -8,6 +8,25 @@ and not a cycle.
 questions: **how much to believe this**, and **what you need in order to read
 it.**
 
+## Standing is a qualifier
+
+**Established, 2026-09-08.** **A standing says with what force a passage is
+advanced.** It adds nothing to what the passage says and is not a claim of its
+own.
+
+**The word is borrowed from `[ref-1958-Toulmin-UsesArgument *]`**, where a
+qualifier is the element of an argument stating the strength conferred on a
+claim. **The borrowing stops at the word and the role**, and no scheme comes
+with it.
+
+**Qualification is treated formally in modal logic, and no modal logic is
+adopted here.** That field has not converged as first-order logic has, so there
+is no standard system to take as
+`[ref-1928-Hilbert.Ackermann-GrundzugeTheoretischenLogik *]` was taken for
+well-formedness. **Adopting one would commit this corpus to axioms about how
+standings compose**, and it has none: that `Definition, Findings` is incoherent
+was noticed rather than derived.
+
 ## What a section is
 
 **A section is a heading together with everything under it, up to the next
@@ -299,20 +318,6 @@ distinct enough from `Open` to be its own value is a further question**, and one
 this corpus has never had to answer, every use of `Derived` here having gone
 unchallenged.
 
-## Files that carry no marks
-
-**Four filenames carry no marks at all, wherever they occur**: `{AGENTS.md}`,
-`{README.md}`, `{CORPUS.md}` and `{references.md}`.
-
-**They are the corpus's navigational documents, and a navigational document
-points rather than claims.** Nothing in them is a claim, so there is nothing for
-a mark to qualify, **and the absence is not a silence to be interpreted.** The
-positions they occupy are set out in
-`[self structure/corpus-structure.md "Navigation"]`.
-
-**Every other file carries marks**, including files that define rather than
-assert. **This is the whole of the exemption**; it is not stated anywhere else.
-
 ## Mark: Definition
 
 **What kind of section this is, which is not how much to believe it.** A
@@ -364,7 +369,7 @@ one**, which is what distinguishes this from a term confined to one section. See
 ## Marks not defined here
 
 **A mark not defined here is defined in
-`[self structure/additional-marks.md *]`.** Those qualify the state of a
+`[self logic/additional-marks.md *]`.** Those qualify the state of a
 document rather than the standing of a claim, and their instructions are
 recoverable from the words, which is why they are not in the bootstrap.
 
