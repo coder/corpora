@@ -60,9 +60,9 @@ set.
 **Definition, Established.**
 
 **Contained.** The term may appear in **any section that declares itself
-specialized and cites the authoritative list.** The purpose is served, because a
-reader who skips declared sections meets the vocabulary nowhere. **The scope is
-a kind of site, not a particular one.**
+specialized.** The purpose is served, because a reader who skips declared
+sections meets the vocabulary nowhere. **The scope is a kind of site, not a
+particular one.**
 
 **Purely local.** The term may appear **only in the section that declares it**,
 and no specialized declaration elsewhere admits it.

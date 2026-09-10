@@ -361,9 +361,9 @@ Open section may need nothing.
 ## Mark: Contained vocabulary
 
 **A further mark, on the same footing.** A section may declare vocabulary that
-appears nowhere but in sections declaring themselves specialized and citing that
-declaration. **The declaring section is a kind of site rather than the only
-one**, which is what distinguishes this from a term confined to one section. See
+appears nowhere but in sections declaring themselves specialized. **The
+declaring section is a kind of site rather than the only one**, which is what
+distinguishes this from a term confined to one section. See
 `[self structure/local-terminology.md "Two strengths, and both are wanted"]`.
 
 ## Marks not defined here

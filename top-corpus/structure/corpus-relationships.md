@@ -206,14 +206,14 @@ out. It is therefore the wrong word for installation, which is structural.
 >
 > `lattice`, `bottom`, `meet`, `join`, `extension` and `preorder` are used below
 > in their mathematical senses. **They are contained**: they may appear in any
-> section that declares itself specialized and cites this list, and nowhere else.
-> A reader who skips declared sections meets none of them.
+> section that declares itself specialized, and nowhere else. A reader who skips
+> declared sections meets none of them.
 >
 > **`order` was on this list and has been removed.** It is ordinary English, so
 > containing it is unenforceable and produces false positives, and it is needed
 > in the name of a file about ordering. **`meet` and `join` are the same class**
 > and are retained, `./ordering-on-corpora.md` needing both. That file declares
-> itself specialized and cites this list, which is what admits them.
+> itself specialized, which is what admits them.
 >
 > `constraint` is contained **only in its ordering sense**, *ordered by
 > constraint*. The ordinary verb *constrains* is the working vocabulary of this
