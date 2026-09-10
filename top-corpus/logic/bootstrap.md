@@ -20,7 +20,8 @@ Uses: the subject vocabulary.
 
 ## A theory
 
-A collection of definitions and claims in some common subject vocabulary.
+A collection of definitions and well-formed claims in some common subject
+vocabulary. An ill-formed claim is in no theory.
 
 Uses: a well-formed claim, the subject vocabulary.
 

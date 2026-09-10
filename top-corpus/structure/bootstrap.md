@@ -6,8 +6,8 @@ are available. **The entries it uses that are not here are in**
 This file cites that one and nothing else.
 
 **A corpus and the directory holding it are two things**, and the entries below
-name them apart. **The test: what can be decided by looking at files is about
-the corpus directory, and what needs the text's meaning is about the corpus.**
+name them apart. **Some questions about a corpus are settled by its directory
+alone**, well-formedness among them; others need what its text says.
 
 ## A corpus
 
@@ -37,7 +37,9 @@ Uses: a corpus, the corpus directory.
 A corpus whose corpus directory has a `{CORPUS.md}` at its root and three
 directories holding its parts: `{structure/}` its structural theory,
 `{content/}` its content theory, and `{interpretation/}` the interpretations
-from them. Other directories and files may appear at the root.
+from them. Other directories and files may appear at the root. An ill-formed
+claim is part of nothing, and lying under `{structure/}` or `{content/}` does
+not put it in either theory.
 
 Uses: a corpus, the corpus directory.
 

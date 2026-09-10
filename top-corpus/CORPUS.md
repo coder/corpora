@@ -33,8 +33,8 @@ which is set out below.
 1. **`{CORPUS.md}`**, this file. The declaration, what is here, and this
    listing.
 2. **`./logic/bootstrap.md`**. The definitions that are not about corpora: a
-   mark, a claim, a theory, a vocabulary, an interpretation and its soundness.
-   **It cites nothing at all.**
+   vocabulary, a claim, a theory, an interpretation with its two ends, and what
+   makes one sound. **It cites nothing at all.**
 3. **`./structure/bootstrap.md`**. The three that are about corpora:
    well-formed, reading on, valid. **It cites the logical bootstrap and nothing
    else**, so an apparently circular definition met later is settled across the
@@ -47,8 +47,8 @@ which is set out below.
    structure and content**, without which `{structure/}`, `{content/}` and the
    marks are uninterpretable, and what a corpus must have.
 6. **`./structure/correctness.md`**. Well-formed, valid and sound. **Read the
-   definition of a well-formed corpus first**; it is a predicate on a directory
-   and depends on nothing else.
+   definition of a well-formed corpus first**; it is settled by the directory
+   alone and depends on nothing else.
 7. **`./structure/corpus-relationships.md`**. Reading on, refinement, the
    content relations, and the naming of the two ends. **Read to the first marked
    specialized section**; the rest is not bootstrap.

@@ -5,14 +5,12 @@ it for fitness rather than for truth.
 
 Three ways a thing can be right, doing work the others do not. **All three are
 borrowed**, and the borrowings are given below the informal definitions and
-above the formal ones. **Each is fully defined in "The formal definitions" at
-the foot of this file**, and the informal statements here are sufficient for
-ordinary use.
+above the formal ones. **"The formal definitions" at the foot of this file cites
+the bootstrap definitions and expands them**, and the informal statements here
+are sufficient for ordinary use.
 
-**Each applies at more than one level**, and the levels are given together
-rather than in separate files. **A term used loosely at one level is then used
-loosely at the other in plain view**, and a local declaration about a word
-covers both definitions at once instead of being made twice.
+**Well-formed and valid each apply to a claim and to a corpus**, and both are
+given here so that a loose use of either word shows up beside the other.
 
 ## Well-formed
 
@@ -38,9 +36,9 @@ not valid, **and the two failures have different causes and different repairs.**
 
 **A reading is sound when whatever the source proves is true of the target.**
 
-**This one applies at a single level**, being a property of a map between bodies
-rather than of either body. It is why soundness is the only one of the three
-needing two things present to state at all.
+**Soundness is a property of a map between bodies rather than of either body.**
+It is why it is the only one of the three needing two things present to state at
+all.
 
 ## Where they are borrowed from
 
@@ -85,7 +83,7 @@ in the target under the map.
 **A well-formed claim**, `[self logic/bootstrap.md "A well-formed claim"]`.
 **Decidable from the claim and the mark definitions alone.**
 
-**A valid claim.** A well-formed claim whose named terms are defined and whose
+**A valid claim**. A well-formed claim whose named terms are defined and whose
 cited locations resolve. Requires the things it names to be present.
 **Stated here rather than cited**, nothing in the bootstrap using it.
 
