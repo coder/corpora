@@ -59,7 +59,7 @@ reading that holds for every mark: when the position was decided, when the fact
 was verified, when the draft was begun.
 
 **`Findings` requires a date** where every other mark merely permits one. See
-"Findings carry a date, and their weight decays".
+`[this "Findings carry a date, and their weight decays"]`.
 
 **A mark is the first content of the section it qualifies.** A section may carry
 several, and they sit together at its head; nothing but a mark precedes them.
@@ -112,7 +112,7 @@ otherwise. **A section is one or the other.**
 
 **`Findings` combines badly with the other standing levels for the same
 reason.** Whether it belongs on that scale at all is open, and is set out in
-"Whether Findings belongs on this scale".
+`[this "Whether Findings belongs on this scale"]`.
 
 ### How a mark is defined
 
@@ -207,9 +207,9 @@ that applies to it. **An observation is not held more or less firmly; it is
 checked or stale.**
 
 **Three things point the same way.** It combines incoherently with `Definition`,
-per "Combinations that are incoherent". It combines badly with the other four
-levels for the same reason. And **it is the only level that requires a date**,
-which suggests it is measuring something the others do not.
+per `[this "Combinations that are incoherent"]`. It combines badly with the
+other four levels for the same reason. And **it is the only level that requires
+a date**, which suggests it is measuring something the others do not.
 
 **A fourth observation, weaker than those.** No section in this corpus carries
 it. That is not evidence on its own, the absence having an explanation that does
@@ -283,8 +283,8 @@ absence here is required to be made present.
 
 **What the axis is called.** It has no name in either framing.
 
-**Whether `Derived` is also mixed**, which is set out in "Whether Derived names
-one thing or two".
+**Whether `Derived` is also mixed**, which is set out in
+`[this "Whether Derived names one thing or two"]`.
 
 ### Whether Derived names one thing or two
 

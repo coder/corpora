@@ -46,11 +46,11 @@ word in prose: prose is not a boundary anything can enforce.**
 document cites is inside this corpus, in another corpus, or outside every
 corpus, and each has an identifier.
 
-| what is cited            | identifier   |
-|--------------------------|--------------|
-| something in this corpus | `self`       |
-| another corpus           | a corpus key |
-| an external work         | a work key   |
+| what is cited            | identifier                          |
+|--------------------------|-------------------------------------|
+| something in this corpus | `self`, or `this` for the same file |
+| another corpus           | a corpus key                        |
+| an external work         | a work key                          |
 
 **The three rows exhaust it**, and **that exhaustiveness is what licenses the
 rule**: there is always a formal way to make a citation, so **an informal one is
@@ -303,7 +303,8 @@ locator.**
 as an identifier**; it appears only as a locator step.
 
 - **`self`**, for something inside this corpus. **It resolves against the corpus
-  root**, not against the citing file.
+  root**, not against the citing file. **`this` is the same identifier with the
+  citing file's path already filled in**, and is set out below.
 - **A corpus key**, for another corpus. **What it names is recorded in
   `[self references.md *]`** and nowhere else, so a move costs one edit.
 - **A work key**, for an external work. Likewise.
@@ -339,6 +340,21 @@ is read depends on the identifier**.
 
 **A step that the identifier's kind does not admit is a malformed citation**,
 not a citation to be interpreted charitably.
+
+### `this`, for a citation within one file
+
+**Established.** **`this` is `self` with the citing file's own path already
+filled in.** Written here, `[this "Keys"]` says what
+`[self structure/citation.md "Keys"]` says, without naming the file.
+
+**It is not a fourth place to cite.** The three rows above are about which body
+holds the thing cited, and something in the same file is inside this corpus like
+anything else. **`this` shortens the locator; it adds no destination.**
+
+**What it buys is that a file can be renamed without editing its own
+citations.** A `self` citation to the same file carries that file's path, so
+moving the file breaks it, which is the cost `self` exists to remove everywhere
+else.
 
 ## Line numbering
 

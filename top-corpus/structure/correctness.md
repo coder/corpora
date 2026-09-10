@@ -5,9 +5,9 @@ it for fitness rather than for truth.
 
 Three ways a thing can be right, doing work the others do not. **All three are
 borrowed**, and the borrowings are given below the informal definitions and
-above the formal ones. **"The formal definitions" at the foot of this file cites
-the bootstrap definitions and expands them**, and the informal statements here
-are sufficient for ordinary use.
+above the formal ones. **`[this "The formal definitions"]` at the foot of this
+file cites the bootstrap definitions and expands them**, and the informal
+statements here are sufficient for ordinary use.
 
 **Well-formed and valid each apply to a claim and to a corpus**, and both are
 given here so that a loose use of either word shows up beside the other.

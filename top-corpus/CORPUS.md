@@ -4,6 +4,11 @@
 directory holds it**, and a `{CORPUS.md}` at that directory's root is what
 declares it to hold one.
 
+**Three kinds of backticked thing appear here.** A citation, in square brackets,
+with an identifier and a locator; a position every corpus has, in braces; and a
+plain name, in backticks alone. **Only the first points at something to read.**
+The full account is at `./structure/citation.md`, and this is not all of it.
+
 **This corpus's subject matter is corpora themselves**: what one is, how one is
 authored, how its claims are marked, and how one corpus stands in relation to
 another. Read it when the question is about corpora. **Any question about a
