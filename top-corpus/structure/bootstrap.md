@@ -11,11 +11,12 @@ the corpus directory, and what needs the text's meaning is about the corpus.**
 
 ## A corpus
 
-A body of claims about some subject matter, in a common subject vocabulary. A
-corpus is not the directory that holds it.
+Two theories, together with the interpretations from them. One theory is
+structural, its subject matter being what makes something a corpus; the other is
+content, its subject matter being whatever else the corpus is about.
 
-Uses: `[self logic/bootstrap.md "A well-formed claim"]`,
-`[self logic/bootstrap.md "The subject vocabulary"]`.
+Uses: `[self logic/bootstrap.md "A theory"]`,
+`[self logic/bootstrap.md "An interpretation"]`.
 
 ## The corpus directory
 
@@ -33,8 +34,10 @@ Uses: a corpus, the corpus directory.
 
 ## A well-formed corpus
 
-A corpus whose corpus directory has a `{CORPUS.md}` at its root, and
-`{structure/}`, `{content/}` and `{interpretation/}` directories.
+A corpus whose corpus directory has a `{CORPUS.md}` at its root and three
+directories holding its parts: `{structure/}` its structural theory,
+`{content/}` its content theory, and `{interpretation/}` the interpretations
+from them. Other directories and files may appear at the root.
 
 Uses: a corpus, the corpus directory.
 

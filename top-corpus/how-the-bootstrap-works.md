@@ -1,6 +1,6 @@
 # How the bootstrap works
 
-**Derived.** Commentary on the two bootstrap files,
+**Open, Draft.** Commentary on the two bootstrap files,
 `[self logic/bootstrap.md *]` and `[self structure/bootstrap.md *]`, neither of
 which carries commentary of its own.
 
