@@ -1,7 +1,8 @@
 # Corpus: the top corpus
 
-**A corpus is a body of claims about some subject matter, held in a directory
-that a `{CORPUS.md}` at its root declares to be one.**
+**A corpus is a body of claims about some subject matter.** **The corpus
+directory holds it**, and a `{CORPUS.md}` at that directory's root is what
+declares it to hold one.
 
 **This corpus's subject matter is corpora themselves**: what one is, how one is
 authored, how its claims are marked, and how one corpus stands in relation to

@@ -54,13 +54,9 @@ to introduce them in one step**, which is a cycle not had rather than a cycle
 resolved. Both points are argued at
 `[self structure/language-extension.md "A cycle is ill-formedness, not a difficulty about order"]`.
 
-## The suspicion the arrangement is meant to answer
+## A consequence is not a definition
 
-**A fresh reader suspects a cycle**, because a corpus is spoken of as what the
-top corpus reads on while reading on is defined as determining that something is
-a corpus.
-
-**That appearance comes from taking a consequence for a definition.** *A corpus
+*A corpus
 is what the top corpus reads on* is a consequence of a well-formed corpus and
 reading on and is not either of them. **Written as a definition it would close
 the loop**, and neither bootstrap file writes it that way.

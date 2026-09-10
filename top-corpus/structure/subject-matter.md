@@ -7,7 +7,7 @@ settle. **How subject matter divides is at
 `[self structure/structure-of-a-corpus.md "Structure and content"]`**, and
 nothing here revises it.
 
-## What makes something subject matter
+## What makes something subject matter of a corpus
 
 **Definition, Established, 2026-09-06.** **Something is subject matter when the
 corpus places a restriction on it.** Mention alone does not do it.

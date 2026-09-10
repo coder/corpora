@@ -53,7 +53,7 @@ separator carries a meaning.
 **Nothing else goes inside the span.** Commentary on why the mark was chosen
 follows it, outside the bold, as ordinary prose.
 
-**The date is written `YYYY-MM-DD` and reads on the mark as a whole**, not on
+**The date is written `YYYY-MM-DD` and applies to the mark as a whole**, not on
 any component of it. **It says when the mark was applied**, which is the one
 reading that holds for every mark: when the position was decided, when the fact
 was verified, when the draft was begun.

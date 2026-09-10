@@ -67,13 +67,14 @@ that did would be a defect rather than a refinement.
 
 **An interpretation**, `[self logic/bootstrap.md "An interpretation"]`.
 
-**Which theory is the source is what separates the two kinds**, and the tag is
-already in the corpus's own layout. **A source in `{structure/}` maps onto
-another corpus**, which is reading on. **A source in `{content/}` maps onto
-whatever that content is about**, code most often.
+**An interpretation is structural or content, taking its kind from the theory
+that is its source.** The discriminator is the corpus's own layout: a source in
+`{structure/}` or a source in `{content/}`. **The subject matter of a structural
+theory is another corpus; the subject matter of a content theory is whatever
+that content is about**, for example, a body of code.
 
-**So the source restriction on reading on is a consequence, not a stipulation.**
-Only a corpus with a non-empty structural theory can read on anything, and
+**So the restriction on reading onto a corpus is a consequence, not a
+stipulation.** Only a corpus with a non-empty structural theory can do it, and
 almost none has one.
 
 **A sound interpretation**,

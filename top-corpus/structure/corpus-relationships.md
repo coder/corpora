@@ -9,11 +9,19 @@ file is arranged to prevent.
 > section requires order theory, and the terms needed in ordinary use are
 > defined here without it.
 
-## Reading on, which is structural
+## These relations hold between corpora
+
+**Established.** **Everything in this file is about relations holding between
+one corpus and another.** Where a statement below looks restrictive, it is
+restricted to that case and not to the relation in general.
+
+## Reading onto a corpus, which is structural
 
 **Established.** **Reading on is defined at
-`[self structure/bootstrap.md "Reading on"]` and is not restated here.** What
-follows expands it and does not change it.
+`[self structure/bootstrap.md "Reading on"]` and is not restated here.** A
+corpus reads onto the subject matter of its theories, whatever that subject
+matter is. **What follows is the case where it is another corpus**, and expands
+the definition without changing it.
 
 **What the relation is for.** **The top corpus reads onto the structure of
 another corpus to determine that it is a well-formed corpus.** The definition
